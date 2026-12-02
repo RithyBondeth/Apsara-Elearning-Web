@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" width="720" height="310" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="720" height="310" fill="#fbfaf5"/>
+<circle cx="106.7385946867947" cy="135.4386991009991" r="8.8" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="80.6734209494956" cy="144.9256464923531" r="8.8" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="90" cy="130" r="14.4" fill="#ef4444" stroke="#334155" stroke-width="1"/>
+<circle cx="193.2614053132053" cy="124.56130089900091" r="8.8" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="219.3265790505044" cy="115.0743535076469" r="8.8" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="210" cy="130" r="14.4" fill="#ef4444" stroke="#334155" stroke-width="1"/>
+<text x="150" y="136" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="400">+</text>
+<path d="M218,106 Q190,50 110,108" fill="none" stroke="#7c3aed" stroke-width="1.8" marker-end="url(#ah-violet)"/>
+<text x="165" y="52" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="700">H⁺</text>
+<text x="90" y="215" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="600">H₂O</text>
+<text x="210" y="215" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="600">H₂O</text>
+<text x="90" y="240" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">បាស (ទទួល H⁺)</text>
+<text x="210" y="240" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">អាស៊ីត (ផ្ដល់ H⁺)</text>
+<path d="M290,127 L350,127 L342,121" fill="none" stroke="#1f2937" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M350,133 L290,133 L298,139" fill="none" stroke="#1f2937" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="450" cy="148" r="8.8" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="434.4115427318801" cy="121" r="8.8" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="465.5884572681199" cy="121" r="8.8" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="450" cy="130" r="14.4" fill="#ef4444" stroke="#334155" stroke-width="1"/>
+<text x="478" y="112" font-size="18" text-anchor="middle" fill="#e11d48" font-weight="700">+</text>
+<text x="540" y="136" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="400">+</text>
+<circle cx="638" cy="130" r="8.8" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="620" cy="130" r="14.4" fill="#ef4444" stroke="#334155" stroke-width="1"/>
+<text x="654" y="114" font-size="20" text-anchor="middle" fill="#2563eb" font-weight="700">−</text>
+<text x="450" y="215" font-size="15" text-anchor="middle" fill="#e11d48" font-weight="600">H₃O⁺</text>
+<text x="620" y="215" font-size="15" text-anchor="middle" fill="#2563eb" font-weight="600">OH⁻</text>
+<text x="360" y="285" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="600">ក្នុងទឹកសុទ្ធ 25 °C៖ [H₃O⁺] = [OH⁻] = 1.0 × 10⁻⁷ M</text>
+</svg>

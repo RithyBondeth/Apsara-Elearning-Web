@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="720" height="320" fill="#fbfaf5"/>
+<text x="40" y="34" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(ក)</text>
+<text x="140" y="120" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="700">A</text>
+<line x1="155" y1="113" x2="195" y2="113" stroke="#334155" stroke-width="2.5" stroke-linecap="round"/>
+<text x="210" y="120" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="700">H</text>
+<line x1="228" y1="113" x2="290" y2="113" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="305" y="120" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="700">B</text>
+<text x="175" y="150" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">សម្ព័ន្ធកូវ៉ាឡង់</text>
+<text x="260" y="150" font-size="12" text-anchor="middle" fill="#7c3aed" font-weight="400">សម្ព័ន្ធ H</text>
+<text x="225" y="190" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">A, B = F, O ឬ N</text>
+<text x="225" y="208.85" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">(អាតូមតូច អេឡិចត្រូអវិជ្ជមានខ្លាំង)</text>
+<text x="400" y="34" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(ខ)</text>
+<circle cx="552.1353656055435" cy="169.48118672001513" r="7.699999999999999" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="527.8646343944565" cy="169.48118672001513" r="7.699999999999999" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="540" cy="160" r="12.6" fill="#ef4444" stroke="#334155" stroke-width="1"/>
+<line x1="552.1353656055435" y1="169.48118672001513" x2="579.4005376803361" y2="190.7830737662829" stroke="#7c3aed" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<circle cx="601.5453211100025" cy="201.8094245669752" r="6.6" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="582.2566667236167" cy="209.6025468001454" r="6.6" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="588.8566667236167" cy="198.17101147019082" r="10.799999999999999" fill="#ef4444" stroke="#334155" stroke-width="1"/>
+<line x1="527.8646343944565" y1="169.48118672001513" x2="500.5994623196639" y2="190.7830737662829" stroke="#7c3aed" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<circle cx="484.54333327638324" cy="209.6025468001454" r="6.6" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="481.64804791191307" cy="189.00152098013206" r="6.6" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="491.14333327638326" cy="198.17101147019082" r="10.799999999999999" fill="#ef4444" stroke="#334155" stroke-width="1"/>
+<line x1="551.0321505504941" y1="151.3807393454408" x2="576.2484946659092" y2="131.67957213501973" stroke="#7c3aed" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<circle cx="595.1607527524706" cy="130.10369672720392" r="6.6" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="582.3528491656274" cy="113.71032770528832" r="6.6" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="595.1607527524706" cy="116.90369672720394" r="10.799999999999999" fill="#ef4444" stroke="#334155" stroke-width="1"/>
+<line x1="528.9678494495059" y1="151.3807393454408" x2="503.7515053340908" y2="131.67957213501973" stroke="#7c3aed" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<circle cx="497.6471508343726" cy="113.7103277052883" r="6.6" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="484.83924724752944" cy="130.1036967272039" r="6.6" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="484.83924724752944" cy="116.90369672720391" r="10.799999999999999" fill="#ef4444" stroke="#334155" stroke-width="1"/>
+<text x="540" y="300" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="600">ម៉ូលេគុលទឹកមួយ ចងសម្ព័ន្ធ H បានរហូតដល់ 4</text>
+</svg>

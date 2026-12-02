@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="720" height="340" fill="#fbfaf5"/>
+<path d="M100,300 L100,200 Q100,180 126,172 L126,150 L154,150 L154,172 Q180,180 180,200 L180,300 Z" fill="#ecfeff" stroke="#94a3b8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="140" y="255" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">HCl</text>
+<path d="M540,300 L540,200 Q540,180 566,172 L566,150 L594,150 L594,172 Q620,180 620,200 L620,300 Z" fill="#f0fdf4" stroke="#94a3b8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="580" y="255" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">NH₃</text>
+<text x="140" y="320" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">អាស៊ីតក្លរីឌ្រិចខាប់</text>
+<text x="580" y="320" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">ទឹកអាម៉ូញ៉ាក់ខាប់</text>
+<path d="M132,146 C150,110 200,130 250,100" fill="none" stroke="#0891b2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M588,146 C570,110 520,130 470,100" fill="none" stroke="#059669" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M140,146 C160,104 210,126 264,94" fill="none" stroke="#0891b2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M580,146 C560,104 510,126 456,94" fill="none" stroke="#059669" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M148,146 C170,98 220,122 278,88" fill="none" stroke="#0891b2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M572,146 C550,98 500,122 442,88" fill="none" stroke="#059669" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<circle cx="344.2803440988064" cy="106.60428671864793" r="16.430751216597855" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="381.176923639141" cy="105.82043298520148" r="17.60361822647974" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="359.93466549552977" cy="81.04002088541165" r="14.51353769376874" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="382.142400839366" cy="73.26768674422055" r="15.616264472249895" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="359.8881089128554" cy="102.21020748605952" r="15.483826371841133" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="380.71361153852195" cy="93.67519717663527" r="17.87676749145612" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="382.61637437157333" cy="73.92910122172907" r="23.80289944447577" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="351.35097455698997" cy="107.57379341404885" r="20.057183661032468" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="365.96435878425837" cy="93.72453835560009" r="23.801950776018202" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="356.8567885598168" cy="95.11800616048276" r="16.20153524307534" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="346.86695826239884" cy="109.88816483179107" r="15.874007135629654" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="354.5286820689216" cy="118.90404178295285" r="16.390433645341545" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="383.5451511852443" cy="84.11724764620885" r="18.688340886496007" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="347.8486469713971" cy="114.38678594306111" r="19.33505448838696" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="353.597772186622" cy="99.92751282872632" r="15.018926864489913" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="339.59876880515367" cy="74.00789731647819" r="15.416821901220828" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="360" y="45" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">ផ្សែងស NH₄Cl</text>
+<text x="360" y="165" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="600">HCl(g) + NH₃(g) → NH₄Cl(s)</text>
+<text x="360" y="195" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">NH₃ ទទួល H⁺ ពី HCl (បាស-អាស៊ីត ប្រុងស្តេត)</text>
+</svg>

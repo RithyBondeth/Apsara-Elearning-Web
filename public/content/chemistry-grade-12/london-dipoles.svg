@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" width="720" height="280" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="720" height="280" fill="#fbfaf5"/>
+<text x="120" y="34" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(ក)</text>
+<ellipse cx="62" cy="140" rx="40" ry="38" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3" opacity="0.9"/>
+<circle cx="62" cy="140" r="8" fill="#fecaca" stroke="#e11d48" stroke-width="1.2"/>
+<ellipse cx="180" cy="140" rx="40" ry="38" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3" opacity="0.9"/>
+<circle cx="180" cy="140" r="8" fill="#fecaca" stroke="#e11d48" stroke-width="1.2"/>
+<text x="360" y="34" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(ខ)</text>
+<ellipse cx="302" cy="140" rx="40" ry="38" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3" opacity="0.9"/>
+<circle cx="302" cy="140" r="8" fill="#fecaca" stroke="#e11d48" stroke-width="1.2"/>
+<ellipse cx="406" cy="140" rx="40" ry="38" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3" opacity="0.9"/>
+<circle cx="420" cy="140" r="8" fill="#fecaca" stroke="#e11d48" stroke-width="1.2"/>
+<text x="386" y="92" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700">δ⁻</text>
+<text x="454" y="92" font-size="14" text-anchor="middle" fill="#e11d48" font-weight="700">δ⁺</text>
+<text x="600" y="34" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(គ)</text>
+<ellipse cx="528" cy="140" rx="40" ry="38" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3" opacity="0.9"/>
+<circle cx="542" cy="140" r="8" fill="#fecaca" stroke="#e11d48" stroke-width="1.2"/>
+<text x="508" y="92" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700">δ⁻</text>
+<text x="576" y="92" font-size="14" text-anchor="middle" fill="#e11d48" font-weight="700">δ⁺</text>
+<ellipse cx="646" cy="140" rx="40" ry="38" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3" opacity="0.9"/>
+<circle cx="660" cy="140" r="8" fill="#fecaca" stroke="#e11d48" stroke-width="1.2"/>
+<text x="626" y="92" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700">δ⁻</text>
+<text x="694" y="92" font-size="14" text-anchor="middle" fill="#e11d48" font-weight="700">δ⁺</text>
+<line x1="572" y1="140" x2="632" y2="140" stroke="#7c3aed" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<text x="120" y="220" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">អេឡិចត្រុងចែកស្មើ</text>
+<text x="360" y="220" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ឌីប៉ូលបណ្ដោះអាសន្នកើតឡើង</text>
+<text x="600" y="220" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ជំរុញឌីប៉ូលជិតខាង → ទាញគ្នា</text>
+<text x="360" y="260" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="400">ពពកអេឡិចត្រុង (ពណ៌ខៀវ) ផ្លាស់ទីភ្លាមៗ ធ្វើឱ្យមានកម្លាំងឡុងដុន</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" width="720" height="350" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="720" height="350" fill="#fbfaf5"/>
+<path d="M180,176.6 L220,176.6 L220,258 A20,20 0 0 1 180,258 Z" fill="#dbeafe" opacity="0.85"/>
+<path d="M175,110 L178,113 L178,258 A22,22 0 0 0 222,258 L222,113 L225,110" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="200" y="310" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="400">បំពង់ ១</text>
+<text x="200" y="330.3" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="400">H₂O₂ តែឯង</text>
+<path d="M480,176.6 L520,176.6 L520,258 A20,20 0 0 1 480,258 Z" fill="#dbeafe" opacity="0.85"/>
+<path d="M480,252 L520,252 L520,258 A20,20 0 0 1 480,258 Z" fill="#1f2937" stroke="#64748b" stroke-width="0.6"/>
+<path d="M475,110 L478,113 L478,258 A22,22 0 0 0 522,258 L522,113 L525,110" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="491.6037818416953" cy="231.31055753678083" r="2.0999999999999996" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="501.8677391782403" cy="245.27458891272545" r="2.8499999999999996" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="486.17196989804506" cy="204.37179647386074" r="3.5999999999999996" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="503.57209876924753" cy="218.14514219760895" r="2.0999999999999996" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="500.68076514452696" cy="235.3909221664071" r="2.8499999999999996" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="513.4417906478047" cy="210.33053077757359" r="3.5999999999999996" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="494.2511913999915" cy="209.79811500757933" r="2.0999999999999996" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="502.5073715224862" cy="195.34410372376442" r="2.8499999999999996" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="486.599781639874" cy="222.72071592509747" r="3.5999999999999996" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="499.42426427453756" cy="182.61437442153692" r="2.0999999999999996" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="506.1602269336581" cy="228.22730604559183" r="2.8499999999999996" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="491.17082538455725" cy="244.19351320713758" r="3.5999999999999996" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="502.5826194062829" cy="205.30354544520378" r="2.0999999999999996" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="510.6787712946534" cy="183.35852026939392" r="2.8499999999999996" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="500" y="310" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="400">បំពង់ ២</text>
+<text x="500" y="330.3" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="400">H₂O₂ + MnO₂</text>
+<line x1="200" y1="40" x2="200" y2="100" stroke="#a16207" stroke-width="5" stroke-linecap="round"/>
+<circle cx="200" cy="102" r="4" fill="#f97316" stroke="#ea580c" stroke-width="1"/>
+<text x="270" y="70" font-size="14" text-anchor="start" fill="#64748b" font-weight="400">រងើកភ្លើង នៅដដែល</text>
+<line x1="500" y1="40" x2="500" y2="92" stroke="#a16207" stroke-width="5" stroke-linecap="round"/>
+<path d="M500,108 C484,96 492,84 500,74 C508,84 516,96 500,108 Z" fill="#fb923c" stroke="#ea580c" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M500,104 C494,98 497,92 500,86 C503,92 506,98 500,104 Z" fill="#fde047" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="570" y="70" font-size="14" text-anchor="start" fill="#d97706" font-weight="600">ឆេះព្រាលឡើងវិញ (O₂)</text>
+<text x="560" y="250" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">MnO₂ (ខ្មៅ)</text>
+<line x1="522" y1="246" x2="556" y2="246" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+</svg>

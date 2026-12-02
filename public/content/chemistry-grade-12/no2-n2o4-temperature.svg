@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="720" height="340" fill="#fbfaf5"/>
+<path d="M52,157.5 L208,157.5 L208,262 Q208,268 202,268 L58,268 Q52,268 52,262 Z" fill="#e0f2fe" opacity="0.85"/>
+<path d="M44,120 L50,126 L50,262 Q50,270 58,270 L202,270 Q210,270 210,262 L210,120" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M112,60 Q130,40 148,60 L148,230 Q130,250 112,230 Z" fill="#f5e1d3" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="130" y="300" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="700">0 °C</text>
+<text x="130" y="324" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">ត្នោតស្រាល (N₂O₄ ច្រើន)</text>
+<rect x="78" y="190" width="16" height="16" rx="3" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+<rect x="120" y="200" width="16" height="16" rx="3" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+<rect x="160" y="185" width="16" height="16" rx="3" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+<rect x="100" y="225" width="16" height="16" rx="3" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+<rect x="170" y="220" width="16" height="16" rx="3" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+<path d="M282,157.5 L438,157.5 L438,262 Q438,268 432,268 L288,268 Q282,268 282,262 Z" fill="#f1f5f9" opacity="0.85"/>
+<path d="M274,120 L280,126 L280,262 Q280,270 288,270 L432,270 Q440,270 440,262 L440,120" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M342,60 Q360,40 378,60 L378,230 Q360,250 342,230 Z" fill="#c2703d" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="360" y="300" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="700">25 °C</text>
+<text x="360" y="324" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">ត្នោតមធ្យម</text>
+<path d="M512,157.5 L668,157.5 L668,262 Q668,268 662,268 L518,268 Q512,268 512,262 Z" fill="#fee2e2" opacity="0.85"/>
+<path d="M504,120 L510,126 L510,262 Q510,270 518,270 L662,270 Q670,270 670,262 L670,120" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M572,60 Q590,40 608,60 L608,230 Q590,250 572,230 Z" fill="#7c2d12" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="590" y="300" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="700">100 °C</text>
+<text x="590" y="324" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">ត្នោតចាស់ (NO₂ ច្រើន)</text>
+<circle cx="560" cy="210" r="2.8" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="620" cy="230" r="3.8" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="575" cy="245" r="4.8" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="610" cy="200" r="2.8" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="330" y="26" font-size="15" text-anchor="end" fill="#1f2937" font-weight="700">2NO₂(g) ត្នោត</text>
+<path d="M340,17 L396,17 L388,11" fill="none" stroke="#7c3aed" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M396,23 L340,23 L348,29" fill="none" stroke="#7c3aed" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="404" y="26" font-size="15" text-anchor="start" fill="#1f2937" font-weight="700">N₂O₄(g) គ្មានពណ៌   ΔH &lt; 0</text>
+</svg>

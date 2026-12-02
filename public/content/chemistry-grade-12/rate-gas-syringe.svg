@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 310" width="700" height="310" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="700" height="310" fill="#fbfaf5"/>
+<path d="M109.67408759124086,207.98000000000002 L190.32591240875914,207.98000000000002 L213,254 Q213,258 206,258 L94,258 Q87,258 87,254 Z" fill="#dbeafe" opacity="0.85"/>
+<path d="M139,90 L139,144.4 L85,254 Q85,260 93,260 L207,260 Q215,260 215,254 L161,144.4 L161,90" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M125.9,237.4 L119.1,243.9 L110.8,239.5 L112.4,230.2 L121.8,228.9 Z" fill="#e7e5e4" stroke="#64748b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M147.9,241.4 L141.1,247.9 L132.8,243.5 L134.4,234.2 L143.8,232.9 Z" fill="#e7e5e4" stroke="#64748b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M169.9,239.4 L163.1,245.9 L154.8,241.5 L156.4,232.2 L165.8,230.9 Z" fill="#e7e5e4" stroke="#64748b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M191.9,242.4 L185.1,248.9 L176.8,244.5 L178.4,235.2 L187.8,233.9 Z" fill="#e7e5e4" stroke="#64748b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M137.9,229.4 L131.1,235.9 L122.8,231.5 L124.4,222.2 L133.8,220.9 Z" fill="#e7e5e4" stroke="#64748b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M179.9,230.4 L173.1,236.9 L164.8,232.5 L166.4,223.2 L175.8,221.9 Z" fill="#e7e5e4" stroke="#64748b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="135" cy="214" r="2.0999999999999996" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="158" cy="206" r="2.8499999999999996" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="176" cy="218" r="3.5999999999999996" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="149" cy="196" r="2.0999999999999996" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="166" cy="190" r="2.8499999999999996" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<rect x="136" y="80" width="28" height="16" rx="2" fill="#78716c" stroke="#57534e" stroke-width="1.5"/>
+<path d="M150,80 L150,52 L330,52 L330,104" fill="none" stroke="#94a3b8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="330" y="92" width="240" height="26" rx="3" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<line x1="345" y1="92" x2="345" y2="104" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<line x1="365" y1="92" x2="365" y2="99" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<line x1="385" y1="92" x2="385" y2="99" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<line x1="405" y1="92" x2="405" y2="99" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<line x1="425" y1="92" x2="425" y2="99" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<line x1="445" y1="92" x2="445" y2="104" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<line x1="465" y1="92" x2="465" y2="99" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<line x1="485" y1="92" x2="485" y2="99" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<line x1="505" y1="92" x2="505" y2="99" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<line x1="525" y1="92" x2="525" y2="99" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<line x1="545" y1="92" x2="545" y2="104" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<rect x="332" y="94" width="120" height="22" rx="0" fill="#cffafe" stroke="none" stroke-width="1.5"/>
+<rect x="452" y="90" width="8" height="30" rx="1" fill="#64748b" stroke="#475569" stroke-width="1.5"/>
+<line x1="460" y1="105" x2="600" y2="105" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+<rect x="598" y="92" width="8" height="26" rx="0" fill="#64748b" stroke="#475569" stroke-width="1.5"/>
+<line x1="470" y1="140" x2="540" y2="140" stroke="#0891b2" stroke-width="2" marker-end="url(#ah-cyan)"/>
+<text x="505" y="160" font-size="13" text-anchor="middle" fill="#0891b2" font-weight="400">ឧស្ម័នរុញពីស្តុង</text>
+<text x="390" y="84" font-size="15" text-anchor="middle" fill="#0891b2" font-weight="600">CO₂</text>
+<text x="470" y="40" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="400">សឺរ៉ាំងឧស្ម័ន (cm³)</text>
+<circle cx="620" cy="230" r="30" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="614" y="192" width="12" height="8" rx="0" fill="#334155" stroke="none" stroke-width="1.5"/>
+<line x1="620" y1="230" x2="620" y2="208" stroke="#e11d48" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="620" y1="230" x2="636" y2="236" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<text x="620" y="285" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">កត់រៀងរាល់ 30 s</text>
+<text x="150" y="290" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="400">CaCO₃ (ដុំ) + HCl</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" width="720" height="370" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="720" height="370" fill="#fbfaf5"/>
+<ellipse cx="130" cy="130" rx="85" ry="100" fill="#dbeafe" stroke="#334155" stroke-width="1.5" opacity="0.9"/>
+<path d="M122.0,236.0 L138.0,236.0 L130.0,228.0 Z" fill="#dbeafe" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M130,236 C120,260 140,270 130,290" fill="none" stroke="#334155" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="103.04497883711011" cy="77.7062017749995" r="8" fill="#3b82f6" stroke="#334155" stroke-width="1.2"/>
+<circle cx="114.2449788371101" cy="77.7062017749995" r="8" fill="#3b82f6" stroke="#334155" stroke-width="1.2"/>
+<circle cx="158.57366496516218" cy="119.58736322332402" r="8" fill="#3b82f6" stroke="#334155" stroke-width="1.2"/>
+<circle cx="167.74816786119888" cy="126.01141931045572" r="8" fill="#3b82f6" stroke="#334155" stroke-width="1.2"/>
+<circle cx="80.55377526467687" cy="155.40194425322562" r="8" fill="#3b82f6" stroke="#334155" stroke-width="1.2"/>
+<circle cx="84.38440086992436" cy="165.92650160602778" r="8" fill="#3b82f6" stroke="#334155" stroke-width="1.2"/>
+<circle cx="150.3711433736758" cy="76.37510337589062" r="8" fill="#3b82f6" stroke="#334155" stroke-width="1.2"/>
+<circle cx="147.4723700685276" cy="87.19347263032817" r="8" fill="#3b82f6" stroke="#334155" stroke-width="1.2"/>
+<circle cx="129.3308966864552" cy="147.47522550017686" r="8" fill="#3b82f6" stroke="#334155" stroke-width="1.2"/>
+<circle cx="120.75119892352265" cy="154.6744467286661" r="8" fill="#3b82f6" stroke="#334155" stroke-width="1.2"/>
+<circle cx="174.6729145322495" cy="165.41155517039476" r="8" fill="#3b82f6" stroke="#334155" stroke-width="1.2"/>
+<circle cx="163.51553391362197" cy="166.38769948916854" r="8" fill="#3b82f6" stroke="#334155" stroke-width="1.2"/>
+<text x="130" y="318" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="700">N₂</text>
+<ellipse cx="360" cy="130" rx="85" ry="100" fill="#fee2e2" stroke="#334155" stroke-width="1.5" opacity="0.9"/>
+<path d="M352.0,236.0 L368.0,236.0 L360.0,228.0 Z" fill="#fee2e2" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M360,236 C350,260 370,270 360,290" fill="none" stroke="#334155" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="341.9586846610531" cy="172.51146040391177" r="8" fill="#ef4444" stroke="#334155" stroke-width="1.2"/>
+<circle cx="353.15868466105314" cy="172.51146040391177" r="8" fill="#ef4444" stroke="#334155" stroke-width="1.2"/>
+<circle cx="357.1185035892372" cy="116.84917560756435" r="8" fill="#ef4444" stroke="#334155" stroke-width="1.2"/>
+<circle cx="366.29300648527396" cy="123.27323169469605" r="8" fill="#ef4444" stroke="#334155" stroke-width="1.2"/>
+<circle cx="321.8805769484306" cy="94.43185944632143" r="8" fill="#ef4444" stroke="#334155" stroke-width="1.2"/>
+<circle cx="325.7112025536781" cy="104.95641679912359" r="8" fill="#ef4444" stroke="#334155" stroke-width="1.2"/>
+<circle cx="395.7743170512991" cy="150.80742384029304" r="8" fill="#ef4444" stroke="#334155" stroke-width="1.2"/>
+<circle cx="392.87554374615087" cy="161.62579309473062" r="8" fill="#ef4444" stroke="#334155" stroke-width="1.2"/>
+<circle cx="382.6980029490497" cy="73.28214505070002" r="8" fill="#ef4444" stroke="#334155" stroke-width="1.2"/>
+<circle cx="374.1183051861171" cy="80.48136627918927" r="8" fill="#ef4444" stroke="#334155" stroke-width="1.2"/>
+<circle cx="408.15189380501744" cy="108.18295956061809" r="8" fill="#ef4444" stroke="#334155" stroke-width="1.2"/>
+<circle cx="396.99451318638984" cy="109.15910387939186" r="8" fill="#ef4444" stroke="#334155" stroke-width="1.2"/>
+<text x="360" y="318" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="700">O₂</text>
+<ellipse cx="590" cy="130" rx="85" ry="100" fill="#e2e8f0" stroke="#334155" stroke-width="1.5" opacity="0.9"/>
+<path d="M582.0,236.0 L598.0,236.0 L590.0,228.0 Z" fill="#e2e8f0" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M590,236 C580,260 600,270 590,290" fill="none" stroke="#334155" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="573.4723904849961" cy="157.31671903282404" r="7.5" fill="#ef4444" stroke="#334155" stroke-width="1"/>
+<circle cx="599.4723904849961" cy="157.31671903282404" r="7.5" fill="#ef4444" stroke="#334155" stroke-width="1"/>
+<circle cx="586.4723904849961" cy="157.31671903282404" r="8" fill="#334155" stroke="#334155" stroke-width="1"/>
+<circle cx="606.7414440428838" cy="125.82750631030649" r="7.5" fill="#ef4444" stroke="#334155" stroke-width="1"/>
+<circle cx="632.7414440428838" cy="125.82750631030649" r="7.5" fill="#ef4444" stroke="#334155" stroke-width="1"/>
+<circle cx="619.7414440428838" cy="125.82750631030649" r="8" fill="#334155" stroke="#334155" stroke-width="1"/>
+<circle cx="592.557497437112" cy="88.73113681096584" r="7.5" fill="#ef4444" stroke="#334155" stroke-width="1"/>
+<circle cx="618.557497437112" cy="88.73113681096584" r="7.5" fill="#ef4444" stroke="#334155" stroke-width="1"/>
+<circle cx="605.557497437112" cy="88.73113681096584" r="8" fill="#334155" stroke="#334155" stroke-width="1"/>
+<circle cx="533.8718129070476" cy="100.78449070453644" r="7.5" fill="#ef4444" stroke="#334155" stroke-width="1"/>
+<circle cx="559.8718129070476" cy="100.78449070453644" r="7.5" fill="#ef4444" stroke="#334155" stroke-width="1"/>
+<circle cx="546.8718129070476" cy="100.78449070453644" r="8" fill="#334155" stroke="#334155" stroke-width="1"/>
+<circle cx="616.6998649230227" cy="170.39457078557462" r="7.5" fill="#ef4444" stroke="#334155" stroke-width="1"/>
+<circle cx="642.6998649230227" cy="170.39457078557462" r="7.5" fill="#ef4444" stroke="#334155" stroke-width="1"/>
+<circle cx="629.6998649230227" cy="170.39457078557462" r="8" fill="#334155" stroke="#334155" stroke-width="1"/>
+<circle cx="536.0288655133918" cy="175.57302333414555" r="7.5" fill="#ef4444" stroke="#334155" stroke-width="1"/>
+<circle cx="562.0288655133918" cy="175.57302333414555" r="7.5" fill="#ef4444" stroke="#334155" stroke-width="1"/>
+<circle cx="549.0288655133918" cy="175.57302333414555" r="8" fill="#334155" stroke="#334155" stroke-width="1"/>
+<text x="590" y="318" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="700">CO₂</text>
+<text x="360" y="350" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="600">V, T, P ដូចគ្នា → ចំនួនម៉ូលេគុលស្មើគ្នា (ម៉ាសខុសគ្នា)</text>
+</svg>

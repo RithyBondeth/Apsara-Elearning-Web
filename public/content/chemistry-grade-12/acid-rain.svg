@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="720" height="340" fill="#fbfaf5"/>
+<rect x="0" y="300" width="720" height="40" rx="0" fill="#d9f99d" stroke="none" stroke-width="1.5"/>
+<rect x="40" y="220" width="130" height="80" rx="0" fill="#e5e7eb" stroke="#334155" stroke-width="1.5"/>
+<rect x="140" y="140" width="22" height="80" rx="0" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+<path d="M40,220 L70,200 L70,220 L100,200 L100,220 L130,200 L130,220" fill="#e5e7eb" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="105" y="275" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">រោងចក្រ</text>
+<path d="M230,290 L230,272 L250,272 L262,256 L300,256 L314,272 L330,272 L330,290 Z" fill="#dbeafe" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="250" cy="292" r="8" fill="#334155" stroke="#334155" stroke-width="1"/>
+<circle cx="310" cy="292" r="8" fill="#334155" stroke="#334155" stroke-width="1"/>
+<path d="M228,284 C212,280 206,270 196,262" fill="none" stroke="#9ca3af" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="152" cy="128" r="12" fill="#d4d4d8" stroke="#a1a1aa" stroke-width="1"/>
+<circle cx="160" cy="108" r="15" fill="#d4d4d8" stroke="#a1a1aa" stroke-width="1"/>
+<circle cx="172" cy="86" r="18" fill="#d4d4d8" stroke="#a1a1aa" stroke-width="1"/>
+<circle cx="188" cy="254" r="8" fill="#d4d4d8" stroke="#a1a1aa" stroke-width="1"/>
+<circle cx="182" cy="238" r="10" fill="#d4d4d8" stroke="#a1a1aa" stroke-width="1"/>
+<text x="225" y="110" font-size="15" text-anchor="start" fill="#e11d48" font-weight="700">SO₂, NOₓ</text>
+<path d="M200,90 Q260,40 330,60" fill="none" stroke="#e11d48" stroke-width="2" marker-end="url(#ah-rose)"/>
+<circle cx="380" cy="70" r="30" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="420" cy="55" r="36" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="465" cy="65" r="32" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="500" cy="78" r="26" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="410" cy="85" r="26" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="455" cy="88" r="26" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>
+<text x="440" y="140" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="600">+ H₂O, O₂ → H₂SO₄, HNO₃</text>
+<line x1="395" y1="165" x2="391" y2="179" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+<line x1="413" y1="175" x2="409" y2="189" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+<line x1="431" y1="185" x2="427" y2="199" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+<line x1="449" y1="165" x2="445" y2="179" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+<line x1="467" y1="175" x2="463" y2="189" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+<line x1="485" y1="185" x2="481" y2="199" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+<line x1="503" y1="165" x2="499" y2="179" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+<line x1="404" y1="215" x2="400" y2="229" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+<line x1="422" y1="225" x2="418" y2="239" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+<line x1="440" y1="205" x2="436" y2="219" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+<line x1="458" y1="215" x2="454" y2="229" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+<line x1="476" y1="225" x2="472" y2="239" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+<line x1="494" y1="205" x2="490" y2="219" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+<line x1="512" y1="215" x2="508" y2="229" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+<rect x="596" y="270" width="8" height="30" rx="0" fill="#a16207" stroke="none" stroke-width="1.5"/>
+<path d="M574.0,274.0 L626.0,274.0 L600.0,210.0 Z" fill="#86efac" stroke="#15803d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="646" y="270" width="8" height="30" rx="0" fill="#a16207" stroke="none" stroke-width="1.5"/>
+<path d="M624.0,274.0 L676.0,274.0 L650.0,210.0 Z" fill="#86efac" stroke="#15803d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="470" cy="310" rx="80" ry="12" fill="#dbeafe" stroke="#2563eb"/>
+<text x="470" y="262" font-size="15" text-anchor="middle" fill="#e11d48" font-weight="700">ភ្លៀងអាស៊ីត (pH &lt; 5.6)</text>
+</svg>

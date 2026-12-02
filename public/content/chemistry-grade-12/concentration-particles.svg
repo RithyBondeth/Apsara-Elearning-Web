@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="720" height="300" fill="#fbfaf5"/>
+<rect x="60" y="40" width="240" height="180" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<circle cx="125.46952040400356" cy="96.44624880282208" r="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<circle cx="148.77819869667292" cy="66.25703841680661" r="7" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.3"/>
+<circle cx="225.1933033252135" cy="181.99405377497897" r="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<circle cx="92.87798990495503" cy="162.65772826271132" r="7" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.3"/>
+<circle cx="96.76535967271775" cy="87.05964629305527" r="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<circle cx="240.41860124096274" cy="95.57491986313835" r="7" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.3"/>
+<circle cx="150.45354079920799" cy="108.26648283516988" r="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<circle cx="183.85196990333498" cy="151.2697306764312" r="7" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.3"/>
+<text x="180" y="250" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="600">កំហាប់ទាប៖ ទង្គិចតិច</text>
+<rect x="420" y="40" width="240" height="180" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<circle cx="486.28338050097227" cy="82.50189654761925" r="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<circle cx="476.66557061020285" cy="121.78158728173003" r="7" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.3"/>
+<circle cx="514.7724446374923" cy="103.5603544046171" r="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<circle cx="518.0557576892897" cy="186.88717094017193" r="7" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.3"/>
+<circle cx="475.06713984534144" cy="173.23238661745563" r="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<circle cx="503.24246276635677" cy="72.79317449545488" r="7" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.3"/>
+<circle cx="461.8621401395649" cy="185.9929167968221" r="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<circle cx="603.337996727787" cy="100.41256705997512" r="7" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.3"/>
+<circle cx="629.0339814126492" cy="149.6322600939311" r="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<circle cx="572.400265247561" cy="95.06105059524998" r="7" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.3"/>
+<circle cx="442.91315616108477" cy="109.1666456614621" r="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<circle cx="534.7917775763199" cy="167.9603558103554" r="7" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.3"/>
+<circle cx="535.3315988369286" cy="136.52022348949686" r="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<circle cx="554.579670955427" cy="163.12239743536338" r="7" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.3"/>
+<circle cx="531.6018118243665" cy="69.57230561645702" r="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<circle cx="561.0838820412755" cy="71.66359171504155" r="7" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.3"/>
+<circle cx="560.4966381657869" cy="120.15512905316427" r="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<circle cx="507.79645916540176" cy="130.54754618322477" r="7" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.3"/>
+<circle cx="595.6091593857855" cy="76.8577848863788" r="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<circle cx="550.3836744278669" cy="198.03665679180995" r="7" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.3"/>
+<circle cx="636.5696740988642" cy="184.538347304333" r="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<circle cx="592.4280365835875" cy="142.26326451869681" r="7" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.3"/>
+<circle cx="533.0794380325824" cy="87.97532751457766" r="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<circle cx="442.6232922496274" cy="176.50434668874368" r="7" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.3"/>
+<circle cx="619.3810057640076" cy="78.70972071075812" r="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<circle cx="446.5867788204923" cy="149.70746734878048" r="7" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.3"/>
+<text x="540" y="250" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="600">កំហាប់ខ្ពស់៖ ទង្គិចញឹកញាប់</text>
+<text x="360" y="135" font-size="34" text-anchor="middle" fill="#64748b" font-weight="400">→</text>
+<text x="360" y="285" font-size="14" text-anchor="middle" fill="#64748b" font-weight="400">មាឌដូចគ្នា — ចំនួនភាគល្អិតខុសគ្នា</text>
+</svg>
