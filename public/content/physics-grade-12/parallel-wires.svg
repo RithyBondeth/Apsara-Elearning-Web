@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 350" width="700" height="350" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="700" height="350" fill="#fbfaf5"/>
+<line x1="100" y1="50" x2="100" y2="290" stroke="#b45309" stroke-width="5" stroke-linecap="round"/>
+<line x1="240" y1="50" x2="240" y2="290" stroke="#b45309" stroke-width="5" stroke-linecap="round"/>
+<line x1="85" y1="200" x2="85" y2="150" stroke="#e11d48" stroke-width="2" marker-end="url(#ah-rose)"/>
+<text x="75" y="175" font-size="14" text-anchor="end" fill="#e11d48" font-weight="400">I₁</text>
+<line x1="255" y1="200" x2="255" y2="150" stroke="#e11d48" stroke-width="2" marker-end="url(#ah-rose)"/>
+<text x="265" y="175" font-size="14" text-anchor="start" fill="#e11d48" font-weight="400">I₂</text>
+<line x1="110" y1="120" x2="150" y2="120" stroke="#059669" stroke-width="3" marker-end="url(#ah-emerald)"/>
+<line x1="230" y1="120" x2="190" y2="120" stroke="#059669" stroke-width="3" marker-end="url(#ah-emerald)"/>
+<text x="170" y="330" font-size="15" text-anchor="middle" fill="#059669" font-weight="600">ទិសដៅដូចគ្នា → ទាញ</text>
+<line x1="440" y1="50" x2="440" y2="290" stroke="#b45309" stroke-width="5" stroke-linecap="round"/>
+<line x1="580" y1="50" x2="580" y2="290" stroke="#b45309" stroke-width="5" stroke-linecap="round"/>
+<line x1="425" y1="200" x2="425" y2="150" stroke="#e11d48" stroke-width="2" marker-end="url(#ah-rose)"/>
+<text x="415" y="175" font-size="14" text-anchor="end" fill="#e11d48" font-weight="400">I₁</text>
+<line x1="595" y1="150" x2="595" y2="200" stroke="#e11d48" stroke-width="2" marker-end="url(#ah-rose)"/>
+<text x="605" y="175" font-size="14" text-anchor="start" fill="#e11d48" font-weight="400">I₂</text>
+<line x1="430" y1="120" x2="390" y2="120" stroke="#d97706" stroke-width="3" marker-end="url(#ah-amber)"/>
+<line x1="590" y1="120" x2="630" y2="120" stroke="#d97706" stroke-width="3" marker-end="url(#ah-amber)"/>
+<text x="510" y="330" font-size="15" text-anchor="middle" fill="#d97706" font-weight="600">ទិសដៅផ្ទុយគ្នា → ច្រាន</text>
+</svg>

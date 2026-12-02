@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" width="700" height="330" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="700" height="330" fill="#fbfaf5"/>
+<circle cx="152.9917689437661" cy="208.3783561431355" r="8" fill="#94a3b8" stroke="#334155" stroke-width="0.8"/>
+<circle cx="109.46900300484026" cy="154.43181415906582" r="8" fill="#e11d48" stroke="#334155" stroke-width="0.8"/>
+<circle cx="185.78553443944386" cy="181.61310865413645" r="8" fill="#94a3b8" stroke="#334155" stroke-width="0.8"/>
+<circle cx="174.15408752660574" cy="180.9744037615794" r="8" fill="#e11d48" stroke="#334155" stroke-width="0.8"/>
+<circle cx="108.24228222323549" cy="158.53727541549233" r="8" fill="#94a3b8" stroke="#334155" stroke-width="0.8"/>
+<circle cx="124.64377759511183" cy="148.5828645234524" r="8" fill="#e11d48" stroke="#334155" stroke-width="0.8"/>
+<circle cx="110.36065323569564" cy="164.6697073002441" r="8" fill="#94a3b8" stroke="#334155" stroke-width="0.8"/>
+<circle cx="175.94051725758703" cy="155.750954654253" r="8" fill="#e11d48" stroke="#334155" stroke-width="0.8"/>
+<circle cx="137.45126886646648" cy="196.516012301196" r="8" fill="#94a3b8" stroke="#334155" stroke-width="0.8"/>
+<circle cx="131.44920206676207" cy="160.04984364029931" r="8" fill="#e11d48" stroke="#334155" stroke-width="0.8"/>
+<circle cx="139.56280029306305" cy="211.51216661529162" r="8" fill="#94a3b8" stroke="#334155" stroke-width="0.8"/>
+<circle cx="180.6472655203532" cy="187.161567295611" r="8" fill="#e11d48" stroke="#334155" stroke-width="0.8"/>
+<circle cx="141.36620817368294" cy="170.98018977438406" r="8" fill="#94a3b8" stroke="#334155" stroke-width="0.8"/>
+<circle cx="120.94700405174189" cy="196.98589151964458" r="8" fill="#e11d48" stroke="#334155" stroke-width="0.8"/>
+<circle cx="136.80976929482247" cy="135.08836279203044" r="8" fill="#94a3b8" stroke="#334155" stroke-width="0.8"/>
+<circle cx="136.6092276838505" cy="133.86905824725824" r="8" fill="#e11d48" stroke="#334155" stroke-width="0.8"/>
+<circle cx="156.9791053649768" cy="212.48765408594227" r="8" fill="#94a3b8" stroke="#334155" stroke-width="0.8"/>
+<circle cx="126.36914520050085" cy="156.87182061737147" r="8" fill="#e11d48" stroke="#334155" stroke-width="0.8"/>
+<circle cx="181.78889500754434" cy="177.28312252648183" r="8" fill="#94a3b8" stroke="#334155" stroke-width="0.8"/>
+<circle cx="133.1212056687505" cy="162.00721585055706" r="8" fill="#e11d48" stroke="#334155" stroke-width="0.8"/>
+<circle cx="171.6323393951771" cy="201.93204719702229" r="8" fill="#94a3b8" stroke="#334155" stroke-width="0.8"/>
+<circle cx="154.94453576647993" cy="161.48262766845917" r="8" fill="#e11d48" stroke="#334155" stroke-width="0.8"/>
+<circle cx="130.72268576229303" cy="170.24702748484046" r="8" fill="#94a3b8" stroke="#334155" stroke-width="0.8"/>
+<circle cx="137.61056502177883" cy="142.25022290137537" r="8" fill="#e11d48" stroke="#334155" stroke-width="0.8"/>
+<circle cx="103.73134579296186" cy="174.16423196072714" r="8" fill="#94a3b8" stroke="#334155" stroke-width="0.8"/>
+<circle cx="181.09718970415304" cy="149.60083407145808" r="8" fill="#e11d48" stroke="#334155" stroke-width="0.8"/>
+<circle cx="179.18219982200046" cy="191.87747920154683" r="8" fill="#94a3b8" stroke="#334155" stroke-width="0.8"/>
+<circle cx="156.12315267461884" cy="193.69977589298753" r="8" fill="#e11d48" stroke="#334155" stroke-width="0.8"/>
+<circle cx="142.41030411960898" cy="210.65597147246174" r="8" fill="#94a3b8" stroke="#334155" stroke-width="0.8"/>
+<circle cx="149.06223838479102" cy="182.36832270168208" r="8" fill="#e11d48" stroke="#334155" stroke-width="0.8"/>
+<circle cx="150.05583784871936" cy="156.07252913539716" r="8" fill="#94a3b8" stroke="#334155" stroke-width="0.8"/>
+<circle cx="158.1088785076756" cy="180.59040858773537" r="8" fill="#e11d48" stroke="#334155" stroke-width="0.8"/>
+<circle cx="155.1936007193611" cy="124.49118879973662" r="8" fill="#94a3b8" stroke="#334155" stroke-width="0.8"/>
+<circle cx="164.70223791276808" cy="208.0038490456727" r="8" fill="#e11d48" stroke="#334155" stroke-width="0.8"/>
+<circle cx="132.021095029652" cy="209.52891512618604" r="8" fill="#94a3b8" stroke="#334155" stroke-width="0.8"/>
+<circle cx="103.86794694671215" cy="175.9811602211991" r="8" fill="#e11d48" stroke="#334155" stroke-width="0.8"/>
+<circle cx="143.71410533532548" cy="123.2956769997013" r="8" fill="#94a3b8" stroke="#334155" stroke-width="0.8"/>
+<circle cx="129.58257176295228" cy="166.23268701124974" r="8" fill="#e11d48" stroke="#334155" stroke-width="0.8"/>
+<circle cx="165.25681829440174" cy="132.43080574239073" r="8" fill="#94a3b8" stroke="#334155" stroke-width="0.8"/>
+<circle cx="170.63874721194892" cy="159.62879633171764" r="8" fill="#e11d48" stroke="#334155" stroke-width="0.8"/>
+<text x="150" y="280" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ណ្វៃយ៉ូមេ (មិនស៊ីប)</text>
+<line x1="230" y1="170" x2="400" y2="50" stroke="#e11d48" stroke-width="2" marker-end="url(#ah-rose)"/>
+<circle cx="430.744831271069" cy="58.98944408023745" r="7" fill="#94a3b8" stroke="#334155" stroke-width="0.8"/>
+<circle cx="434.28730725407274" cy="60.62325853903611" r="7" fill="#e11d48" stroke="#334155" stroke-width="0.8"/>
+<circle cx="429.0628291019148" cy="45.543724909834566" r="7" fill="#94a3b8" stroke="#334155" stroke-width="0.8"/>
+<circle cx="432.5060219025105" cy="58.79046915028515" r="7" fill="#e11d48" stroke="#334155" stroke-width="0.8"/>
+<text x="470" y="55" font-size="15" text-anchor="start" fill="#e11d48" font-weight="700">α = ⁴₂He</text>
+<text x="470" y="74" font-size="12" text-anchor="start" fill="#64748b" font-weight="400">ប្រូតុង 2 + ណឺត្រុង 2</text>
+<line x1="230" y1="170" x2="400" y2="130" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+<circle cx="430" cy="130" r="7" fill="#2563eb" stroke="#334155" stroke-width="1.2"/>
+<text x="430" y="133.24" font-size="11" text-anchor="middle" fill="#fff" font-weight="700">−</text>
+<text x="470" y="135" font-size="15" text-anchor="start" fill="#2563eb" font-weight="700">β⁻ = ⁰₋₁e</text>
+<text x="470" y="154" font-size="12" text-anchor="start" fill="#64748b" font-weight="400">អេឡិចត្រុង</text>
+<line x1="230" y1="170" x2="400" y2="210" stroke="#d97706" stroke-width="2" marker-end="url(#ah-amber)"/>
+<circle cx="430" cy="210" r="7" fill="#d97706" stroke="#334155" stroke-width="1.2"/>
+<text x="430" y="213.24" font-size="11" text-anchor="middle" fill="#fff" font-weight="700">+</text>
+<text x="470" y="215" font-size="15" text-anchor="start" fill="#d97706" font-weight="700">β⁺ = ⁰₊₁e</text>
+<text x="470" y="234" font-size="12" text-anchor="start" fill="#64748b" font-weight="400">ប៉ូស៊ីត្រុង</text>
+<line x1="230" y1="170" x2="400" y2="290" stroke="#7c3aed" stroke-width="2" marker-end="url(#ah-violet)"/>
+<path d="M410.0,290.0 L410.3,289.1 L410.5,288.1 L410.8,287.3 L411.0,286.5 L411.3,285.8 L411.5,285.1 L411.8,284.7 L412.0,284.3 L412.3,284.1 L412.5,284.0 L412.8,284.1 L413.0,284.3 L413.3,284.7 L413.5,285.1 L413.8,285.8 L414.0,286.5 L414.3,287.3 L414.5,288.1 L414.8,289.1 L415.0,290.0 L415.3,290.9 L415.5,291.9 L415.8,292.7 L416.0,293.5 L416.3,294.2 L416.5,294.9 L416.8,295.3 L417.0,295.7 L417.3,295.9 L417.5,296.0 L417.8,295.9 L418.0,295.7 L418.3,295.3 L418.5,294.9 L418.8,294.2 L419.0,293.5 L419.3,292.7 L419.5,291.9 L419.8,290.9 L420.0,290.0 L420.3,289.1 L420.5,288.1 L420.8,287.3 L421.0,286.5 L421.3,285.8 L421.5,285.1 L421.8,284.7 L422.0,284.3 L422.3,284.1 L422.5,284.0 L422.8,284.1 L423.0,284.3 L423.3,284.7 L423.5,285.1 L423.8,285.8 L424.0,286.5 L424.3,287.3 L424.5,288.1 L424.8,289.1 L425.0,290.0 L425.3,290.9 L425.5,291.9 L425.8,292.7 L426.0,293.5 L426.3,294.2 L426.5,294.9 L426.8,295.3 L427.0,295.7 L427.3,295.9 L427.5,296.0 L427.8,295.9 L428.0,295.7 L428.3,295.3 L428.5,294.9 L428.8,294.2 L429.0,293.5 L429.3,292.7 L429.5,291.9 L429.8,290.9 L430.0,290.0 L430.3,289.1 L430.5,288.1 L430.8,287.3 L431.0,286.5 L431.3,285.8 L431.5,285.1 L431.8,284.7 L432.0,284.3 L432.3,284.1 L432.5,284.0 L432.8,284.1 L433.0,284.3 L433.3,284.7 L433.5,285.1 L433.8,285.8 L434.0,286.5 L434.3,287.3 L434.5,288.1 L434.8,289.1 L435.0,290.0 L435.3,290.9 L435.5,291.9 L435.8,292.7 L436.0,293.5 L436.3,294.2 L436.5,294.9 L436.8,295.3 L437.0,295.7 L437.3,295.9 L437.5,296.0 L437.8,295.9 L438.0,295.7 L438.3,295.3 L438.5,294.9 L438.8,294.2 L439.0,293.5 L439.3,292.7 L439.5,291.9 L439.8,290.9 L440.0,290.0 L440.3,289.1 L440.5,288.1 L440.8,287.3 L441.0,286.5 L441.3,285.8 L441.5,285.1 L441.8,284.7 L442.0,284.3 L442.3,284.1 L442.5,284.0 L442.8,284.1 L443.0,284.3 L443.3,284.7 L443.5,285.1 L443.8,285.8 L444.0,286.5 L444.3,287.3 L444.5,288.1 L444.8,289.1 L445.0,290.0 L445.3,290.9 L445.5,291.9 L445.8,292.7 L446.0,293.5 L446.3,294.2 L446.5,294.9 L446.8,295.3 L447.0,295.7 L447.3,295.9 L447.5,296.0 L447.8,295.9 L448.0,295.7 L448.3,295.3 L448.5,294.9 L448.8,294.2 L449.0,293.5 L449.3,292.7 L449.5,291.9 L449.8,290.9 L450.0,290.0" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="470" y="295" font-size="15" text-anchor="start" fill="#7c3aed" font-weight="700">γ</text>
+<text x="470" y="314" font-size="12" text-anchor="start" fill="#64748b" font-weight="400">ផូតុងថាមពលខ្ពស់</text>
+</svg>

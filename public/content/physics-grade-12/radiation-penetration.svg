@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 320" width="690" height="320" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="690" height="320" fill="#fbfaf5"/>
+<rect x="30" y="80" width="60" height="200" rx="6" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+<text x="60" y="300" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ប្រភព</text>
+<rect x="230" y="60" width="10" height="240" rx="0" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="235" y="50" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ក្រដាស</text>
+<rect x="380" y="60" width="22" height="240" rx="0" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+<text x="391" y="50" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">អាលុយមីញ៉ូម</text>
+<rect x="540" y="60" width="50" height="240" rx="0" fill="#475569" stroke="#334155" stroke-width="1.5"/>
+<text x="565" y="50" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">សំណ</text>
+<line x1="92" y1="120" x2="226" y2="120" stroke="#e11d48" stroke-width="3" marker-end="url(#ah-rose)"/>
+<text x="150" y="108" font-size="18" text-anchor="middle" fill="#e11d48" font-weight="700">α</text>
+<line x1="92" y1="180" x2="376" y2="180" stroke="#2563eb" stroke-width="3" marker-end="url(#ah-blue)"/>
+<text x="150" y="168" font-size="18" text-anchor="middle" fill="#2563eb" font-weight="700">β</text>
+<line x1="92" y1="240" x2="536" y2="240" stroke="#7c3aed" stroke-width="3" marker-end="url(#ah-violet)"/>
+<text x="150" y="228" font-size="18" text-anchor="middle" fill="#7c3aed" font-weight="700">γ</text>
+<line x1="590" y1="240" x2="660" y2="240" stroke="#7c3aed" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="630" y="270" font-size="11" text-anchor="middle" fill="#7c3aed" font-weight="400">ខ្សោយខ្លាំង</text>
+</svg>

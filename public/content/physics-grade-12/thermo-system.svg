@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 360" width="700" height="360" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="700" height="360" fill="#fbfaf5"/>
+<text x="150" y="30" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(ក)</text>
+<path d="M80,60 L80,270 L220,270 L220,60" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="83" y="134" width="134" height="133" rx="0" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<circle cx="121.09536931384355" cy="205.57460244512185" r="4" fill="#0891b2" stroke="none" stroke-width="0"/>
+<circle cx="191.10244346782565" cy="230.6807595049031" r="4" fill="#0891b2" stroke="none" stroke-width="0"/>
+<circle cx="137.18237585853785" cy="240.14340973226354" r="4" fill="#0891b2" stroke="none" stroke-width="0"/>
+<circle cx="165.0520729739219" cy="187.7343943552114" r="4" fill="#0891b2" stroke="none" stroke-width="0"/>
+<circle cx="98.73158528003842" cy="227.95573295792565" r="4" fill="#0891b2" stroke="none" stroke-width="0"/>
+<circle cx="154.88539402838796" cy="226.4625794882886" r="4" fill="#0891b2" stroke="none" stroke-width="0"/>
+<circle cx="171.0902206134051" cy="245.43400515103713" r="4" fill="#0891b2" stroke="none" stroke-width="0"/>
+<circle cx="113.39150708634406" cy="184.30037386482581" r="4" fill="#0891b2" stroke="none" stroke-width="0"/>
+<circle cx="140.21115326322615" cy="195.85294852266088" r="4" fill="#0891b2" stroke="none" stroke-width="0"/>
+<circle cx="192.09194661583751" cy="253.40820395154878" r="4" fill="#0891b2" stroke="none" stroke-width="0"/>
+<circle cx="123.68534602690488" cy="166.5629108599387" r="4" fill="#0891b2" stroke="none" stroke-width="0"/>
+<circle cx="168.9134555030614" cy="145.48871031263843" r="4" fill="#0891b2" stroke="none" stroke-width="0"/>
+<circle cx="193.34314403589815" cy="162.79383037937805" r="4" fill="#0891b2" stroke="none" stroke-width="0"/>
+<circle cx="200.2190987765789" cy="191.35856201173738" r="4" fill="#0891b2" stroke="none" stroke-width="0"/>
+<circle cx="111.10798000358045" cy="246.3829367631115" r="4" fill="#0891b2" stroke="none" stroke-width="0"/>
+<circle cx="143.78309518564492" cy="172.4813626310788" r="4" fill="#0891b2" stroke="none" stroke-width="0"/>
+<circle cx="181.96696544066072" cy="179.1175927896984" r="4" fill="#0891b2" stroke="none" stroke-width="0"/>
+<circle cx="203.96064216736704" cy="213.8711136369966" r="4" fill="#0891b2" stroke="none" stroke-width="0"/>
+<rect x="83" y="120" width="134" height="14" rx="0" fill="#64748b" stroke="#334155" stroke-width="1.5"/>
+<text x="245" y="132" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">P</text>
+<line x1="240" y1="127" x2="220" y2="127" stroke="#1f2937" stroke-width="2" marker-end="url(#ah-ink)"/>
+<text x="150" y="205" font-size="16" text-anchor="middle" fill="#64748b" font-weight="700">C</text>
+<text x="150" y="300" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="400">ប្រព័ន្ធ៖ ឧស្ម័ន G</text>
+<text x="440" y="30" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(ខ)</text>
+<path d="M370,60 L370,270 L510,270 L510,60" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="373" y="134" width="134" height="133" rx="0" fill="#bfdbfe" stroke="none" stroke-width="1.5"/>
+<rect x="400" y="170" width="22" height="18" rx="3" fill="#f0f9ff" stroke="#0891b2" stroke-width="1.5"/>
+<rect x="450" y="200" width="22" height="18" rx="3" fill="#f0f9ff" stroke="#0891b2" stroke-width="1.5"/>
+<rect x="420" y="235" width="22" height="18" rx="3" fill="#f0f9ff" stroke="#0891b2" stroke-width="1.5"/>
+<rect x="475" y="160" width="22" height="18" rx="3" fill="#f0f9ff" stroke="#0891b2" stroke-width="1.5"/>
+<rect x="373" y="120" width="134" height="14" rx="0" fill="#64748b" stroke="#334155" stroke-width="1.5"/>
+<text x="535" y="132" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">P</text>
+<line x1="530" y1="127" x2="510" y2="127" stroke="#1f2937" stroke-width="2" marker-end="url(#ah-ink)"/>
+<text x="440" y="205" font-size="16" text-anchor="middle" fill="#64748b" font-weight="700">C</text>
+<text x="440" y="300" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="400">ប្រព័ន្ធ៖ ល្បាយទឹកកក-ទឹក</text>
+<text x="350" y="340" font-size="14" text-anchor="middle" fill="#64748b" font-weight="400">អ្វីៗដែលនៅជុំវិញប្រព័ន្ធ (ស៊ីឡាំង C ពីស្តុង P ខ្យល់…) = មជ្ឈដ្ឋានក្រៅ</text>
+</svg>
