@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 375" width="700" height="375" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="700" height="375" fill="#fbfaf5"/>
+<line x1="210" y1="150" x2="490" y2="150" stroke="#2563eb" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="210" y1="165" x2="490" y2="165" stroke="#2563eb" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="210" y1="180" x2="490" y2="180" stroke="#2563eb" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="210" y1="195" x2="490" y2="195" stroke="#2563eb" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="210" y1="210" x2="490" y2="210" stroke="#2563eb" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="460" y1="180" x2="495" y2="180" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+<path d="M500,160 C620,55 80,55 200,160" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M500,200 C620,305 80,305 200,200" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M500,160 C620,20 80,20 200,160" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M500,200 C620,340 80,340 200,200" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200,230 C190,170 205,125 212.5,130 C222.5,135 227.5,210 225,230" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M225,230 C215,170 230,125 237.5,130 C247.5,135 252.5,210 250,230" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M250,230 C240,170 255,125 262.5,130 C272.5,135 277.5,210 275,230" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M275,230 C265,170 280,125 287.5,130 C297.5,135 302.5,210 300,230" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M300,230 C290,170 305,125 312.5,130 C322.5,135 327.5,210 325,230" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M325,230 C315,170 330,125 337.5,130 C347.5,135 352.5,210 350,230" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M350,230 C340,170 355,125 362.5,130 C372.5,135 377.5,210 375,230" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M375,230 C365,170 380,125 387.5,130 C397.5,135 402.5,210 400,230" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M400,230 C390,170 405,125 412.5,130 C422.5,135 427.5,210 425,230" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M425,230 C415,170 430,125 437.5,130 C447.5,135 452.5,210 450,230" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M450,230 C440,170 455,125 462.5,130 C472.5,135 477.5,210 475,230" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M475,230 C465,170 480,125 487.5,130 C497.5,135 502.5,210 500,230" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="530" y="185" font-size="18" text-anchor="start" fill="#dc2626" font-weight="700">N</text>
+<text x="170" y="185" font-size="18" text-anchor="end" fill="#2563eb" font-weight="700">S</text>
+<line x1="200" y1="230" x2="180" y2="330" stroke="#b45309" stroke-width="2" stroke-linecap="round"/>
+<line x1="500" y1="230" x2="520" y2="330" stroke="#b45309" stroke-width="2" stroke-linecap="round"/>
+<line x1="182" y1="300" x2="186" y2="270" stroke="#e11d48" stroke-width="2" marker-end="url(#ah-rose)"/>
+<text x="170" y="320" font-size="15" text-anchor="middle" fill="#e11d48" font-weight="700">I</text>
+<text x="350" y="355" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="600">ខាងក្នុង៖ B = μ₀(N/L)I — ដែនឯកសណ្ឋាន</text>
+</svg>

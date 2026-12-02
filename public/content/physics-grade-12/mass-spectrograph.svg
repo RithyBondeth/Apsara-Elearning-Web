@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" width="700" height="400" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="700" height="400" fill="#fbfaf5"/>
+<rect x="20" y="160" width="110" height="70" rx="8" fill="#fff" stroke="#334155" stroke-width="2"/>
+<text x="75" y="191" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="600">បន្ទប់</text>
+<text x="75" y="211" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">អ៊ីយ៉ុងកម្ម</text>
+<rect x="130" y="160" width="120" height="70" rx="0" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="190" y="182" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">បន្ទប់ពន្លឿន</text>
+<text x="190" y="222" font-size="12" text-anchor="middle" fill="#d97706" font-weight="400">តង់ស្យុង V</text>
+<line x1="150" y1="200" x2="230" y2="200" stroke="#d97706" stroke-width="2" marker-end="url(#ah-amber)"/>
+<text x="190" y="152" font-size="13" text-anchor="middle" fill="#d97706" font-weight="400">E</text>
+<rect x="250" y="60" width="380" height="270" rx="0" fill="#eff6ff" stroke="#334155" stroke-width="2"/>
+<circle cx="290" cy="100" r="6" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="290" cy="100" r="1.8" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="290" cy="175" r="6" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="290" cy="175" r="1.8" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="290" cy="250" r="6" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="290" cy="250" r="1.8" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="365" cy="100" r="6" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="365" cy="100" r="1.8" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="365" cy="175" r="6" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="365" cy="175" r="1.8" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="365" cy="250" r="6" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="365" cy="250" r="1.8" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="440" cy="100" r="6" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="440" cy="100" r="1.8" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="440" cy="175" r="6" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="440" cy="175" r="1.8" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="440" cy="250" r="6" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="440" cy="250" r="1.8" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="515" cy="100" r="6" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="515" cy="100" r="1.8" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="515" cy="175" r="6" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="515" cy="175" r="1.8" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="515" cy="250" r="6" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="515" cy="250" r="1.8" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="590" cy="100" r="6" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="590" cy="100" r="1.8" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="590" cy="175" r="6" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="590" cy="175" r="1.8" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="590" cy="250" r="6" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="590" cy="250" r="1.8" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<line x1="250" y1="205" x2="300" y2="205" stroke="#e11d48" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M300,205 A60,60 0 0 0 300,85 L256,85" fill="none" stroke="#e11d48" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M300,205 A70,70 0 0 0 300,65 L256,65" fill="none" stroke="#0891b2" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="244" y="60" width="12" height="140" rx="0" fill="#1f2937" stroke="none" stroke-width="1.5"/>
+<text x="236" y="120" font-size="13" text-anchor="end" fill="#1f2937" font-weight="400">ភីលរូបថត</text>
+<text x="470" y="360" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="400">បន្ទប់លំងាក (ដែន B)</text>
+<text x="470" y="390" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">R = √(2Vm/qB²) ∝ √m</text>
+</svg>

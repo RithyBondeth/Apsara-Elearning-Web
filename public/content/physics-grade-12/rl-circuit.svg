@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="720" height="380" fill="#fbfaf5"/>
+<path d="M100,80 L500,80 L500,320 L100,320 L100,80" fill="none" stroke="#334155" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="84" y="180" width="32" height="40" rx="0" fill="#fbfaf5" stroke="none" stroke-width="1.5"/>
+<line x1="84" y1="195" x2="116" y2="195" stroke="#334155" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="92" y1="205" x2="108" y2="205" stroke="#334155" stroke-width="4.5" stroke-linecap="round"/>
+<circle cx="200" cy="80" r="3" fill="#334155" stroke="#334155" stroke-width="1"/>
+<circle cx="240" cy="80" r="3" fill="#334155" stroke="#334155" stroke-width="1"/>
+<line x1="200" y1="80" x2="236" y2="66" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<text x="220" y="62" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">K</text>
+<rect x="470" y="100" width="60" height="90" rx="0" fill="#fbfaf5" stroke="none" stroke-width="1.5"/>
+<path d="M500,100 a12,12 0 0 1 0,24 a12,12 0 0 1 0,24 a12,12 0 0 1 0,24 a12,12 0 0 1 0,18" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="540" y="145" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">(L, r)</text>
+<text x="510" y="96" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">A</text>
+<text x="510" y="205" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">B</text>
+<rect x="488" y="225" width="24" height="60" rx="0" fill="#fff" stroke="#334155" stroke-width="2"/>
+<text x="540" y="260" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">r′</text>
+<text x="510" y="335" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">M</text>
+<line x1="620" y1="300" x2="620" y2="220" stroke="#059669" stroke-width="2" marker-end="url(#ah-emerald)"/>
+<text x="630" y="265" font-size="13" text-anchor="start" fill="#059669" font-weight="400">V_BM = r′i</text>
+<text x="130" y="205" font-size="16" text-anchor="start" fill="#1f2937" font-weight="400" font-style="italic">E</text>
+<text x="300" y="360" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">Y₁ វាស់ V_AM, Y₂ វាស់ V_BM (រូបរាងនៃចរន្ត)</text>
+</svg>

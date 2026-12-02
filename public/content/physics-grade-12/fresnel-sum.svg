@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" width="700" height="330" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="700" height="330" fill="#fbfaf5"/>
+<line x1="70" y1="300" x2="510" y2="300" stroke="#1f2937" stroke-width="2" marker-end="url(#ah-ink)"/>
+<text x="520" y="305" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="400" font-style="italic">x</text>
+<line x1="90" y1="320" x2="90" y2="10" stroke="#1f2937" stroke-width="2" marker-end="url(#ah-ink)"/>
+<text x="90" y="2" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="400" font-style="italic">y</text>
+<line x1="310" y1="210" x2="380" y2="40" stroke="#64748b" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="160" y1="130" x2="380" y2="40" stroke="#64748b" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="90" y1="300" x2="310" y2="210" stroke="#0891b2" stroke-width="2.6" marker-end="url(#ah-cyan)"/>
+<text x="324" y="216" font-size="14" text-anchor="start" fill="#0891b2" font-weight="400">A₁ (a₁, φ₁)</text>
+<line x1="90" y1="300" x2="160" y2="130" stroke="#d97706" stroke-width="2.6" marker-end="url(#ah-amber)"/>
+<text x="150" y="124" font-size="14" text-anchor="end" fill="#d97706" font-weight="400">A₂ (a₂, φ₂)</text>
+<line x1="90" y1="300" x2="380" y2="40" stroke="#7c3aed" stroke-width="3.2" marker-end="url(#ah-violet)"/>
+<text x="390" y="34" font-size="15" text-anchor="start" fill="#7c3aed" font-weight="700">A (a, φ)</text>
+<line x1="310" y1="210" x2="90" y2="210" stroke="#0891b2" stroke-width="1" stroke-linecap="round" stroke-dasharray="2 4"/>
+<line x1="160" y1="130" x2="90" y2="130" stroke="#d97706" stroke-width="1" stroke-linecap="round" stroke-dasharray="2 4"/>
+<line x1="380" y1="40" x2="90" y2="40" stroke="#7c3aed" stroke-width="1" stroke-linecap="round" stroke-dasharray="2 4"/>
+<text x="82" y="215" font-size="13" text-anchor="end" fill="#0891b2" font-weight="400">y₁</text>
+<text x="82" y="135" font-size="13" text-anchor="end" fill="#d97706" font-weight="400">y₂</text>
+<text x="82" y="45" font-size="13" text-anchor="end" fill="#7c3aed" font-weight="400">y</text>
+<text x="530" y="120" font-size="17" text-anchor="middle" fill="#7c3aed" font-weight="700">OA = OA₁ + OA₂</text>
+<text x="530" y="150" font-size="16" text-anchor="middle" fill="#7c3aed" font-weight="400">y = y₁ + y₂</text>
+</svg>

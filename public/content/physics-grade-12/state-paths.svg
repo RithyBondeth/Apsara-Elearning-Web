@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 345" width="700" height="345" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="700" height="345" fill="#fbfaf5"/>
+<circle cx="120" cy="170" r="50" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="120" y="176" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="600">ភាពដើម</text>
+<circle cx="580" cy="170" r="50" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text x="580" y="176" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="600">ភាពស្រេច</text>
+<path d="M160,140 Q350,30 535,140" fill="none" stroke="#e11d48" stroke-width="2" marker-end="url(#ah-rose)"/>
+<text x="350" y="70" font-size="14" text-anchor="middle" fill="#e11d48" font-weight="400">បំលែង I (Q₁, W₁)</text>
+<line x1="172" y1="170" x2="526" y2="170" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+<text x="350" y="162" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="400">បំលែង II (Q₂, W₂)</text>
+<path d="M160,200 C220,260 260,210 300,250 S380,210 420,260 S500,230 540,200" fill="none" stroke="#d97706" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="530" y1="208" x2="540" y2="200" stroke="#d97706" stroke-width="2" marker-end="url(#ah-amber)"/>
+<text x="350" y="285" font-size="14" text-anchor="middle" fill="#d97706" font-weight="400">បំលែង III (Q₃, W₃)</text>
+<text x="350" y="325" font-size="16" text-anchor="middle" fill="#7c3aed" font-weight="700">ΔU = Q₁ − W₁ = Q₂ − W₂ = Q₃ − W₃</text>
+</svg>
