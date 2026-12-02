@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="720" height="300" fill="#fbfaf5"/>
+<rect x="30" y="40" width="190" height="190" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="125" y="262" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">រឹង</text>
+<text x="125" y="286" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">ជិតគ្នាបំផុត រៀបរយ</text>
+<circle cx="56" cy="66" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="56" cy="94" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="56" cy="122" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="56" cy="150" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="56" cy="178" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="56" cy="206" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="84" cy="66" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="84" cy="94" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="84" cy="122" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="84" cy="150" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="84" cy="178" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="84" cy="206" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="112" cy="66" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="112" cy="94" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="112" cy="122" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="112" cy="150" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="112" cy="178" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="112" cy="206" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="140" cy="66" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="140" cy="94" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="140" cy="122" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="140" cy="150" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="140" cy="178" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="140" cy="206" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="168" cy="66" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="168" cy="94" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="168" cy="122" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="168" cy="150" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="168" cy="178" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="168" cy="206" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="196" cy="66" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="196" cy="94" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="196" cy="122" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="196" cy="150" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="196" cy="178" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="196" cy="206" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<rect x="265" y="40" width="190" height="190" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="360" y="262" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">រាវ</text>
+<text x="360" y="286" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">ជិតគ្នា រំកិលបាន</text>
+<circle cx="319.6931356936693" cy="101.74987172009423" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="287.2784323990345" cy="195.99865132709965" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="392.9398289322853" cy="95.30106513528153" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="324.4715581089258" cy="137.1511100162752" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="417.9552946984768" cy="215.67657191073522" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="423.44437293708324" cy="140.89010399067774" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="352.8821540623903" cy="191.775030430872" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="384.2794767767191" cy="215.00527325319126" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="370.0315134227276" cy="140.9038085467182" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="306.13487146794796" cy="175.06961265811697" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="429.2435310035944" cy="176.29938981728628" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="430.79932913184166" cy="99.01391919469461" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="334.23920907080173" cy="217.76517967926338" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="301.4681339263916" cy="125.2581958915107" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="386.13961912691593" cy="160.92971063451841" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="338.8309873640537" cy="160.69808458676562" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="380.0942827016115" cy="117.3688801494427" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="399.2623271048069" cy="189.77094104280695" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="295.49128971993923" cy="152.39346547285095" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="356.2938956916332" cy="101.77880555158481" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="283.62575702369213" cy="90.79684864962474" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="298.96274395287037" cy="219.30858460487798" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="398.0489207804203" cy="136.82673511793837" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="315.87354704737663" cy="198.606802073773" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="348.13792921602726" cy="126.07433653669432" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<rect x="500" y="40" width="190" height="190" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="595" y="262" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">ឧស្ម័ន</text>
+<text x="595" y="286" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">ឆ្ងាយពីគ្នា រត់គ្រប់ទិស</text>
+<circle cx="558.7548616155982" cy="129.08021979499608" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<line x1="559.9570556051059" y1="144.03196650270857" x2="561.4798346584823" y2="162.97084566581108" stroke="#64748b" stroke-width="1.4" marker-end="url(#ah-mute)"/>
+<circle cx="625.9037820529193" cy="85.8711516438052" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<line x1="611.6578158988207" y1="81.1751482008469" x2="593.6129254369623" y2="75.22687717309972" stroke="#64748b" stroke-width="1.4" marker-end="url(#ah-mute)"/>
+<circle cx="657.609028974548" cy="142.0033756783232" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<line x1="668.1258582349534" y1="131.3077549713478" x2="681.4471752981335" y2="117.75996874251227" stroke="#64748b" stroke-width="1.4" marker-end="url(#ah-mute)"/>
+<circle cx="596.258014831692" cy="185.18723829183728" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<line x1="598.9683147384071" y1="170.43412762270515" x2="602.4013612869129" y2="151.74685410847115" stroke="#64748b" stroke-width="1.4" marker-end="url(#ah-mute)"/>
+<circle cx="560.8502141851932" cy="75.81612487789243" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<line x1="549.6940400588011" y1="85.84307749878475" x2="535.5628861653711" y2="98.54388415191502" stroke="#64748b" stroke-width="1.4" marker-end="url(#ah-mute)"/>
+<circle cx="526.6246852185577" cy="187.21293597947806" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<line x1="536.5401269723839" y1="175.95753661621777" x2="549.0996865272305" y2="161.70069742275473" stroke="#64748b" stroke-width="1.4" marker-end="url(#ah-mute)"/>
+<circle cx="650.9590572863817" cy="197.87913073319942" r="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<line x1="641.1699082173255" y1="186.5137200277389" x2="628.770319396521" y2="172.11753313415562" stroke="#64748b" stroke-width="1.4" marker-end="url(#ah-mute)"/>
+</svg>

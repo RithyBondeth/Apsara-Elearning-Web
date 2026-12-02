@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" width="720" height="350" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="720" height="350" fill="#fbfaf5"/>
+<text x="95" y="28" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(ក)</text>
+<path d="M37,192 L153,192 L153,262 Q153,268 147,268 L43,268 Q37,268 37,262 Z" fill="#fef9c3" opacity="0.85"/>
+<path d="M29,150 L35,156 L35,262 Q35,270 43,270 L147,270 Q155,270 155,262 L155,150" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="30" y="50" width="80" height="44" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<rect x="38" y="58" width="64" height="28" rx="3" fill="#a7f3d0" stroke="none" stroke-width="1.5"/>
+<text x="70" y="78" font-size="18" text-anchor="middle" fill="#064e3b" font-weight="700">4.7</text>
+<path d="M110,72 C140,72 125,120 125,140" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="119" y="140" width="12" height="110" rx="5" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+<text x="95" y="300" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">CH₃COOH + CH₃COONa</text>
+<text x="335" y="28" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(ខ)</text>
+<path d="M277,192 L393,192 L393,262 Q393,268 387,268 L283,268 Q277,268 277,262 Z" fill="#fef9c3" opacity="0.85"/>
+<path d="M269,150 L275,156 L275,262 Q275,270 283,270 L387,270 Q395,270 395,262 L395,150" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="270" y="50" width="80" height="44" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<rect x="278" y="58" width="64" height="28" rx="3" fill="#a7f3d0" stroke="none" stroke-width="1.5"/>
+<text x="310" y="78" font-size="18" text-anchor="middle" fill="#064e3b" font-weight="700">4.6</text>
+<path d="M350,72 C380,72 365,120 365,140" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="359" y="140" width="12" height="110" rx="5" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+<text x="335" y="300" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">+ HCl 1 mL</text>
+<text x="575" y="28" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(គ)</text>
+<path d="M517,192 L633,192 L633,262 Q633,268 627,268 L523,268 Q517,268 517,262 Z" fill="#fef9c3" opacity="0.85"/>
+<path d="M509,150 L515,156 L515,262 Q515,270 523,270 L627,270 Q635,270 635,262 L635,150" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="510" y="50" width="80" height="44" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<rect x="518" y="58" width="64" height="28" rx="3" fill="#a7f3d0" stroke="none" stroke-width="1.5"/>
+<text x="550" y="78" font-size="18" text-anchor="middle" fill="#064e3b" font-weight="700">4.8</text>
+<path d="M590,72 C620,72 605,120 605,140" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="599" y="140" width="12" height="110" rx="5" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+<text x="575" y="300" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">+ NaOH 1 mL</text>
+<text x="360" y="335" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="600">pH ស្ទើរមិនប្រែប្រួល — សូលុយស្យុងតាំប៉ុង</text>
+</svg>

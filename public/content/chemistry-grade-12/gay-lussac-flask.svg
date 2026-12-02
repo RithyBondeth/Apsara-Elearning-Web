@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" width="720" height="350" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="720" height="350" fill="#fbfaf5"/>
+<path d="M109,70 L109,130.8 L60,254 Q60,260 68,260 L172,260 Q180,260 180,254 L131,130.8 L131,70" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M106,70 L134,70" fill="none" stroke="#e11d48" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="120" y="315" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(ក) សីតុណ្ហភាពបន្ទប់</text>
+<text x="120" y="338" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">ស្បែករាប</text>
+<path d="M277,196 L443,196 L443,272 Q443,278 437,278 L283,278 Q277,278 277,272 Z" fill="#fecaca" opacity="0.85"/>
+<path d="M269,140 L275,146 L275,272 Q275,280 283,280 L437,280 Q445,280 445,272 L445,140" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M349,70 L349,130.8 L300,254 Q300,260 308,260 L412,260 Q420,260 420,254 L371,130.8 L371,70" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M346,70 Q360,40 374,70" fill="none" stroke="#e11d48" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="360" y="315" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(ខ) ទឹកក្ដៅ</text>
+<text x="360" y="338" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">P កើន → ស្បែកប៉ោង</text>
+<path d="M517,196 L683,196 L683,272 Q683,278 677,278 L523,278 Q517,278 517,272 Z" fill="#dbeafe" opacity="0.85"/>
+<path d="M509,140 L515,146 L515,272 Q515,280 523,280 L677,280 Q685,280 685,272 L685,140" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M589,70 L589,130.8 L540,254 Q540,260 548,260 L652,260 Q660,260 660,254 L611,130.8 L611,70" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M586,70 Q600,94 614,70" fill="none" stroke="#e11d48" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="600" y="315" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(គ) ទឹកកក</text>
+<text x="600" y="338" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">P ថយ → ស្បែកផត</text>
+<rect x="540" y="230" width="16" height="16" rx="3" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+<rect x="575" y="245" width="16" height="16" rx="3" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+<rect x="620" y="236" width="16" height="16" rx="3" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+<rect x="650" y="250" width="16" height="16" rx="3" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="360" y="30" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="600">មាឌថេរ៖ P / T = ថេរ (T គិតជា K)</text>
+</svg>

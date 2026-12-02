@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" width="720" height="370" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="720" height="370" fill="#fbfaf5"/>
+<path d="M80,60 L80,280 L260,280 L260,60" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="82" y="60" width="176" height="10" rx="0" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/>
+<line x1="170" y1="60" x2="170" y2="40" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
+<circle cx="132.79364335350692" cy="264.54872404341586" r="7" fill="#cffafe" stroke="#0891b2" stroke-width="1.2"/>
+<circle cx="228.88593888375908" cy="122.46913251350634" r="7" fill="#cffafe" stroke="#0891b2" stroke-width="1.2"/>
+<circle cx="201.37909090146422" cy="138.6417816078756" r="7" fill="#cffafe" stroke="#0891b2" stroke-width="1.2"/>
+<circle cx="97.43663804139942" cy="125.40373234427534" r="7" fill="#cffafe" stroke="#0891b2" stroke-width="1.2"/>
+<circle cx="154.92156129796058" cy="232.6012977201026" r="7" fill="#cffafe" stroke="#0891b2" stroke-width="1.2"/>
+<circle cx="194.77095630019903" cy="249.18674884014763" r="7" fill="#cffafe" stroke="#0891b2" stroke-width="1.2"/>
+<circle cx="150.22146455477923" cy="199.31461313157342" r="7" fill="#cffafe" stroke="#0891b2" stroke-width="1.2"/>
+<circle cx="243.05833785794675" cy="253.6053938709665" r="7" fill="#cffafe" stroke="#0891b2" stroke-width="1.2"/>
+<circle cx="188.89568495098501" cy="90.47043996746652" r="7" fill="#cffafe" stroke="#0891b2" stroke-width="1.2"/>
+<circle cx="223.9132078178227" cy="198.09535012231208" r="7" fill="#cffafe" stroke="#0891b2" stroke-width="1.2"/>
+<circle cx="160.22772077005357" cy="156.8791308940854" r="7" fill="#cffafe" stroke="#0891b2" stroke-width="1.2"/>
+<circle cx="98.51732561830431" cy="162.14083789731376" r="7" fill="#cffafe" stroke="#0891b2" stroke-width="1.2"/>
+<text x="170" y="310" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(ក) មាឌ V, សម្ពាធ P</text>
+<line x1="320" y1="170" x2="380" y2="170" stroke="#1f2937" stroke-width="2" marker-end="url(#ah-ink)"/>
+<path d="M440,60 L440,280 L620,280 L620,60" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="442" y="165" width="176" height="10" rx="0" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/>
+<line x1="530" y1="165" x2="530" y2="40" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
+<line x1="530" y1="8" x2="530" y2="30" stroke="#e11d48" stroke-width="3" marker-end="url(#ah-rose)"/>
+<text x="560" y="24" font-size="15" text-anchor="middle" fill="#e11d48" font-weight="700">F</text>
+<circle cx="492.9099090816453" cy="202.66396246710792" r="7" fill="#cffafe" stroke="#0891b2" stroke-width="1.2"/>
+<circle cx="461.31896823178977" cy="251.41673129843548" r="7" fill="#cffafe" stroke="#0891b2" stroke-width="1.2"/>
+<circle cx="586.7477477248758" cy="190.83826317405328" r="7" fill="#cffafe" stroke="#0891b2" stroke-width="1.2"/>
+<circle cx="512.3793258750811" cy="192.27078704768792" r="7" fill="#cffafe" stroke="#0891b2" stroke-width="1.2"/>
+<circle cx="547.8293276345357" cy="254.68845242680982" r="7" fill="#cffafe" stroke="#0891b2" stroke-width="1.2"/>
+<circle cx="578.7194683868438" cy="233.66132121672854" r="7" fill="#cffafe" stroke="#0891b2" stroke-width="1.2"/>
+<circle cx="499.0046015428379" cy="267.1536642224528" r="7" fill="#cffafe" stroke="#0891b2" stroke-width="1.2"/>
+<circle cx="464.0779075631872" cy="209.59158950531855" r="7" fill="#cffafe" stroke="#0891b2" stroke-width="1.2"/>
+<circle cx="496.51629821863025" cy="243.59740025969222" r="7" fill="#cffafe" stroke="#0891b2" stroke-width="1.2"/>
+<circle cx="521.3346254033968" cy="230.50868244515732" r="7" fill="#cffafe" stroke="#0891b2" stroke-width="1.2"/>
+<circle cx="563.4183268481866" cy="215.8292549275793" r="7" fill="#cffafe" stroke="#0891b2" stroke-width="1.2"/>
+<circle cx="602.5523320725188" cy="259.5877521899529" r="7" fill="#cffafe" stroke="#0891b2" stroke-width="1.2"/>
+<text x="530" y="310" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(ខ) មាឌ V/2, សម្ពាធ 2P</text>
+<text x="360" y="350" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="400">T និង n ថេរ៖ P × V = ថេរ — មាឌថយ ទង្គិចលើជញ្ជាំងញឹកញាប់ជាង</text>
+</svg>

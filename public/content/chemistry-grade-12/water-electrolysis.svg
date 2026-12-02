@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 390" width="820" height="390" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="820" height="390" fill="#fbfaf5"/>
+<path d="M152,195.5 L568,195.5 L568,332 Q568,338 562,338 L158,338 Q152,338 152,332 Z" fill="#bfdbfe" opacity="0.85"/>
+<path d="M144,170 L150,176 L150,332 Q150,340 158,340 L562,340 Q570,340 570,332 L570,170" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M244,330 L244,70 A26,26 0 0 1 296,70 L296,330" fill="#bfdbfe" stroke="#94a3b8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M246,230 L294,230 L294,70 A24,24 0 0 0 246,70 Z" fill="#ffffff"/>
+<rect x="265" y="260" width="10" height="70" rx="0" fill="#6b7280" stroke="#334155" stroke-width="1"/>
+<circle cx="264" cy="250" r="2.0999999999999996" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="275" cy="230" r="2.8499999999999996" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="267" cy="210" r="3.5999999999999996" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="270" y="110" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">H₂</text>
+<text x="270" y="372" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="400">កាតូត (−)</text>
+<path d="M424,330 L424,70 A26,26 0 0 1 476,70 L476,330" fill="#bfdbfe" stroke="#94a3b8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M426,137 L474,137 L474,70 A24,24 0 0 0 426,70 Z" fill="#ffffff"/>
+<rect x="445" y="260" width="10" height="70" rx="0" fill="#6b7280" stroke="#334155" stroke-width="1"/>
+<circle cx="444" cy="250" r="2.0999999999999996" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="455" cy="230" r="2.8499999999999996" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="447" cy="210" r="3.5999999999999996" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="450" y="110" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">O₂</text>
+<text x="450" y="372" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="400">អាណូត (+)</text>
+<text x="360" y="24" font-size="16" text-anchor="middle" fill="#7c3aed" font-weight="700">មាឌ H₂ : O₂ = 2 : 1</text>
+<text x="600" y="200" font-size="14" text-anchor="start" fill="#1f2937" font-weight="600">2H₂O(l) → 2H₂(g) + O₂(g)</text>
+<line x1="300" y1="137" x2="420" y2="137" stroke="#64748b" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+</svg>
