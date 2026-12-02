@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="720" height="340" fill="#fbfaf5"/>
+<text x="110" y="26" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(I) ខ្សែត្រង់</text>
+<text x="110" y="66" font-size="16" text-anchor="middle" fill="#e11d48" font-weight="700">CHO</text>
+<line x1="110" y1="70" x2="110" y2="90" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<text x="28" y="65" font-size="12" text-anchor="middle" fill="#7c3aed" font-weight="700">1</text>
+<text x="110" y="110" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">C</text>
+<line x1="80" y1="104" x2="100" y2="104" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<text x="76" y="110" font-size="15" text-anchor="end" fill="#1f2937" font-weight="400">H</text>
+<line x1="120" y1="104" x2="140" y2="104" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<text x="144" y="110" font-size="15" text-anchor="start" fill="#1f2937" font-weight="400">OH</text>
+<line x1="110" y1="114" x2="110" y2="134" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<text x="28" y="109" font-size="12" text-anchor="middle" fill="#7c3aed" font-weight="700">2</text>
+<text x="110" y="154" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">C</text>
+<line x1="80" y1="148" x2="100" y2="148" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<text x="76" y="154" font-size="15" text-anchor="end" fill="#1f2937" font-weight="400">HO</text>
+<line x1="120" y1="148" x2="140" y2="148" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<text x="144" y="154" font-size="15" text-anchor="start" fill="#1f2937" font-weight="400">H</text>
+<line x1="110" y1="158" x2="110" y2="178" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<text x="28" y="153" font-size="12" text-anchor="middle" fill="#7c3aed" font-weight="700">3</text>
+<text x="110" y="198" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">C</text>
+<line x1="80" y1="192" x2="100" y2="192" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<text x="76" y="198" font-size="15" text-anchor="end" fill="#1f2937" font-weight="400">H</text>
+<line x1="120" y1="192" x2="140" y2="192" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<text x="144" y="198" font-size="15" text-anchor="start" fill="#1f2937" font-weight="400">OH</text>
+<line x1="110" y1="202" x2="110" y2="222" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<text x="28" y="197" font-size="12" text-anchor="middle" fill="#7c3aed" font-weight="700">4</text>
+<text x="110" y="242" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">C</text>
+<line x1="80" y1="236" x2="100" y2="236" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<text x="76" y="242" font-size="15" text-anchor="end" fill="#1f2937" font-weight="400">H</text>
+<line x1="120" y1="236" x2="140" y2="236" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<text x="144" y="242" font-size="15" text-anchor="start" fill="#1f2937" font-weight="400">OH</text>
+<line x1="110" y1="246" x2="110" y2="266" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<text x="28" y="241" font-size="12" text-anchor="middle" fill="#7c3aed" font-weight="700">5</text>
+<text x="110" y="286" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">CH₂OH</text>
+<text x="28" y="285" font-size="12" text-anchor="middle" fill="#7c3aed" font-weight="700">6</text>
+<text x="370" y="26" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(II) α-D-គ្លុយកូស</text>
+<line x1="440" y1="160" x2="408" y2="132" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<line x1="408" y1="132" x2="332" y2="132" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<line x1="332" y1="132" x2="300" y2="160" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<line x1="300" y1="160" x2="332" y2="188" stroke="#334155" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="332" y1="188" x2="408" y2="188" stroke="#334155" stroke-width="6" stroke-linecap="round"/>
+<line x1="408" y1="188" x2="440" y2="160" stroke="#334155" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="408" cy="132" r="10" fill="#fbfaf5" stroke="none" stroke-width="1.2"/>
+<text x="408" y="138" font-size="16" text-anchor="middle" fill="#ef4444" font-weight="700">O</text>
+<line x1="440" y1="160" x2="440" y2="192" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<text x="440" y="208" font-size="14" text-anchor="middle" fill="#e11d48" font-weight="600">OH</text>
+<line x1="440" y1="160" x2="440" y2="128" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<text x="440" y="122" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">H</text>
+<line x1="408" y1="188" x2="408" y2="220" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<text x="408" y="236" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">OH</text>
+<line x1="332" y1="188" x2="332" y2="156" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<text x="332" y="150" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">OH</text>
+<line x1="300" y1="160" x2="300" y2="192" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<text x="300" y="208" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">OH</text>
+<line x1="332" y1="132" x2="332" y2="100" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<text x="332" y="94" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">CH₂OH</text>
+<circle cx="440" cy="210" r="18" fill="none" stroke="#e11d48" stroke-width="1.4"/>
+<text x="454" y="164" font-size="11" text-anchor="middle" fill="#7c3aed" font-weight="700">1</text>
+<text x="420" y="202" font-size="11" text-anchor="middle" fill="#7c3aed" font-weight="700">2</text>
+<text x="320" y="202" font-size="11" text-anchor="middle" fill="#7c3aed" font-weight="700">3</text>
+<text x="284" y="164" font-size="11" text-anchor="middle" fill="#7c3aed" font-weight="700">4</text>
+<text x="320" y="126" font-size="11" text-anchor="middle" fill="#7c3aed" font-weight="700">5</text>
+<text x="370" y="260" font-size="13" text-anchor="middle" fill="#e11d48" font-weight="400">−OH នៃ C1 នៅខាងក្រោម</text>
+<text x="600" y="26" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(III) β-D-គ្លុយកូស</text>
+<line x1="670" y1="160" x2="638" y2="132" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<line x1="638" y1="132" x2="562" y2="132" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<line x1="562" y1="132" x2="530" y2="160" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<line x1="530" y1="160" x2="562" y2="188" stroke="#334155" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="562" y1="188" x2="638" y2="188" stroke="#334155" stroke-width="6" stroke-linecap="round"/>
+<line x1="638" y1="188" x2="670" y2="160" stroke="#334155" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="638" cy="132" r="10" fill="#fbfaf5" stroke="none" stroke-width="1.2"/>
+<text x="638" y="138" font-size="16" text-anchor="middle" fill="#ef4444" font-weight="700">O</text>
+<line x1="670" y1="160" x2="670" y2="128" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<text x="670" y="122" font-size="14" text-anchor="middle" fill="#e11d48" font-weight="600">OH</text>
+<line x1="670" y1="160" x2="670" y2="192" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<text x="670" y="208" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">H</text>
+<line x1="638" y1="188" x2="638" y2="220" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<text x="638" y="236" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">OH</text>
+<line x1="562" y1="188" x2="562" y2="156" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<text x="562" y="150" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">OH</text>
+<line x1="530" y1="160" x2="530" y2="192" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<text x="530" y="208" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">OH</text>
+<line x1="562" y1="132" x2="562" y2="100" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<text x="562" y="94" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">CH₂OH</text>
+<circle cx="670" cy="110" r="18" fill="none" stroke="#e11d48" stroke-width="1.4"/>
+<text x="684" y="164" font-size="11" text-anchor="middle" fill="#7c3aed" font-weight="700">1</text>
+<text x="650" y="202" font-size="11" text-anchor="middle" fill="#7c3aed" font-weight="700">2</text>
+<text x="550" y="202" font-size="11" text-anchor="middle" fill="#7c3aed" font-weight="700">3</text>
+<text x="514" y="164" font-size="11" text-anchor="middle" fill="#7c3aed" font-weight="700">4</text>
+<text x="550" y="126" font-size="11" text-anchor="middle" fill="#7c3aed" font-weight="700">5</text>
+<text x="600" y="260" font-size="13" text-anchor="middle" fill="#e11d48" font-weight="400">−OH នៃ C1 នៅខាងលើ</text>
+<text x="485" y="320" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">ទម្រង់ទាំងបី ប្ដូរគ្នាទៅវិញទៅមកក្នុងទឹក (លំនឹង)</text>
+</svg>

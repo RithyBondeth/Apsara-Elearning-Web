@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="720" height="380" fill="#fbfaf5"/>
+<circle cx="220" cy="200" r="80" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.4"/>
+<rect x="202" y="80" width="36" height="50" rx="0" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.4"/>
+<rect x="204" y="112" width="32" height="20" rx="0" fill="#f8fafc" stroke="none" stroke-width="1.5"/>
+<rect x="198" y="66" width="44" height="22" rx="3" fill="#78716c" stroke="#57534e" stroke-width="1.5"/>
+<path d="M170,262 Q220,290 270,262 L260,252 Q220,270 180,252 Z" fill="#ea580c" stroke="#c2410c" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="320" y="270" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">HgO(s) ពណ៌ក្រហម</text>
+<line x1="250" y1="262" x2="316" y2="266" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<circle cx="160" cy="180" r="4" fill="#d4d4d8" stroke="#71717a" stroke-width="1"/>
+<circle cx="168" cy="215" r="4" fill="#d4d4d8" stroke="#71717a" stroke-width="1"/>
+<circle cx="282" cy="190" r="4" fill="#d4d4d8" stroke="#71717a" stroke-width="1"/>
+<circle cx="276" cy="225" r="4" fill="#d4d4d8" stroke="#71717a" stroke-width="1"/>
+<text x="320" y="200" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">Hg(l) តំណក់ប្រាក់</text>
+<line x1="286" y1="192" x2="316" y2="196" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<circle cx="194.73772132359892" cy="168.08468719737627" r="8" fill="#ef4444" stroke="#334155" stroke-width="1.2"/>
+<circle cx="205.26227867640108" cy="171.91531280262373" r="8" fill="#ef4444" stroke="#334155" stroke-width="1.2"/>
+<circle cx="233.15025773880714" cy="152.8" r="8" fill="#ef4444" stroke="#334155" stroke-width="1.2"/>
+<circle cx="242.84974226119286" cy="147.2" r="8" fill="#ef4444" stroke="#334155" stroke-width="1.2"/>
+<circle cx="243.2" cy="200.15025773880714" r="8" fill="#ef4444" stroke="#334155" stroke-width="1.2"/>
+<circle cx="248.8" cy="209.84974226119286" r="8" fill="#ef4444" stroke="#334155" stroke-width="1.2"/>
+<circle cx="184.48507658313164" cy="215.9724297949348" r="8" fill="#ef4444" stroke="#334155" stroke-width="1.2"/>
+<circle cx="195.51492341686836" cy="214.0275702050652" r="8" fill="#ef4444" stroke="#334155" stroke-width="1.2"/>
+<text x="320" y="140" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">O₂(g) ចេញមិនរួច</text>
+<line x1="250" y1="150" x2="316" y2="136" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<rect x="206" y="330" width="28" height="40" rx="0" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+<path d="M220,286 C198,306 208,326 220,330 C232,326 242,306 220,286 Z" fill="#93c5fd" stroke="#2563eb" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="320" y="330" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">កម្ដៅ</text>
+<text x="470" y="60" font-size="17" text-anchor="end" fill="#1f2937" font-weight="700">2HgO(s)</text>
+<path d="M480,51 L540,51 L532,45" fill="none" stroke="#7c3aed" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M540,57 L480,57 L488,63" fill="none" stroke="#7c3aed" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="550" y="60" font-size="17" text-anchor="start" fill="#1f2937" font-weight="700">2Hg(l) + O₂(g)</text>
+<text x="530" y="95" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="400">ល្បឿនទៅ = ល្បឿនមក → លំនឹងឌីណាមិច</text>
+</svg>

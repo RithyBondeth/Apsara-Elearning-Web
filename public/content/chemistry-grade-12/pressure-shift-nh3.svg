@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" width="720" height="410" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="720" height="410" fill="#fbfaf5"/>
+<path d="M80,60 L80,280 L280,280 L280,60" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="82" y="60" width="196" height="10" rx="0" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/>
+<line x1="180" y1="60" x2="180" y2="40" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
+<circle cx="114.73772132359892" cy="118.08468719737625" r="8" fill="#3b82f6" stroke="#334155" stroke-width="1.2"/>
+<circle cx="125.26227867640108" cy="121.91531280262375" r="8" fill="#3b82f6" stroke="#334155" stroke-width="1.2"/>
+<circle cx="225.15025773880714" cy="232.8" r="8" fill="#3b82f6" stroke="#334155" stroke-width="1.2"/>
+<circle cx="234.84974226119286" cy="227.2" r="8" fill="#3b82f6" stroke="#334155" stroke-width="1.2"/>
+<circle cx="166.15" cy="100" r="5.5" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<circle cx="173.85" cy="100" r="5.5" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<circle cx="247.05072889399193" cy="117.52526770270683" r="5.5" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<circle cx="252.94927110600807" cy="122.47473229729317" r="5.5" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<circle cx="109.33145451598232" cy="196.208490150903" r="5.5" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<circle cx="110.66854548401768" cy="203.791509849097" r="5.5" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<circle cx="201.925" cy="166.6658021954299" r="5.5" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<circle cx="198.075" cy="173.3341978045701" r="5.5" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<circle cx="153.61781659002574" cy="248.68322244819618" r="5.5" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<circle cx="146.38218340997426" cy="251.31677755180382" r="5.5" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<circle cx="253.61781659002574" cy="176.31677755180382" r="5.5" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<circle cx="246.38218340997426" cy="173.68322244819618" r="5.5" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<circle cx="121" cy="167" r="5" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="139" cy="167" r="5" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="130" cy="150" r="5" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="130" cy="160" r="8.5" fill="#3b82f6" stroke="#334155" stroke-width="1.1"/>
+<circle cx="201" cy="257" r="5" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="219" cy="257" r="5" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="210" cy="240" r="5" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="210" cy="250" r="8.5" fill="#3b82f6" stroke="#334155" stroke-width="1.1"/>
+<text x="180" y="310" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(ក) 10 ម៉ូលេគុល</text>
+<line x1="345" y1="160" x2="395" y2="160" stroke="#1f2937" stroke-width="2" marker-end="url(#ah-ink)"/>
+<text x="370" y="140" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">បង្ហាប់</text>
+<path d="M440,60 L440,280 L640,280 L640,60" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="442" y="150" width="196" height="10" rx="0" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/>
+<line x1="540" y1="150" x2="540" y2="40" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
+<line x1="540" y1="20" x2="540" y2="46" stroke="#e11d48" stroke-width="3" marker-end="url(#ah-rose)"/>
+<circle cx="474.4850765831316" cy="199.0275702050652" r="8" fill="#3b82f6" stroke="#334155" stroke-width="1.2"/>
+<circle cx="485.5149234168684" cy="200.9724297949348" r="8" fill="#3b82f6" stroke="#334155" stroke-width="1.2"/>
+<circle cx="596.15" cy="190" r="5.5" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<circle cx="603.85" cy="190" r="5.5" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<circle cx="517.5252677027069" cy="257.05072889399196" r="5.5" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<circle cx="522.4747322972931" cy="262.94927110600804" r="5.5" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<circle cx="620.6685454840177" cy="246.208490150903" r="5.5" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<circle cx="619.3314545159823" cy="253.791509849097" r="5.5" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<circle cx="531" cy="197" r="5" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="549" cy="197" r="5" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="540" cy="180" r="5" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="540" cy="190" r="8.5" fill="#3b82f6" stroke="#334155" stroke-width="1.1"/>
+<circle cx="471" cy="257" r="5" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="489" cy="257" r="5" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="480" cy="240" r="5" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="480" cy="250" r="8.5" fill="#3b82f6" stroke="#334155" stroke-width="1.1"/>
+<circle cx="561" cy="242" r="5" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="579" cy="242" r="5" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="570" cy="225" r="5" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="570" cy="235" r="8.5" fill="#3b82f6" stroke="#334155" stroke-width="1.1"/>
+<circle cx="601" cy="197" r="5" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="619" cy="197" r="5" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="610" cy="180" r="5" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<circle cx="610" cy="190" r="8.5" fill="#3b82f6" stroke="#334155" stroke-width="1.1"/>
+<text x="540" y="310" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(ខ) 8 ម៉ូលេគុល</text>
+<text x="300" y="360" font-size="16" text-anchor="end" fill="#1f2937" font-weight="700">N₂(g) + 3H₂(g)</text>
+<path d="M312,351 L368,351 L360,345" fill="none" stroke="#7c3aed" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M368,357 L312,357 L320,363" fill="none" stroke="#7c3aed" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="378" y="360" font-size="16" text-anchor="start" fill="#1f2937" font-weight="700">2NH₃(g)</text>
+<text x="360" y="390" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="400">4 ម៉ូលឧស្ម័ន → 2 ម៉ូលឧស្ម័ន៖ សម្ពាធកើន លំនឹងរំកិលទៅស្ដាំ</text>
+<circle cx="660" cy="80" r="7" fill="#3b82f6" stroke="#334155" stroke-width="1"/>
+<text x="672" y="85" font-size="12" text-anchor="start" fill="#1f2937" font-weight="400">N</text>
+<circle cx="660" cy="104" r="5" fill="#f8fafc" stroke="#334155" stroke-width="1"/>
+<text x="672" y="109" font-size="12" text-anchor="start" fill="#1f2937" font-weight="400">H</text>
+</svg>
