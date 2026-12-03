@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="720" height="320" fill="#fbfaf5"/>
+<text x="90" y="30" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(ក)</text>
+<rect x="50" y="150" width="80" height="100" rx="0" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<path d="M50,60 L50,250 L130,250 L130,60" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="52" y="138" width="76" height="12" rx="0" fill="#64748b" stroke="#334155" stroke-width="1.5"/>
+<line x1="90" y1="138" x2="90" y2="90" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<line x1="148" y1="160" x2="148" y2="120" stroke="#059669" stroke-width="2" marker-end="url(#ah-emerald)"/>
+<rect x="30" y="252" width="120" height="26" rx="4" fill="#fecaca" stroke="#e11d48" stroke-width="1.5"/>
+<text x="90" y="270" font-size="12" text-anchor="middle" fill="#e11d48" font-weight="600">ធុងក្ដៅ Tₕ</text>
+<text x="90" y="302" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">រីកអ៊ីសូទែម</text>
+<text x="262" y="30" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(ខ)</text>
+<rect x="222" y="115" width="80" height="135" rx="0" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<path d="M222,60 L222,250 L302,250 L302,60" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="224" y="103" width="76" height="12" rx="0" fill="#64748b" stroke="#334155" stroke-width="1.5"/>
+<line x1="262" y1="103" x2="262" y2="55" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<line x1="320" y1="125" x2="320" y2="85" stroke="#059669" stroke-width="2" marker-end="url(#ah-emerald)"/>
+<rect x="202" y="252" width="120" height="26" rx="4" fill="#e5e7eb" stroke="#64748b" stroke-width="1.5"/>
+<text x="262" y="270" font-size="12" text-anchor="middle" fill="#64748b" font-weight="600">ទ្រនាប់អ៊ីសូឡង់</text>
+<text x="262" y="302" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">រីកអាដ្យាបាទិច</text>
+<text x="434" y="30" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(គ)</text>
+<rect x="394" y="150" width="80" height="100" rx="0" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<path d="M394,60 L394,250 L474,250 L474,60" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="396" y="138" width="76" height="12" rx="0" fill="#64748b" stroke="#334155" stroke-width="1.5"/>
+<line x1="434" y1="138" x2="434" y2="90" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<line x1="492" y1="120" x2="492" y2="160" stroke="#d97706" stroke-width="2" marker-end="url(#ah-amber)"/>
+<rect x="374" y="252" width="120" height="26" rx="4" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="434" y="270" font-size="12" text-anchor="middle" fill="#2563eb" font-weight="600">ធុងត្រជាក់ T_c</text>
+<text x="434" y="302" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">បង្ហាប់អ៊ីសូទែម</text>
+<text x="606" y="30" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(ឃ)</text>
+<rect x="566" y="185" width="80" height="65" rx="0" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<path d="M566,60 L566,250 L646,250 L646,60" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="568" y="173" width="76" height="12" rx="0" fill="#64748b" stroke="#334155" stroke-width="1.5"/>
+<line x1="606" y1="173" x2="606" y2="125" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<line x1="664" y1="155" x2="664" y2="195" stroke="#d97706" stroke-width="2" marker-end="url(#ah-amber)"/>
+<rect x="546" y="252" width="120" height="26" rx="4" fill="#e5e7eb" stroke="#64748b" stroke-width="1.5"/>
+<text x="606" y="270" font-size="12" text-anchor="middle" fill="#64748b" font-weight="600">ទ្រនាប់អ៊ីសូឡង់</text>
+<text x="606" y="302" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">បង្ហាប់អាដ្យាបាទិច</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 360" width="700" height="360" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="700" height="360" fill="#fbfaf5"/>
+<text x="32" y="40" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(១)</text>
+<path d="M50,132 C42,93.6 54,64.8 60,68 C68,71.2 72,119.2 70,132" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M70,132 C62,93.6 74,64.8 80,68 C88,71.2 92,119.2 90,132" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M90,132 C82,93.6 94,64.8 100,68 C108,71.2 112,119.2 110,132" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M110,132 C102,93.6 114,64.8 120,68 C128,71.2 132,119.2 130,132" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M130,132 C122,93.6 134,64.8 140,68 C148,71.2 152,119.2 150,132" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150,132 C142,93.6 154,64.8 160,68 C168,71.2 172,119.2 170,132" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="185" y="106" font-size="18" text-anchor="start" fill="#dc2626" font-weight="700">N</text>
+<rect x="225" y="85" width="55" height="30" rx="0" fill="#dc2626" stroke="#334155" stroke-width="1.5"/>
+<rect x="280" y="85" width="55" height="30" rx="0" fill="#2563eb" stroke="#334155" stroke-width="1.5"/>
+<text x="252.5" y="105.6" font-size="16" text-anchor="middle" fill="#fff" font-weight="700">N</text>
+<text x="307.5" y="105.6" font-size="16" text-anchor="middle" fill="#fff" font-weight="700">S</text>
+<line x1="280" y1="140" x2="240" y2="140" stroke="#e11d48" stroke-width="2" marker-end="url(#ah-rose)"/>
+<text x="195" y="170" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">រុញ N ចូល → មុខបូប៊ីន N (ច្រាន)</text>
+<text x="382" y="40" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(២)</text>
+<path d="M400,132 C392,93.6 404,64.8 410,68 C418,71.2 422,119.2 420,132" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420,132 C412,93.6 424,64.8 430,68 C438,71.2 442,119.2 440,132" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M440,132 C432,93.6 444,64.8 450,68 C458,71.2 462,119.2 460,132" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M460,132 C452,93.6 464,64.8 470,68 C478,71.2 482,119.2 480,132" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M480,132 C472,93.6 484,64.8 490,68 C498,71.2 502,119.2 500,132" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M500,132 C492,93.6 504,64.8 510,68 C518,71.2 522,119.2 520,132" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="535" y="106" font-size="18" text-anchor="start" fill="#2563eb" font-weight="700">S</text>
+<rect x="575" y="85" width="55" height="30" rx="0" fill="#dc2626" stroke="#334155" stroke-width="1.5"/>
+<rect x="630" y="85" width="55" height="30" rx="0" fill="#2563eb" stroke="#334155" stroke-width="1.5"/>
+<text x="602.5" y="105.6" font-size="16" text-anchor="middle" fill="#fff" font-weight="700">N</text>
+<text x="657.5" y="105.6" font-size="16" text-anchor="middle" fill="#fff" font-weight="700">S</text>
+<line x1="590" y1="140" x2="630" y2="140" stroke="#e11d48" stroke-width="2" marker-end="url(#ah-rose)"/>
+<text x="545" y="170" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ទាញ N ចេញ → មុខបូប៊ីន S (ទាញ)</text>
+<text x="32" y="210" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(៣)</text>
+<path d="M50,302 C42,263.6 54,234.8 60,238 C68,241.2 72,289.2 70,302" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M70,302 C62,263.6 74,234.8 80,238 C88,241.2 92,289.2 90,302" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M90,302 C82,263.6 94,234.8 100,238 C108,241.2 112,289.2 110,302" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M110,302 C102,263.6 114,234.8 120,238 C128,241.2 132,289.2 130,302" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M130,302 C122,263.6 134,234.8 140,238 C148,241.2 152,289.2 150,302" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150,302 C142,263.6 154,234.8 160,238 C168,241.2 172,289.2 170,302" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="185" y="276" font-size="18" text-anchor="start" fill="#2563eb" font-weight="700">S</text>
+<rect x="225" y="255" width="55" height="30" rx="0" fill="#2563eb" stroke="#334155" stroke-width="1.5"/>
+<rect x="280" y="255" width="55" height="30" rx="0" fill="#dc2626" stroke="#334155" stroke-width="1.5"/>
+<text x="252.5" y="275.6" font-size="16" text-anchor="middle" fill="#fff" font-weight="700">S</text>
+<text x="307.5" y="275.6" font-size="16" text-anchor="middle" fill="#fff" font-weight="700">N</text>
+<line x1="280" y1="310" x2="240" y2="310" stroke="#e11d48" stroke-width="2" marker-end="url(#ah-rose)"/>
+<text x="195" y="340" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">រុញ S ចូល → មុខបូប៊ីន S (ច្រាន)</text>
+<text x="382" y="210" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(៤)</text>
+<path d="M400,302 C392,263.6 404,234.8 410,238 C418,241.2 422,289.2 420,302" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420,302 C412,263.6 424,234.8 430,238 C438,241.2 442,289.2 440,302" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M440,302 C432,263.6 444,234.8 450,238 C458,241.2 462,289.2 460,302" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M460,302 C452,263.6 464,234.8 470,238 C478,241.2 482,289.2 480,302" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M480,302 C472,263.6 484,234.8 490,238 C498,241.2 502,289.2 500,302" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M500,302 C492,263.6 504,234.8 510,238 C518,241.2 522,289.2 520,302" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="535" y="276" font-size="18" text-anchor="start" fill="#dc2626" font-weight="700">N</text>
+<rect x="575" y="255" width="55" height="30" rx="0" fill="#2563eb" stroke="#334155" stroke-width="1.5"/>
+<rect x="630" y="255" width="55" height="30" rx="0" fill="#dc2626" stroke="#334155" stroke-width="1.5"/>
+<text x="602.5" y="275.6" font-size="16" text-anchor="middle" fill="#fff" font-weight="700">S</text>
+<text x="657.5" y="275.6" font-size="16" text-anchor="middle" fill="#fff" font-weight="700">N</text>
+<line x1="590" y1="310" x2="630" y2="310" stroke="#e11d48" stroke-width="2" marker-end="url(#ah-rose)"/>
+<text x="545" y="340" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ទាញ S ចេញ → មុខបូប៊ីន N (ទាញ)</text>
+</svg>

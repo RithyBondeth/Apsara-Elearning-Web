@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 490" width="760" height="490" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="490" fill="#fbfaf5"/>
+<rect x="250" y="60" width="260" height="70" rx="10" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.6"/>
+<text x="380" y="99.875" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">ប្រជាជនកាត់បន្ថយការទិញ</text>
+<rect x="530" y="215" width="220" height="70" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="640" y="254.875" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">រោងចក្រកាត់បន្ថយផលិតកម្ម</text>
+<rect x="250" y="370" width="260" height="70" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="380" y="409.875" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">កម្មករបាត់បង់ការងារ</text>
+<rect x="10" y="215" width="220" height="70" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="120" y="254.875" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">ប្រជាជនកាន់តែគ្មានប្រាក់</text>
+<path d="M515,100 Q630,120 642,210" fill="none" stroke="#1f2937" stroke-width="2" marker-end="url(#ah-ink)"/>
+<path d="M642,290 Q630,380 515,405" fill="none" stroke="#1f2937" stroke-width="2" marker-end="url(#ah-ink)"/>
+<path d="M245,405 Q130,380 118,290" fill="none" stroke="#1f2937" stroke-width="2" marker-end="url(#ah-ink)"/>
+<path d="M118,210 Q130,120 245,95" fill="none" stroke="#1f2937" stroke-width="2" marker-end="url(#ah-ink)"/>
+<circle cx="380" cy="250" r="70" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="380" y="242" font-size="16" text-anchor="middle" fill="#dc2626" font-weight="700">វិបត្តិ</text>
+<text x="380" y="265.2" font-size="16" text-anchor="middle" fill="#dc2626" font-weight="700">1929–1933</text>
+<text x="380" y="34" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="700">រង្វង់កាចសាហាវនៃមហាវិបត្តិសេដ្ឋកិច្ច</text>
+<text x="380" y="475" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">ធនាគារ និងក្រុមហ៊ុនក្ស័យធន → វិបត្តិកាន់តែធ្ងន់ធ្ងរ</text>
+</svg>

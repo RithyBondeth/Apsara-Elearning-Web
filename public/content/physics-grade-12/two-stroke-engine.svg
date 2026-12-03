@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" width="700" height="400" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="700" height="400" fill="#fbfaf5"/>
+<rect x="100" y="60" width="120" height="30" rx="0" fill="#fed7aa" stroke="none" stroke-width="1.5"/>
+<path d="M100,60 L100,300 M220,60 L220,300 M100,60 L220,60" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="148" y="44" width="24" height="16" rx="0" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+<rect x="60" y="200" width="40" height="22" rx="0" fill="#e5e7eb" stroke="#334155" stroke-width="1.5"/>
+<rect x="220" y="180" width="46" height="22" rx="0" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+<rect x="103" y="90" width="114" height="50" rx="0" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+<line x1="160" y1="140" x2="160" y2="330" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+<line x1="240" y1="130" x2="240" y2="90" stroke="#059669" stroke-width="2" marker-end="url(#ah-emerald)"/>
+<text x="160" y="360" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">វគ្គទី១៖ បណ្ណែន និងបន្ទុះ</text>
+<text x="160" y="382" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">ពីស្តុងឡើង — រន្ធបិទ</text>
+<text x="55" y="238" font-size="11" text-anchor="start" fill="#1f2937" font-weight="400">រន្ធបញ្ចូល</text>
+<text x="272" y="196" font-size="11" text-anchor="start" fill="#1f2937" font-weight="400">រន្ធបញ្ចេញ</text>
+<rect x="440" y="60" width="120" height="160" rx="0" fill="#fed7aa" stroke="none" stroke-width="1.5"/>
+<path d="M440,60 L440,300 M560,60 L560,300 M440,60 L560,60" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="488" y="44" width="24" height="16" rx="0" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+<rect x="400" y="200" width="40" height="22" rx="0" fill="#cffafe" stroke="#334155" stroke-width="1.5"/>
+<rect x="560" y="180" width="46" height="22" rx="0" fill="#e5e7eb" stroke="#334155" stroke-width="1.5"/>
+<rect x="443" y="220" width="114" height="50" rx="0" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+<line x1="500" y1="270" x2="500" y2="330" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+<line x1="580" y1="260" x2="580" y2="300" stroke="#e11d48" stroke-width="2" marker-end="url(#ah-rose)"/>
+<text x="500" y="360" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">វគ្គទី២៖ បន្ធូរ ស្រូប និងបញ្ចេញ</text>
+<text x="500" y="382" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">ពីស្តុងចុះ — រន្ធបើក</text>
+<text x="395" y="238" font-size="11" text-anchor="start" fill="#1f2937" font-weight="400">រន្ធបញ្ចូល</text>
+<text x="612" y="196" font-size="11" text-anchor="start" fill="#1f2937" font-weight="400">រន្ធបញ្ចេញ</text>
+</svg>

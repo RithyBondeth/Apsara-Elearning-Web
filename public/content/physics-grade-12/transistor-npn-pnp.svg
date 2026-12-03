@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 280" width="780" height="280" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="780" height="280" fill="#fbfaf5"/>
+<rect x="60" y="80" width="110" height="90" rx="0" fill="#e0f2fe" stroke="#334155" stroke-width="1.5"/>
+<text x="115" y="132" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">N</text>
+<rect x="170" y="80" width="40" height="90" rx="0" fill="#fce7f3" stroke="#334155" stroke-width="1.5"/>
+<text x="190" y="132" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">P</text>
+<rect x="210" y="80" width="110" height="90" rx="0" fill="#e0f2fe" stroke="#334155" stroke-width="1.5"/>
+<text x="265" y="132" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">N</text>
+<line x1="60" y1="125" x2="30" y2="125" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<text x="24" y="130" font-size="15" text-anchor="end" fill="#1f2937" font-weight="700">E</text>
+<line x1="320" y1="125" x2="350" y2="125" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<text x="356" y="130" font-size="15" text-anchor="start" fill="#1f2937" font-weight="700">C</text>
+<line x1="190" y1="170" x2="190" y2="205" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<text x="190" y="222" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">B</text>
+<text x="190" y="60" font-size="18" text-anchor="middle" fill="#7c3aed" font-weight="700">NPN</text>
+<rect x="440" y="80" width="110" height="90" rx="0" fill="#fce7f3" stroke="#334155" stroke-width="1.5"/>
+<text x="495" y="132" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">P</text>
+<rect x="550" y="80" width="40" height="90" rx="0" fill="#e0f2fe" stroke="#334155" stroke-width="1.5"/>
+<text x="570" y="132" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">N</text>
+<rect x="590" y="80" width="110" height="90" rx="0" fill="#fce7f3" stroke="#334155" stroke-width="1.5"/>
+<text x="645" y="132" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">P</text>
+<line x1="440" y1="125" x2="410" y2="125" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<text x="404" y="130" font-size="15" text-anchor="end" fill="#1f2937" font-weight="700">E</text>
+<line x1="700" y1="125" x2="730" y2="125" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<text x="736" y="130" font-size="15" text-anchor="start" fill="#1f2937" font-weight="700">C</text>
+<line x1="570" y1="170" x2="570" y2="205" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<text x="570" y="222" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">B</text>
+<text x="570" y="60" font-size="18" text-anchor="middle" fill="#7c3aed" font-weight="700">PNP</text>
+<text x="380" y="262" font-size="16" text-anchor="middle" fill="#7c3aed" font-weight="600">β = I_C / I_B   ·   I_E = I_B + I_C</text>
+</svg>

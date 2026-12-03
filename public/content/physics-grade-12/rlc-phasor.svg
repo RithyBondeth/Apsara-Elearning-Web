@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="720" height="320" fill="#fbfaf5"/>
+<line x1="120" y1="230" x2="520" y2="230" stroke="#1f2937" stroke-width="2" marker-end="url(#ah-ink)"/>
+<text x="532" y="235" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="400" font-style="italic">i</text>
+<line x1="140" y1="230" x2="400" y2="230" stroke="#e11d48" stroke-width="3" marker-end="url(#ah-rose)"/>
+<text x="270" y="252" font-size="15" text-anchor="middle" fill="#e11d48" font-weight="700">RI</text>
+<line x1="400" y1="230" x2="400" y2="50" stroke="#7c3aed" stroke-width="3" marker-end="url(#ah-violet)"/>
+<text x="410" y="140" font-size="15" text-anchor="start" fill="#7c3aed" font-weight="700">LωI</text>
+<line x1="440" y1="50" x2="440" y2="130" stroke="#0891b2" stroke-width="3" marker-end="url(#ah-cyan)"/>
+<text x="450" y="90" font-size="15" text-anchor="start" fill="#0891b2" font-weight="700">I/(Cω)</text>
+<line x1="140" y1="230" x2="400" y2="130" stroke="#059669" stroke-width="3" marker-end="url(#ah-emerald)"/>
+<text x="240" y="160" font-size="17" text-anchor="middle" fill="#059669" font-weight="700">V</text>
+<text x="195" y="220" font-size="15" text-anchor="middle" fill="#059669" font-weight="400">φ</text>
+<text x="130" y="252" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="400">O</text>
+<text x="406" y="250" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="400">A</text>
+<text x="388" y="124" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="400">D</text>
+<text x="560" y="300" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">Z = √(R² + (Lω − 1/Cω)²)</text>
+</svg>

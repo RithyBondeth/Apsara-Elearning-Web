@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 360" width="700" height="360" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="700" height="360" fill="#fbfaf5"/>
+<text x="180" y="28" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(ក)</text>
+<line x1="60" y1="60" x2="300" y2="60" stroke="#0891b2" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="60" y1="86" x2="300" y2="86" stroke="#0891b2" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="60" y1="112" x2="300" y2="112" stroke="#0891b2" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="60" y1="138" x2="300" y2="138" stroke="#0891b2" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="45" y1="60" x2="45" y2="140" stroke="#64748b" stroke-width="2" marker-end="url(#ah-mute)"/>
+<rect x="40" y="164" width="60" height="12" rx="0" fill="#475569" stroke="none" stroke-width="1.5"/>
+<rect x="260" y="164" width="60" height="12" rx="0" fill="#475569" stroke="none" stroke-width="1.5"/>
+<path d="M93.5,196 L266.5,196" fill="none" stroke="#0891b2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M87,222 L273,222" fill="none" stroke="#0891b2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M80.5,248 L279.5,248" fill="none" stroke="#0891b2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M74,274 L286,274" fill="none" stroke="#0891b2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M67.5,300 L292.5,300" fill="none" stroke="#0891b2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="180" y="340" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="400">d ≫ λ៖ ឌីប្រាក់ស្យុងតិច</text>
+<text x="520" y="28" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">(ខ)</text>
+<line x1="400" y1="60" x2="640" y2="60" stroke="#0891b2" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="400" y1="86" x2="640" y2="86" stroke="#0891b2" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="400" y1="112" x2="640" y2="112" stroke="#0891b2" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="400" y1="138" x2="640" y2="138" stroke="#0891b2" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="385" y1="60" x2="385" y2="140" stroke="#64748b" stroke-width="2" marker-end="url(#ah-mute)"/>
+<rect x="380" y="164" width="127" height="12" rx="0" fill="#475569" stroke="none" stroke-width="1.5"/>
+<rect x="533" y="164" width="127" height="12" rx="0" fill="#475569" stroke="none" stroke-width="1.5"/>
+<path d="M494,174 A26,26 0 0 0 546,174" fill="none" stroke="#0891b2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M468,174 A52,52 0 0 0 572,174" fill="none" stroke="#0891b2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M442,174 A78,78 0 0 0 598,174" fill="none" stroke="#0891b2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M416,174 A104,104 0 0 0 624,174" fill="none" stroke="#0891b2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M390,174 A130,130 0 0 0 650,174" fill="none" stroke="#0891b2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="520" y="340" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="400">d ≈ λ៖ រលករង្វង់ — ឌីប្រាក់ស្យុងខ្លាំង</text>
+</svg>

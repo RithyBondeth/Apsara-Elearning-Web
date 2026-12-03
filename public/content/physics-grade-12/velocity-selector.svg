@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" width="680" height="350" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="680" height="350" fill="#fbfaf5"/>
+<rect x="150" y="60" width="380" height="10" rx="0" fill="#dc2626" stroke="none" stroke-width="1.5"/>
+<rect x="150" y="290" width="380" height="10" rx="0" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<text x="140" y="72" font-size="18" text-anchor="end" fill="#dc2626" font-weight="700">+</text>
+<text x="140" y="302" font-size="18" text-anchor="end" fill="#2563eb" font-weight="700">−</text>
+<line x1="174" y1="89" x2="186" y2="101" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="174" y1="101" x2="186" y2="89" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="174" y1="139" x2="186" y2="151" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="174" y1="151" x2="186" y2="139" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="174" y1="209" x2="186" y2="221" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="174" y1="221" x2="186" y2="209" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="174" y1="259" x2="186" y2="271" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="174" y1="271" x2="186" y2="259" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="234" y1="89" x2="246" y2="101" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="234" y1="101" x2="246" y2="89" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="234" y1="139" x2="246" y2="151" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="234" y1="151" x2="246" y2="139" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="234" y1="209" x2="246" y2="221" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="234" y1="221" x2="246" y2="209" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="234" y1="259" x2="246" y2="271" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="234" y1="271" x2="246" y2="259" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="294" y1="89" x2="306" y2="101" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="294" y1="101" x2="306" y2="89" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="294" y1="139" x2="306" y2="151" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="294" y1="151" x2="306" y2="139" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="294" y1="209" x2="306" y2="221" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="294" y1="221" x2="306" y2="209" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="294" y1="259" x2="306" y2="271" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="294" y1="271" x2="306" y2="259" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="374" y1="89" x2="386" y2="101" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="374" y1="101" x2="386" y2="89" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="374" y1="139" x2="386" y2="151" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="374" y1="151" x2="386" y2="139" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="374" y1="209" x2="386" y2="221" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="374" y1="221" x2="386" y2="209" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="374" y1="259" x2="386" y2="271" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="374" y1="271" x2="386" y2="259" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="434" y1="89" x2="446" y2="101" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="434" y1="101" x2="446" y2="89" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="434" y1="139" x2="446" y2="151" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="434" y1="151" x2="446" y2="139" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="434" y1="209" x2="446" y2="221" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="434" y1="221" x2="446" y2="209" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="434" y1="259" x2="446" y2="271" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="434" y1="271" x2="446" y2="259" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="494" y1="89" x2="506" y2="101" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="494" y1="101" x2="506" y2="89" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="494" y1="139" x2="506" y2="151" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="494" y1="151" x2="506" y2="139" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="494" y1="209" x2="506" y2="221" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="494" y1="221" x2="506" y2="209" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="494" y1="259" x2="506" y2="271" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="494" y1="271" x2="506" y2="259" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<text x="620" y="95" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">B ⊗</text>
+<line x1="560" y1="120" x2="560" y2="250" stroke="#e11d48" stroke-width="2" marker-end="url(#ah-rose)"/>
+<text x="575" y="190" font-size="16" text-anchor="start" fill="#e11d48" font-weight="700">E</text>
+<line x1="40" y1="180" x2="640" y2="180" stroke="#3b82f6" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="340" cy="180" r="9" fill="#3b82f6" stroke="#334155" stroke-width="1.2"/>
+<text x="340" y="183.24" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">−</text>
+<line x1="352" y1="180" x2="420" y2="180" stroke="#7c3aed" stroke-width="2" marker-end="url(#ah-violet)"/>
+<text x="400" y="170" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="400">v₀</text>
+<line x1="340" y1="168" x2="340" y2="110" stroke="#e11d48" stroke-width="3" marker-end="url(#ah-rose)"/>
+<text x="328" y="125" font-size="14" text-anchor="end" fill="#e11d48" font-weight="400">Fₑ = |q|E</text>
+<line x1="340" y1="192" x2="340" y2="250" stroke="#2563eb" stroke-width="3" marker-end="url(#ah-blue)"/>
+<text x="328" y="245" font-size="14" text-anchor="end" fill="#2563eb" font-weight="400">Fₘ = |q|v₀B</text>
+<text x="340" y="335" font-size="17" text-anchor="middle" fill="#7c3aed" font-weight="700">Fₑ = Fₘ  ⇒  v₀ = E / B</text>
+</svg>

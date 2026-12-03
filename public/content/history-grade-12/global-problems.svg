@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" width="760" height="560" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="560" fill="#fbfaf5"/>
+<rect x="270" y="56" width="220" height="76" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="380" y="89.125" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">កំណើនប្រជាជន</text>
+<text x="380" y="113.875" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ពិភពលោក &gt; 8 ពាន់លាននាក់</text>
+<rect x="270" y="186" width="220" height="64" rx="10" fill="#fff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="380" y="212.8" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">តម្រូវការកើនឡើង</text>
+<text x="380" y="237.20000000000002" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ស្បៀង ទឹក ថាមពល ដី</text>
+<rect x="30" y="300" width="220" height="96" rx="10" fill="#d1fae5" stroke="#059669" stroke-width="1.6"/>
+<text x="140" y="324.75" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">បរិស្ថាន</text>
+<text x="140" y="348.75" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">បាត់បង់ព្រៃឈើ</text>
+<text x="140" y="367.5" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">រំលោះស្រទាប់អូហ្សូន</text>
+<text x="140" y="386.25" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">បំពុលទឹក និងខ្យល់</text>
+<rect x="270" y="300" width="220" height="96" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="380" y="334.125" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">សន្តិសុខស្បៀង</text>
+<text x="380" y="358.125" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">ខ្វះអាហារ ទឹកស្អាត</text>
+<text x="380" y="376.875" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">ដែនកំណត់បដិវត្តន៍បៃតង</text>
+<rect x="510" y="300" width="220" height="96" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="620" y="334.125" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">ភាពក្រីក្រ</text>
+<text x="620" y="358.125" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">គម្លាតអ្នកមាន–អ្នកក្រ</text>
+<text x="620" y="376.875" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">ខ្វះការអប់រំ និងសុខាភិបាល</text>
+<rect x="150" y="450" width="220" height="76" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="260" y="483.5" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">ចំណាកស្រុក</text>
+<text x="260" y="507.5" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">ជនភៀសខ្លួន អន្តោប្រវេសន៍</text>
+<rect x="390" y="450" width="220" height="76" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="500" y="483.5" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">អស្ថិរភាព</text>
+<text x="500" y="507.5" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">សង្គ្រាម ភេរវកម្ម</text>
+<line x1="380" y1="136" x2="380" y2="182" stroke="#7c3aed" stroke-width="2" marker-end="url(#ah-violet)"/>
+<line x1="317.40590905692983" y1="251.905132594163" x2="232.13255248153172" y2="298.09486740583696" stroke="#1f2937" stroke-width="2" marker-end="url(#ah-ink)"/>
+<line x1="380" y1="254" x2="380" y2="296" stroke="#1f2937" stroke-width="2" marker-end="url(#ah-ink)"/>
+<line x1="442.59409094307017" y1="251.905132594163" x2="527.8674475184682" y2="298.09486740583696" stroke="#1f2937" stroke-width="2" marker-end="url(#ah-ink)"/>
+<line x1="506.27198131383483" y1="392.22756282239754" x2="361.4423044004509" y2="448.5502149553802" stroke="#1f2937" stroke-width="2" marker-end="url(#ah-ink)"/>
+<line x1="576.253977363319" y1="399.0370264094612" x2="535.1745940652524" y2="446.9629735905388" stroke="#1f2937" stroke-width="2" marker-end="url(#ah-ink)"/>
+<line x1="336.25397736331894" y1="399.0370264094612" x2="295.17459406525245" y2="446.9629735905388" stroke="#1f2937" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ah-ink)"/>
+<line x1="254" y1="348" x2="266" y2="348" stroke="#1f2937" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ah-ink)" marker-start="url(#ah-ink)"/>
+<text x="380" y="30" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="700">បញ្ហាសកលលោកទាក់ទងគ្នាទៅវិញទៅមក</text>
+<text x="380" y="548" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">គ្មានប្រទេសណាអាចដោះស្រាយតែម្នាក់ឯងបានទេ → ត្រូវការកិច្ចសហប្រតិបត្តិការអន្តរជាតិ</text>
+</svg>

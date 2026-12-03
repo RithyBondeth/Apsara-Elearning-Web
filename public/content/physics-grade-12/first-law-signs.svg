@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" width="700" height="330" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="700" height="330" fill="#fbfaf5"/>
+<rect x="250" y="110" width="200" height="130" rx="16" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text x="350" y="170" font-size="18" text-anchor="middle" fill="#7c3aed" font-weight="700">ប្រព័ន្ធ</text>
+<text x="350" y="196" font-size="16" text-anchor="middle" fill="#7c3aed" font-weight="400">ΔU = Q − W</text>
+<line x1="80" y1="140" x2="240" y2="140" stroke="#e11d48" stroke-width="3" marker-end="url(#ah-rose)"/>
+<text x="150" y="128" font-size="14" text-anchor="middle" fill="#e11d48" font-weight="400">Q &gt; 0 (ស្រូប)</text>
+<line x1="240" y1="210" x2="80" y2="210" stroke="#0891b2" stroke-width="3" marker-end="url(#ah-cyan)"/>
+<text x="150" y="236" font-size="14" text-anchor="middle" fill="#0891b2" font-weight="400">Q &lt; 0 (បញ្ចេញ)</text>
+<line x1="460" y1="140" x2="620" y2="140" stroke="#059669" stroke-width="3" marker-end="url(#ah-emerald)"/>
+<text x="545" y="128" font-size="14" text-anchor="middle" fill="#059669" font-weight="400">W &gt; 0</text>
+<text x="545" y="162" font-size="13" text-anchor="middle" fill="#059669" font-weight="400">ប្រព័ន្ធបំពេញកម្មន្ត</text>
+<line x1="620" y1="210" x2="460" y2="210" stroke="#d97706" stroke-width="3" marker-end="url(#ah-amber)"/>
+<text x="545" y="236" font-size="14" text-anchor="middle" fill="#d97706" font-weight="400">W &lt; 0</text>
+<text x="545" y="258" font-size="13" text-anchor="middle" fill="#d97706" font-weight="400">កម្មន្តធ្វើលើប្រព័ន្ធ</text>
+<text x="350" y="50" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="700">វិធានសញ្ញានៃច្បាប់ទី១ទែម៉ូឌីណាមិច</text>
+<text x="350" y="305" font-size="14" text-anchor="middle" fill="#64748b" font-weight="400">មជ្ឈដ្ឋានក្រៅ</text>
+</svg>
