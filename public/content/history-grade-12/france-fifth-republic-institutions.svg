@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" height="470" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="470" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="700">ស្ថាប័នសំខាន់ៗនៃសាធារណរដ្ឋទី៥ (រដ្ឋធម្មនុញ្ញ 1958)</text>
+<rect x="270" y="60" width="220" height="92" rx="10" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.6"/>
+<text x="380" y="91.375" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">ប្រធានាធិបតី</text>
+<text x="380" y="116.125" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">អាណត្តិ 7 ឆ្នាំ (5 ឆ្នាំ ចាប់ពី 2002)</text>
+<text x="380" y="135.625" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">មានអំណាចខ្លាំងបំផុត</text>
+<rect x="40" y="210" width="230" height="92" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="155" y="241.375" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">រដ្ឋាភិបាល</text>
+<text x="155" y="266.125" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ដឹកនាំដោយនាយករដ្ឋមន្ត្រី</text>
+<text x="155" y="285.625" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">អនុវត្តនយោបាយជាតិ</text>
+<rect x="400" y="190" width="330" height="132" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="565" y="214" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">សភា (រដ្ឋសភាពីរ)</text>
+<rect x="412" y="228" width="150" height="82" rx="10" fill="#fff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="487" y="255.55" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">សភាជាតិ</text>
+<text x="487" y="278.45" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">អាណត្តិ 5 ឆ្នាំ</text>
+<text x="487" y="296.45" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">ប្រជាជនបោះឆ្នោត</text>
+<rect x="568" y="228" width="150" height="82" rx="10" fill="#fff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="643" y="255.55" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ព្រឹទ្ធសភា</text>
+<text x="643" y="278.45" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">បោះឆ្នោតប្រយោល</text>
+<text x="643" y="296.45" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">ពិនិត្យច្បាប់</text>
+<rect x="40" y="360" width="230" height="92" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="155" y="391.375" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">ក្រុមប្រឹក្សាធម្មនុញ្ញ</text>
+<text x="155" y="416.125" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">សមាជិក 9 រូប</text>
+<text x="155" y="435.625" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ពិនិត្យភាពស្របរដ្ឋធម្មនុញ្ញ</text>
+<rect x="400" y="380" width="330" height="64" rx="10" fill="#d1fae5" stroke="#059669" stroke-width="1.6"/>
+<text x="565" y="407.125" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">ប្រជាជន</text>
+<text x="565" y="431.875" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">បោះឆ្នោតសកល (ប្រជាមតិ)</text>
+<line x1="307.6717988226486" y1="154.2188007849009" x2="227.3282011773514" y2="207.7811992150991" stroke="#1f2937" stroke-width="2" marker-end="url(#ah-ink)"/>
+<text x="150" y="178" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">តែងតាំងនាយករដ្ឋមន្ត្រី</text>
+<line x1="439.8403563282114" y1="154.51920783368487" x2="480.492977005122" y2="187.48079216631513" stroke="#1f2937" stroke-width="2" marker-end="url(#ah-ink)"/>
+<text x="560" y="150" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">អាចរំលាយសភាជាតិ</text>
+<line x1="395" y1="256" x2="276" y2="256" stroke="#1f2937" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ah-ink)"/>
+<text x="336" y="246" font-size="11.5" text-anchor="middle" fill="#64748b" font-weight="400">ទទួលខុសត្រូវ</text>
+<text x="336" y="274" font-size="11.5" text-anchor="middle" fill="#64748b" font-weight="400">ចំពោះសភា</text>
+<line x1="565" y1="375" x2="565" y2="326" stroke="#059669" stroke-width="2" marker-end="url(#ah-emerald)"/>
+<path d="M735,405 Q752,180 495,104" fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ah-emerald)"/>
+<text x="728" y="352" font-size="11.5" text-anchor="end" fill="#059669" font-weight="400">បោះឆ្នោតប្រធានាធិបតី</text>
+</svg>
