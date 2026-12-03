@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" width="760" height="500" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="500" fill="#fbfaf5"/>
+<text x="380" y="30" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="700">អង្គការ និងក្រុមប្រទេសក្នុងសកលភាវូបនីយកម្ម</text>
+<rect x="20" y="54" width="720" height="124" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="36" y="82" font-size="15" text-anchor="start" fill="#2563eb" font-weight="700">កម្រិតសកល</text>
+<rect x="36" y="98" width="164" height="66" rx="10" fill="#fff" stroke="#2563eb" stroke-width="1.1"/>
+<text x="118" y="127.575" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">UN</text>
+<text x="118" y="150.425" font-size="11.5" text-anchor="middle" fill="#1f2937" font-weight="400">អង្គការសហប្រជាជាតិ (1945)</text>
+<rect x="212" y="98" width="164" height="66" rx="10" fill="#fff" stroke="#2563eb" stroke-width="1.1"/>
+<text x="294" y="127.575" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">IMF</text>
+<text x="294" y="150.425" font-size="11.5" text-anchor="middle" fill="#1f2937" font-weight="400">មូលនិធិរូបិយវត្ថុអន្តរជាតិ</text>
+<rect x="388" y="98" width="164" height="66" rx="10" fill="#fff" stroke="#2563eb" stroke-width="1.1"/>
+<text x="470" y="127.575" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">WB</text>
+<text x="470" y="150.425" font-size="11.5" text-anchor="middle" fill="#1f2937" font-weight="400">ធនាគារពិភពលោក</text>
+<rect x="564" y="98" width="164" height="66" rx="10" fill="#fff" stroke="#2563eb" stroke-width="1.1"/>
+<text x="646" y="127.575" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">WTO</text>
+<text x="646" y="150.425" font-size="11.5" text-anchor="middle" fill="#1f2937" font-weight="400">អង្គការពាណិជ្ជកម្មពិភពលោក (1995)</text>
+<rect x="20" y="194" width="720" height="124" rx="12" fill="#d1fae5" stroke="#059669" stroke-width="1.6"/>
+<text x="36" y="222" font-size="15" text-anchor="start" fill="#059669" font-weight="700">កម្រិតតំបន់</text>
+<rect x="36" y="238" width="164" height="66" rx="10" fill="#fff" stroke="#059669" stroke-width="1.1"/>
+<text x="118" y="267.575" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">EU</text>
+<text x="118" y="290.425" font-size="11.5" text-anchor="middle" fill="#1f2937" font-weight="400">សហភាពអឺរ៉ុប</text>
+<rect x="212" y="238" width="164" height="66" rx="10" fill="#fff" stroke="#059669" stroke-width="1.1"/>
+<text x="294" y="267.575" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">ASEAN</text>
+<text x="294" y="290.425" font-size="11.5" text-anchor="middle" fill="#1f2937" font-weight="400">អាស៊ីអាគ្នេយ៍ (1967)</text>
+<rect x="388" y="238" width="164" height="66" rx="10" fill="#fff" stroke="#059669" stroke-width="1.1"/>
+<text x="470" y="267.575" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">OAS</text>
+<text x="470" y="290.425" font-size="11.5" text-anchor="middle" fill="#1f2937" font-weight="400">រដ្ឋនៃទ្វីបអាមេរិក</text>
+<rect x="564" y="238" width="164" height="66" rx="10" fill="#fff" stroke="#059669" stroke-width="1.1"/>
+<text x="646" y="267.575" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">OAU</text>
+<text x="646" y="290.425" font-size="11.5" text-anchor="middle" fill="#1f2937" font-weight="400">ឯកភាពអាហ្វ្រិក</text>
+<rect x="20" y="334" width="720" height="124" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="36" y="362" font-size="15" text-anchor="start" fill="#d97706" font-weight="700">តាមផលប្រយោជន៍</text>
+<rect x="36" y="378" width="164" height="66" rx="10" fill="#fff" stroke="#d97706" stroke-width="1.1"/>
+<text x="118" y="407.575" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">OPEC</text>
+<text x="118" y="430.425" font-size="11.5" text-anchor="middle" fill="#1f2937" font-weight="400">ប្រទេសនាំចេញប្រេង</text>
+<rect x="212" y="378" width="164" height="66" rx="10" fill="#fff" stroke="#d97706" stroke-width="1.1"/>
+<text x="294" y="407.575" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">OIC</text>
+<text x="294" y="430.425" font-size="11.5" text-anchor="middle" fill="#1f2937" font-weight="400">សន្និសីទប្រទេសឥស្លាម</text>
+<rect x="388" y="378" width="164" height="66" rx="10" fill="#fff" stroke="#d97706" stroke-width="1.1"/>
+<text x="470" y="407.575" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">G-7</text>
+<text x="470" y="430.425" font-size="11.5" text-anchor="middle" fill="#1f2937" font-weight="400">ប្រទេសឧស្សាហកម្ម (1975)</text>
+<rect x="564" y="378" width="164" height="66" rx="10" fill="#fff" stroke="#d97706" stroke-width="1.1"/>
+<text x="646" y="407.575" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">G-20</text>
+<text x="646" y="430.425" font-size="11.5" text-anchor="middle" fill="#1f2937" font-weight="400">ក្រោយវិបត្តិ 1997–1998</text>
+<text x="380" y="486" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">សហគ្រាសពហុជាតិ និងអ៊ីនធឺណិត ក៏ជំរុញសកលភាវូបនីយកម្មផងដែរ</text>
+</svg>

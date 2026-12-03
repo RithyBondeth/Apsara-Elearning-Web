@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 530" width="760" height="530" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="530" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="700">កំណែទម្រង់របស់ហ្គ័រប៉ាឆូវ (1985–1991)</text>
+<rect x="40" y="60" width="310" height="120" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="195" y="96.75" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">ប៉េរេស្ត្រូយកា</text>
+<text x="195" y="120.75" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">"ការរៀបចំឡើងវិញ" — កំណែទម្រង់សេដ្ឋកិច្ច</text>
+<text x="195" y="139.5" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">បញ្ចូលធាតុទីផ្សារ សហគ្រាសឯកជនតូចៗ</text>
+<text x="195" y="158.25" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">កាត់បន្ថយការចំណាយយោធា</text>
+<rect x="410" y="60" width="310" height="120" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="565" y="96.75" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">គ្លាសណូស្ត</text>
+<text x="565" y="120.75" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">"ការបើកចំហ" — សេរីភាពនយោបាយ</text>
+<text x="565" y="139.5" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">សារព័ត៌មានរិះគន់បាន</text>
+<text x="565" y="158.25" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">ដោះលែងអ្នកទោសនយោបាយ</text>
+<rect x="40" y="220" width="310" height="86" rx="10" fill="#fff" stroke="#d97706" stroke-width="1.6"/>
+<text x="195" y="248.8" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ផលវិបាក</text>
+<text x="195" y="272.45" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">ខ្វះទំនិញ អតិផរណា</text>
+<text x="195" y="291.2" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">ផែនការចាស់ និងទីផ្សារថ្មីប៉ះទង្គិចគ្នា</text>
+<rect x="410" y="220" width="310" height="86" rx="10" fill="#fff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="565" y="248.8" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ផលវិបាក</text>
+<text x="565" y="272.45" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">ការរិះគន់គណបក្សកុម្មុយនិស្ត</text>
+<text x="565" y="291.2" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">ជាតិនិយមក្នុងសាធារណរដ្ឋនានា</text>
+<line x1="195" y1="184" x2="195" y2="216" stroke="#d97706" stroke-width="2" marker-end="url(#ah-amber)"/>
+<line x1="565" y1="184" x2="565" y2="216" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+<rect x="200" y="350" width="360" height="60" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="380" y="384.55" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">រដ្ឋប្រហារបរាជ័យ (សីហា 1991)</text>
+<rect x="200" y="450" width="360" height="64" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="380" y="477.175" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">សហភាពសូវៀតរលាយ (ធ្នូ 1991)</text>
+<text x="380" y="500.825" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">សាធារណរដ្ឋទាំង 15 ក្លាយជាប្រទេសឯករាជ្យ</text>
+<line x1="266.37210528814995" y1="308.13803415520835" x2="329.1834502674056" y2="347.86196584479165" stroke="#1f2937" stroke-width="2" marker-end="url(#ah-ink)"/>
+<line x1="493.62789471185005" y1="308.13803415520835" x2="430.8165497325944" y2="347.86196584479165" stroke="#1f2937" stroke-width="2" marker-end="url(#ah-ink)"/>
+<line x1="380" y1="414" x2="380" y2="446" stroke="#e11d48" stroke-width="2" marker-end="url(#ah-rose)"/>
+</svg>

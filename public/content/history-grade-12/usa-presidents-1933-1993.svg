@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="900" height="360" fill="#fbfaf5"/>
+<line x1="40" y1="200" x2="860" y2="200" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<line x1="40" y1="195" x2="40" y2="205" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+<text x="40" y="221" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">1933</text>
+<line x1="204" y1="195" x2="204" y2="205" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+<text x="204" y="221" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">1945</text>
+<line x1="313.3333333333333" y1="195" x2="313.3333333333333" y2="205" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+<text x="313.3333333333333" y="221" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">1953</text>
+<line x1="422.6666666666667" y1="195" x2="422.6666666666667" y2="205" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+<text x="422.6666666666667" y="221" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">1961</text>
+<line x1="532" y1="195" x2="532" y2="205" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+<text x="532" y="221" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">1969</text>
+<line x1="641.3333333333333" y1="195" x2="641.3333333333333" y2="205" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+<text x="641.3333333333333" y="221" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">1977</text>
+<line x1="696" y1="195" x2="696" y2="205" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+<text x="696" y="221" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">1981</text>
+<line x1="805.3333333333334" y1="195" x2="805.3333333333334" y2="205" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+<text x="805.3333333333334" y="221" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">1989</text>
+<line x1="860" y1="195" x2="860" y2="205" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+<text x="860" y="221" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">1993</text>
+<rect x="40" y="150" width="164" height="36" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="122" y="166" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">រ៉ូស្វែល</text>
+<text x="122" y="181" font-size="10.5" text-anchor="middle" fill="#64748b" font-weight="400">Roosevelt</text>
+<rect x="204" y="150" width="109.33333333333331" height="36" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="258.66666666666663" y="166" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">ទ្រូម៉ាន់</text>
+<text x="258.66666666666663" y="181" font-size="10.5" text-anchor="middle" fill="#64748b" font-weight="400">Truman</text>
+<rect x="313.3333333333333" y="150" width="109.33333333333337" height="36" rx="0" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+<text x="368" y="166" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">អេសិនហោវ័រ</text>
+<text x="368" y="181" font-size="10.5" text-anchor="middle" fill="#64748b" font-weight="400">Eisenhower</text>
+<rect x="422.6666666666667" y="150" width="39.633333333334576" height="36" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<line x1="442.483333333334" y1="148" x2="442.483333333334" y2="104" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<text x="442.483333333334" y="98" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="600">កេណ្ណឺឌី</text>
+<text x="442.483333333334" y="113" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">Kennedy</text>
+<rect x="462.30000000000126" y="150" width="69.69999999999874" height="36" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<line x1="497.15000000000066" y1="148" x2="497.15000000000066" y2="128" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<text x="497.15000000000066" y="122" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="600">ចនសុន</text>
+<text x="497.15000000000066" y="137" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">Johnson</text>
+<rect x="532" y="150" width="76.53333333333205" height="36" rx="0" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+<text x="570.266666666666" y="166" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">និចសុន</text>
+<text x="570.266666666666" y="181" font-size="10.5" text-anchor="middle" fill="#64748b" font-weight="400">Nixon</text>
+<rect x="608.533333333332" y="150" width="32.800000000001205" height="36" rx="0" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+<line x1="624.9333333333327" y1="148" x2="624.9333333333327" y2="128" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<text x="624.9333333333327" y="122" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="600">ហ្វដ</text>
+<text x="624.9333333333327" y="137" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">Ford</text>
+<rect x="641.3333333333333" y="150" width="54.66666666666674" height="36" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<line x1="668.6666666666666" y1="148" x2="668.6666666666666" y2="104" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<text x="668.6666666666666" y="98" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="600">កាទ័រ</text>
+<text x="668.6666666666666" y="113" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">Carter</text>
+<rect x="696" y="150" width="109.33333333333337" height="36" rx="0" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+<text x="750.6666666666667" y="166" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">រីហ្គេន</text>
+<text x="750.6666666666667" y="181" font-size="10.5" text-anchor="middle" fill="#64748b" font-weight="400">Reagan</text>
+<rect x="805.3333333333334" y="150" width="54.66666666666663" height="36" rx="0" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+<line x1="832.6666666666667" y1="148" x2="832.6666666666667" y2="104" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<text x="832.6666666666667" y="98" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="600">ប៊ូស</text>
+<text x="832.6666666666667" y="113" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">Bush</text>
+<line x1="40" y1="224" x2="40" y2="248" stroke="#7c3aed" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<circle cx="40" cy="200" r="4" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.2"/>
+<text x="36" y="262" font-size="12.5" text-anchor="start" fill="#7c3aed" font-weight="600">1933 វិធានការថ្មី</text>
+<line x1="149.33333333333331" y1="224" x2="149.33333333333331" y2="282" stroke="#7c3aed" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<circle cx="149.33333333333331" cy="200" r="4" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.2"/>
+<text x="149.33333333333331" y="296" font-size="12.5" text-anchor="middle" fill="#7c3aed" font-weight="600">1941 ចូលសង្គ្រាមលោក</text>
+<line x1="231.33333333333334" y1="224" x2="231.33333333333334" y2="248" stroke="#7c3aed" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<circle cx="231.33333333333334" cy="200" r="4" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.2"/>
+<text x="231.33333333333334" y="262" font-size="12.5" text-anchor="middle" fill="#7c3aed" font-weight="600">1947 គោលលទ្ធិទ្រូម៉ាន់</text>
+<line x1="436.3333333333333" y1="224" x2="436.3333333333333" y2="282" stroke="#7c3aed" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<circle cx="436.3333333333333" cy="200" r="4" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.2"/>
+<text x="436.3333333333333" y="296" font-size="12.5" text-anchor="middle" fill="#7c3aed" font-weight="600">1962 វិបត្តិគុយបា</text>
+<line x1="532" y1="224" x2="532" y2="248" stroke="#7c3aed" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<circle cx="532" cy="200" r="4" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.2"/>
+<text x="532" y="262" font-size="12.5" text-anchor="middle" fill="#7c3aed" font-weight="600">1969 អាប៉ូឡូ 11</text>
+<line x1="600.3333333333334" y1="224" x2="600.3333333333334" y2="282" stroke="#7c3aed" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<circle cx="600.3333333333334" cy="200" r="4" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.2"/>
+<text x="600.3333333333334" y="296" font-size="12.5" text-anchor="middle" fill="#7c3aed" font-weight="600">1974 វ៉ាទើហ្គេត</text>
+<line x1="778" y1="224" x2="778" y2="248" stroke="#7c3aed" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<circle cx="778" cy="200" r="4" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.2"/>
+<text x="778" y="262" font-size="12.5" text-anchor="middle" fill="#7c3aed" font-weight="600">1987 សន្ធិសញ្ញា INF</text>
+<rect x="300" y="328" width="14" height="14" rx="2" fill="#dbeafe" stroke="#2563eb" stroke-width="0.8"/>
+<text x="321" y="340" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">គណបក្សប្រជាធិបតេយ្យ</text>
+<rect x="500" y="328" width="14" height="14" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="0.8"/>
+<text x="521" y="340" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">គណបក្សសាធារណរដ្ឋ</text>
+<text x="450" y="34" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="700">ប្រធានាធិបតីសហរដ្ឋអាមេរិក 1933–1993</text>
+</svg>
