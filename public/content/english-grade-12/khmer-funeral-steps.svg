@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" height="470" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="470" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">A Khmer funeral — the usual steps</text>
+<text x="380" y="56" font-size="14" text-anchor="middle" fill="#64748b" font-weight="400">ទម្រង់ទូទៅ — ទំនៀមខុសគ្នាតាមគ្រួសារ និងតំបន់</text>
+<circle cx="60" cy="108" r="16" fill="#475569" stroke="#475569" stroke-width="1"/>
+<text x="60" y="113" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">1</text>
+<rect x="92" y="80" width="608" height="56" rx="10" fill="#e2e8f0" stroke="#475569" stroke-width="1.6"/>
+<text x="108" y="103.41" font-size="13.5" text-anchor="start" fill="#1f2937" font-weight="400">At home — the body is washed and placed in a coffin;</text>
+<text x="108" y="122.31" font-size="13.5" text-anchor="start" fill="#1f2937" font-weight="400">monks chant, relatives visit (several days)</text>
+<line x1="60" y1="126" x2="60" y2="162" stroke="#64748b" stroke-width="2" marker-end="url(#ax-64748b)"/>
+<circle cx="60" cy="180" r="16" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<text x="60" y="185" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">2</text>
+<rect x="92" y="152" width="608" height="56" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="108" y="184.86" font-size="13.5" text-anchor="start" fill="#1f2937" font-weight="400">Procession — the coffin is carried to the pagoda</text>
+<line x1="60" y1="198" x2="60" y2="234" stroke="#64748b" stroke-width="2" marker-end="url(#ax-64748b)"/>
+<circle cx="60" cy="252" r="16" fill="#dc2626" stroke="#dc2626" stroke-width="1"/>
+<text x="60" y="257" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">3</text>
+<rect x="92" y="224" width="608" height="56" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="108" y="256.86" font-size="13.5" text-anchor="start" fill="#1f2937" font-weight="400">Cremation — the body is burned at the crematorium</text>
+<line x1="60" y1="270" x2="60" y2="306" stroke="#64748b" stroke-width="2" marker-end="url(#ax-64748b)"/>
+<circle cx="60" cy="324" r="16" fill="#ca8a04" stroke="#ca8a04" stroke-width="1"/>
+<text x="60" y="329" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">4</text>
+<rect x="92" y="296" width="608" height="56" rx="10" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.6"/>
+<text x="108" y="328.86" font-size="13.5" text-anchor="start" fill="#1f2937" font-weight="400">The ashes — kept in a stupa (chedey) or at home</text>
+<line x1="60" y1="342" x2="60" y2="378" stroke="#64748b" stroke-width="2" marker-end="url(#ax-64748b)"/>
+<circle cx="60" cy="396" r="16" fill="#7c3aed" stroke="#7c3aed" stroke-width="1"/>
+<text x="60" y="401" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">5</text>
+<rect x="92" y="368" width="608" height="56" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="108" y="400.86" font-size="13.5" text-anchor="start" fill="#1f2937" font-weight="400">Ceremonies — on the 7th and 100th day to make merit</text>
+<text x="380" y="456" font-size="12.5" text-anchor="middle" fill="#64748b" font-weight="400" font-style="italic">White is the colour of mourning in Cambodia.</text>
+</svg>

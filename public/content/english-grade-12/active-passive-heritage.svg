@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="380" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">From active to passive</text>
+<rect x="77.16" y="71.5" width="65.68" height="25" rx="12.5" fill="#475569" stroke="#475569" stroke-width="1.3"/>
+<text x="110" y="88.68" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="700">ACTIVE</text>
+<rect x="70" y="104" width="170" height="54" rx="10" fill="#e2e8f0" stroke="#475569" stroke-width="1.6"/>
+<text x="155" y="137.12" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="700">Looters</text>
+<text x="155" y="178" font-size="12.5" text-anchor="middle" fill="#475569" font-weight="400">subject</text>
+<rect x="256" y="104" width="150" height="54" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="331" y="137.12" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="700">stole</text>
+<text x="331" y="178" font-size="12.5" text-anchor="middle" fill="#ea580c" font-weight="400">verb</text>
+<rect x="422" y="104" width="250" height="54" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="547" y="137.12" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="700">the statue.</text>
+<text x="547" y="178" font-size="12.5" text-anchor="middle" fill="#2563eb" font-weight="400">object</text>
+<path d="M510,176 Q400,214 170,236" fill="none" stroke="#2563eb" stroke-width="2.4" marker-end="url(#ax-2563eb)"/>
+<rect x="73.52" y="217.5" width="72.96000000000001" height="25" rx="12.5" fill="#16a34a" stroke="#16a34a" stroke-width="1.3"/>
+<text x="110" y="234.68" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="700">PASSIVE</text>
+<rect x="70" y="250" width="220" height="54" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="180" y="283.12" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="700">The statue</text>
+<text x="180" y="324" font-size="12.5" text-anchor="middle" fill="#2563eb" font-weight="400">new subject</text>
+<rect x="306" y="250" width="190" height="54" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="401" y="283.12" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="700">was stolen</text>
+<text x="401" y="324" font-size="12.5" text-anchor="middle" fill="#16a34a" font-weight="400">be + V3</text>
+<rect x="512" y="250" width="170" height="54" rx="10" fill="#e2e8f0" stroke="#475569" stroke-width="1.6"/>
+<text x="597" y="283.12" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="700">(by looters).</text>
+<text x="597" y="324" font-size="12.5" text-anchor="middle" fill="#475569" font-weight="400">by + doer (optional)</text>
+<text x="380" y="368" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">Use the passive when the doer is unknown or not important.</text>
+</svg>

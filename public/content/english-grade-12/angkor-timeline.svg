@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="420" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">The Angkor period in Cambodian history</text>
+<rect x="61.25" y="221" width="212.5" height="18" rx="4" fill="#ccfbf1" stroke="none" stroke-width="1.5"/>
+<text x="167.5" y="212" font-size="12" text-anchor="middle" fill="#0d9488" font-weight="700">Funan (1st–6th c.)</text>
+<rect x="273.75" y="221" width="102" height="18" rx="4" fill="#cffafe" stroke="none" stroke-width="1.5"/>
+<text x="324.75" y="212" font-size="12" text-anchor="middle" fill="#0891b2" font-weight="700">Chenla</text>
+<rect x="380.84999999999997" y="217" width="267.3250000000001" height="26" rx="4" fill="#fef9c3" stroke="none" stroke-width="1.5"/>
+<line x1="40" y1="230" x2="720" y2="230" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="40" y1="225" x2="40" y2="235" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+<text x="40" y="250" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">AD</text>
+<line x1="125" y1="225" x2="125" y2="235" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+<text x="125" y="250" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">200</text>
+<line x1="210" y1="225" x2="210" y2="235" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+<text x="210" y="250" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">400</text>
+<line x1="295" y1="225" x2="295" y2="235" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+<text x="295" y="250" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">600</text>
+<line x1="380" y1="225" x2="380" y2="235" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+<text x="380" y="250" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">800</text>
+<line x1="465" y1="225" x2="465" y2="235" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+<text x="465" y="250" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">1000</text>
+<line x1="550" y1="225" x2="550" y2="235" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+<text x="550" y="250" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">1200</text>
+<line x1="635" y1="225" x2="635" y2="235" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+<text x="635" y="250" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">1400</text>
+<line x1="720" y1="225" x2="720" y2="235" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+<text x="720" y="250" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">1600</text>
+<line x1="380.84999999999997" y1="230" x2="380.84999999999997" y2="172" stroke="#ca8a04" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<circle cx="380.84999999999997" cy="230" r="5.5" fill="#ffffff" stroke="#ca8a04" stroke-width="2.4"/>
+<text x="380.85" y="133.5" font-size="12.5" text-anchor="middle" fill="#ca8a04" font-weight="700">802</text>
+<text x="380.85" y="149.75" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">Jayavarman II</text>
+<text x="380.85" y="166" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">god-king, Phnom Kulen</text>
+<line x1="417.82500000000005" y1="230" x2="417.82500000000005" y2="276" stroke="#92400e" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<circle cx="417.82500000000005" cy="230" r="5.5" fill="#ffffff" stroke="#92400e" stroke-width="2.4"/>
+<text x="417.83" y="290.5" font-size="12.5" text-anchor="middle" fill="#92400e" font-weight="700">c. 889</text>
+<text x="417.83" y="306.75" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">Yasovarman I founds</text>
+<text x="417.83" y="323" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">Yasodharapura (Angkor)</text>
+<line x1="520.25" y1="230" x2="520.25" y2="126" stroke="#ea580c" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<circle cx="520.25" cy="230" r="5.5" fill="#ffffff" stroke="#ea580c" stroke-width="2.4"/>
+<text x="520.25" y="87.5" font-size="12.5" text-anchor="middle" fill="#ea580c" font-weight="700">early 12th c.</text>
+<text x="520.25" y="103.75" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">Suryavarman II</text>
+<text x="520.25" y="120" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">builds Angkor Wat</text>
+<line x1="540.2249999999999" y1="230" x2="540.2249999999999" y2="338" stroke="#dc2626" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<circle cx="540.2249999999999" cy="230" r="5.5" fill="#ffffff" stroke="#dc2626" stroke-width="2.4"/>
+<text x="522.22" y="352.5" font-size="12.5" text-anchor="start" fill="#dc2626" font-weight="700">1177</text>
+<text x="522.22" y="368.75" font-size="12.5" text-anchor="start" fill="#1f2937" font-weight="400">Cham attack</text>
+<line x1="541.925" y1="230" x2="541.925" y2="184" stroke="#7c3aed" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<circle cx="541.925" cy="230" r="5.5" fill="#ffffff" stroke="#7c3aed" stroke-width="2.4"/>
+<text x="537.92" y="145.5" font-size="12.5" text-anchor="start" fill="#7c3aed" font-weight="700">1181</text>
+<text x="537.92" y="161.75" font-size="12.5" text-anchor="start" fill="#1f2937" font-weight="400">Jayavarman VII:</text>
+<text x="537.92" y="178" font-size="12.5" text-anchor="start" fill="#1f2937" font-weight="400">Angkor Thom &amp; Bayon</text>
+<line x1="648.1750000000001" y1="230" x2="648.1750000000001" y2="276" stroke="#475569" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<circle cx="648.1750000000001" cy="230" r="5.5" fill="#ffffff" stroke="#475569" stroke-width="2.4"/>
+<text x="648.18" y="290.5" font-size="12.5" text-anchor="middle" fill="#475569" font-weight="700">15th c.</text>
+<text x="648.18" y="306.75" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">capital moves</text>
+<text x="648.18" y="323" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">south</text>
+<rect x="240" y="380" width="280" height="26" rx="6" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.2"/>
+<text x="380" y="398" font-size="13.5" text-anchor="middle" fill="#92400e" font-weight="700">Angkor period: 802 – 15th century</text>
+</svg>

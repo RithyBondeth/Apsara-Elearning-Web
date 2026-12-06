@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ax-7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ax-ea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ax-16a34a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="440" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">Rights in the Universal Declaration</text>
+<line x1="305.61" y1="200.99" x2="240.4" y2="166.79" stroke="#2563eb" stroke-width="2.2" marker-end="url(#ax-2563eb)"/>
+<line x1="454.39" y1="200.99" x2="519.6" y2="166.79" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#ax-7c3aed)"/>
+<line x1="306.16" y1="280.04" x2="237.73" y2="317.14" stroke="#ea580c" stroke-width="2.2" marker-end="url(#ax-ea580c)"/>
+<line x1="453.84" y1="280.04" x2="522.27" y2="317.14" stroke="#16a34a" stroke-width="2.2" marker-end="url(#ax-16a34a)"/>
+<circle cx="380" cy="240" r="78" fill="#cffafe" stroke="#0891b2" stroke-width="2"/>
+<text x="380" y="227" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">UDHR</text>
+<text x="380" y="245" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">10 Dec 1948</text>
+<text x="380" y="263" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">30 articles</text>
+<rect x="30" y="80" width="250" height="84" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="155" y="108.48" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700">CIVIL</text>
+<text x="155" y="126.68" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">life · no slavery</text>
+<text x="155" y="144.88" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">no torture · fair trial</text>
+<rect x="480" y="80" width="250" height="84" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="605" y="108.48" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="700">POLITICAL</text>
+<text x="605" y="126.68" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">vote · free expression</text>
+<text x="605" y="144.88" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">peaceful meetings</text>
+<rect x="30" y="320" width="250" height="84" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="155" y="348.48" font-size="14" text-anchor="middle" fill="#ea580c" font-weight="700">ECONOMIC</text>
+<text x="155" y="366.68" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">work · fair pay</text>
+<text x="155" y="384.88" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">rest and holidays</text>
+<rect x="480" y="320" width="250" height="84" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="605" y="348.48" font-size="14" text-anchor="middle" fill="#16a34a" font-weight="700">SOCIAL &amp; CULTURAL</text>
+<text x="605" y="366.68" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">education · health care</text>
+<text x="605" y="384.88" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">take part in culture</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="340" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">Modal passive</text>
+<text x="380" y="56" font-size="14" text-anchor="middle" fill="#64748b" font-weight="400">modal + be + V3</text>
+<rect x="60" y="76" width="640" height="44" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="380" y="103.4" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">Subject  +  must / should / can / will  +  be  +  past participle (V3)</text>
+<rect x="90" y="150" width="170" height="54" rx="10" fill="#e2e8f0" stroke="#475569" stroke-width="1.6"/>
+<text x="175" y="183.12" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="700">The forests</text>
+<text x="175" y="224" font-size="12.5" text-anchor="middle" fill="#475569" font-weight="400">subject</text>
+<rect x="274" y="150" width="100" height="54" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="324" y="183.12" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="700">must</text>
+<text x="324" y="224" font-size="12.5" text-anchor="middle" fill="#7c3aed" font-weight="400">modal</text>
+<rect x="388" y="150" width="70" height="54" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="423" y="183.12" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="700">be</text>
+<text x="423" y="224" font-size="12.5" text-anchor="middle" fill="#ea580c" font-weight="400">be</text>
+<rect x="472" y="150" width="170" height="54" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="557" y="183.12" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="700">protected.</text>
+<text x="557" y="224" font-size="12.5" text-anchor="middle" fill="#16a34a" font-weight="400">past participle</text>
+<text x="380" y="272" font-size="14.5" text-anchor="middle" fill="#1f2937" font-weight="400">Active:  People must protect the forests.</text>
+<line x1="380" y1="280" x2="380" y2="300" stroke="#64748b" stroke-width="2" marker-end="url(#ax-64748b)"/>
+<text x="380" y="322" font-size="14.5" text-anchor="middle" fill="#16a34a" font-weight="700">Passive:  The forests must be protected (by people).</text>
+</svg>
