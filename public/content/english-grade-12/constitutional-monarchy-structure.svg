@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" height="470" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-16a34a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="470" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">Cambodia: a constitutional monarchy</text>
+<rect x="160" y="66" width="440" height="74" rx="12" fill="#fef9c3" stroke="#ca8a04" stroke-width="2.2"/>
+<text x="380" y="94" font-size="18" text-anchor="middle" fill="#92400e" font-weight="700">THE KING</text>
+<text x="380" y="116" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">Head of State · symbol of national unity</text>
+<text x="380" y="133" font-size="12.5" text-anchor="middle" fill="#92400e" font-weight="400" font-style="italic">reigns, but does not govern</text>
+<rect x="613.4399999999999" y="91" width="133.12000000000003" height="24" rx="12" fill="#e2e8f0" stroke="#475569" stroke-width="1.3"/>
+<text x="680" y="107.32" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="700">Constitution 1993</text>
+<line x1="146" y1="140" x2="146" y2="176" stroke="#64748b" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="40" y="180" width="212" height="150" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="146" y="210" font-size="15" text-anchor="middle" fill="#2563eb" font-weight="700">LEGISLATIVE</text>
+<text x="146" y="244" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">National Assembly</text>
+<text x="146" y="264" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">+ Senate</text>
+<rect x="105.125" y="291.75" width="81.75000000000001" height="24.5" rx="12.25" fill="#2563eb" stroke="#2563eb" stroke-width="1.3"/>
+<text x="146" y="308.5" font-size="12.5" text-anchor="middle" fill="#ffffff" font-weight="700">make laws</text>
+<line x1="382" y1="140" x2="382" y2="176" stroke="#64748b" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="276" y="180" width="212" height="150" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="382" y="210" font-size="15" text-anchor="middle" fill="#ea580c" font-weight="700">EXECUTIVE</text>
+<text x="382" y="244" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">Royal Government:</text>
+<text x="382" y="264" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">Prime Minister &amp; ministers</text>
+<rect x="325.25" y="291.75" width="113.50000000000003" height="24.5" rx="12.25" fill="#ea580c" stroke="#ea580c" stroke-width="1.3"/>
+<text x="382" y="308.5" font-size="12.5" text-anchor="middle" fill="#ffffff" font-weight="700">carry out laws</text>
+<line x1="618" y1="140" x2="618" y2="176" stroke="#64748b" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="512" y="180" width="212" height="150" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="618" y="210" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">JUDICIAL</text>
+<text x="618" y="244" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">the courts</text>
+<rect x="570.125" y="291.75" width="95.75000000000003" height="24.5" rx="12.25" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.3"/>
+<text x="618" y="308.5" font-size="12.5" text-anchor="middle" fill="#ffffff" font-weight="700">judge cases</text>
+<rect x="40" y="392" width="680" height="50" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="380" y="422" font-size="15" text-anchor="middle" fill="#16a34a" font-weight="700">THE PEOPLE — vote in elections</text>
+<line x1="146" y1="390" x2="146" y2="334" stroke="#16a34a" stroke-width="2.6" marker-end="url(#ax-16a34a)"/>
+<text x="156" y="368" font-size="12.5" text-anchor="start" fill="#16a34a" font-weight="400" font-style="italic">elect</text>
+</svg>

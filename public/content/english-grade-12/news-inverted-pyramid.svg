@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="420" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">How a news report is organised</text>
+<text x="380" y="56" font-size="14" text-anchor="middle" fill="#64748b" font-weight="400">ព័ត៌មានសំខាន់ជាងគេនៅខាងលើ</text>
+<path d="M40.0,80.0 L460.0,80.0 L380.0,190.0 L120.0,190.0 Z" fill="#fee2e2" stroke="#dc2626" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="250" y="122" font-size="15" text-anchor="middle" fill="#dc2626" font-weight="700">Headline + first sentence</text>
+<text x="250" y="146" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="400">WHO · WHAT · WHERE · WHEN</text>
+<path d="M124.0,198.0 L376.0,198.0 L320.0,290.0 L180.0,290.0 Z" fill="#ffedd5" stroke="#ea580c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="250" y="236" font-size="15" text-anchor="middle" fill="#ea580c" font-weight="700">Details</text>
+<text x="250" y="258" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">HOW · WHY · quotes</text>
+<path d="M184.0,298.0 L316.0,298.0 L250.0,380.0 Z" fill="#fef9c3" stroke="#ca8a04" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="250" y="330" font-size="13" text-anchor="middle" fill="#ca8a04" font-weight="700">Background</text>
+<text x="250" y="348" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">&amp; advice</text>
+<text x="250" y="404" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">most important at the top → least important at the bottom</text>
+<rect x="504" y="84" width="230" height="300" rx="4" fill="#e5e7eb" stroke="none" stroke-width="1.5"/>
+<rect x="500" y="80" width="230" height="300" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="615" y="108" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">FIRE DESTROYS MARKET</text>
+<text x="512" y="136" font-size="11.5" text-anchor="start" fill="#1f2937" font-weight="400">A fire destroyed thirty stalls at</text>
+<text x="512" y="152" font-size="11.5" text-anchor="start" fill="#1f2937" font-weight="400">the central market in Kampong</text>
+<text x="512" y="168" font-size="11.5" text-anchor="start" fill="#1f2937" font-weight="400">Cham early on Sunday morning.</text>
+<text x="512" y="200" font-size="11.5" text-anchor="start" fill="#ea580c" font-weight="400">Firefighters say a gas stove</text>
+<text x="512" y="216" font-size="11.5" text-anchor="start" fill="#ea580c" font-weight="400">may have caused it. "It spread</text>
+<text x="512" y="232" font-size="11.5" text-anchor="start" fill="#ea580c" font-weight="400">in minutes," said one seller.</text>
+<text x="512" y="264" font-size="11.5" text-anchor="start" fill="#ca8a04" font-weight="400">It is the second market fire</text>
+<text x="512" y="280" font-size="11.5" text-anchor="start" fill="#ca8a04" font-weight="400">this year. Officials ask</text>
+<text x="512" y="296" font-size="11.5" text-anchor="start" fill="#ca8a04" font-weight="400">sellers to check gas stoves.</text>
+<text x="615" y="360" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400" font-style="italic">(example report)</text>
+</svg>

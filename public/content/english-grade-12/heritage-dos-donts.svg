@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 366" width="760" height="366" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="366" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">Protecting our heritage</text>
+<rect x="20" y="80" width="348" height="256" rx="12" fill="#ffffff" stroke="#16a34a" stroke-width="1.8"/>
+<path d="M21,124 L21,92 Q21,81 32,81 L356,81 Q367,81 367,92 L367,124 Z" fill="#dcfce7" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="194" y="102" font-size="16" text-anchor="middle" fill="#16a34a" font-weight="700">DO ✓</text>
+<text x="194" y="118" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">គួរធ្វើ</text>
+<path d="M36,151 L40.2,155.2 L48,146.2" fill="none" stroke="#16a34a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="58" y="156" font-size="14.5" text-anchor="start" fill="#1f2937" font-weight="400">stay on the paths</text>
+<path d="M36,189 L40.2,193.2 L48,184.2" fill="none" stroke="#16a34a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="58" y="194" font-size="14.5" text-anchor="start" fill="#1f2937" font-weight="400">report looting to the police</text>
+<path d="M36,227 L40.2,231.2 L48,222.2" fill="none" stroke="#16a34a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="58" y="232" font-size="14.5" text-anchor="start" fill="#1f2937" font-weight="400">visit the National Museum</text>
+<path d="M36,265 L40.2,269.2 L48,260.2" fill="none" stroke="#16a34a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="58" y="270" font-size="14.5" text-anchor="start" fill="#1f2937" font-weight="400">learn the history of each temple</text>
+<path d="M36,303 L40.2,307.2 L48,298.2" fill="none" stroke="#16a34a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="58" y="308" font-size="14.5" text-anchor="start" fill="#1f2937" font-weight="400">keep temples clean</text>
+<rect x="392" y="80" width="348" height="256" rx="12" fill="#ffffff" stroke="#dc2626" stroke-width="1.8"/>
+<path d="M393,124 L393,92 Q393,81 404,81 L728,81 Q739,81 739,92 L739,124 Z" fill="#fee2e2" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="566" y="102" font-size="16" text-anchor="middle" fill="#dc2626" font-weight="700">DON'T ✗</text>
+<text x="566" y="118" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">មិនគួរធ្វើ</text>
+<line x1="409" y1="146" x2="419" y2="156" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<line x1="409" y1="156" x2="419" y2="146" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<text x="430" y="156" font-size="14.5" text-anchor="start" fill="#1f2937" font-weight="400">touch or climb on carvings</text>
+<line x1="409" y1="184" x2="419" y2="194" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<line x1="409" y1="194" x2="419" y2="184" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<text x="430" y="194" font-size="14.5" text-anchor="start" fill="#1f2937" font-weight="400">buy "antique" statues</text>
+<line x1="409" y1="222" x2="419" y2="232" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<line x1="409" y1="232" x2="419" y2="222" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<text x="430" y="232" font-size="14.5" text-anchor="start" fill="#1f2937" font-weight="400">take stones home</text>
+<line x1="409" y1="260" x2="419" y2="270" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<line x1="409" y1="270" x2="419" y2="260" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<text x="430" y="270" font-size="14.5" text-anchor="start" fill="#1f2937" font-weight="400">write on walls</text>
+<line x1="409" y1="298" x2="419" y2="308" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<line x1="409" y1="308" x2="419" y2="298" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<text x="430" y="308" font-size="14.5" text-anchor="start" fill="#1f2937" font-weight="400">leave rubbish</text>
+</svg>
