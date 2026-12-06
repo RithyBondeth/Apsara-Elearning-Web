@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 432" width="760" height="432" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="432" fill="#fbfaf5"/>
+<text x="380" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ប្រព័ន្ធសុខាភិបាលសាធារណៈកម្ពុជា</text>
+<path d="M275.0,60.0 L385.0,60.0 L431.0,120.0 L229.0,120.0 Z" fill="#fecaca" stroke="#334155" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="330" y="88" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="700">មន្ទីរពេទ្យថ្នាក់ជាតិ</text>
+<text x="330" y="107" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">ភ្នំពេញ — ឯកទេស</text>
+<path d="M229.0,124.0 L431.0,124.0 L477.0,184.0 L183.0,184.0 Z" fill="#fed7aa" stroke="#334155" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="330" y="160" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="700">មន្ទីរពេទ្យបង្អែករាជធានី-ខេត្ត</text>
+<path d="M183.0,188.0 L477.0,188.0 L523.0,248.0 L137.0,248.0 Z" fill="#fef08a" stroke="#334155" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="330" y="224" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="700">មន្ទីរពេទ្យបង្អែកស្រុកប្រតិបត្តិ</text>
+<path d="M137.0,252.0 L523.0,252.0 L569.0,312.0 L91.0,312.0 Z" fill="#bbf7d0" stroke="#334155" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="330" y="280" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="700">មណ្ឌលសុខភាព</text>
+<text x="330" y="299" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">ឃុំ — ថែទាំបឋម</text>
+<path d="M91.0,316.0 L569.0,316.0 L615.0,376.0 L45.0,376.0 Z" fill="#bfdbfe" stroke="#334155" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="330" y="344" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="700">ប៉ុស្តិ៍សុខភាព</text>
+<text x="330" y="363" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">ភូមិដាច់ស្រយាល</text>
+<line x1="690" y1="80" x2="690" y2="370" stroke="#64748b" stroke-width="2" marker-end="url(#ax-64748b)" marker-start="url(#ax-64748b)"/>
+<text x="680" y="76" font-size="12.5" text-anchor="end" fill="#64748b" font-weight="400">ឯកទេសខ្ពស់</text>
+<text x="680" y="388" font-size="12.5" text-anchor="end" fill="#64748b" font-weight="400">ជិតប្រជាជនបំផុត</text>
+<text x="380" y="414" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">អ្នកជំងឺត្រូវបញ្ជូនបន្តពីកម្រិតក្រោមទៅកម្រិតលើ នៅពេលជំងឺធ្ងន់</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="380" fill="#fbfaf5"/>
+<text x="380" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">សន្ទស្សន៍អភិវឌ្ឍន៍មនុស្ស (HDI)</text>
+<circle cx="380" cy="112" r="52" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="380" y="108" font-size="24" text-anchor="middle" fill="#7c3aed" font-weight="700">HDI</text>
+<text x="380" y="130" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">0 → 1</text>
+<line x1="345" y1="150" x2="150" y2="206" stroke="#7c3aed" stroke-width="2" marker-end="url(#ax-7c3aed)"/>
+<line x1="380" y1="165" x2="380" y2="206" stroke="#7c3aed" stroke-width="2" marker-end="url(#ax-7c3aed)"/>
+<line x1="415" y1="150" x2="610" y2="206" stroke="#7c3aed" stroke-width="2" marker-end="url(#ax-7c3aed)"/>
+<rect x="30" y="210" width="220" height="110" rx="10" fill="#ffffff" stroke="#16a34a" stroke-width="1.4"/>
+<path d="M31,241 L31,220 Q31,211 40,211 L240,211 Q249,211 249,220 L249,241 Z" fill="#dcfce7" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="30" y1="241" x2="250" y2="241" stroke="#16a34a" stroke-width="1" stroke-linecap="round"/>
+<text x="140" y="230.9" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">សុខភាព</text>
+<text x="140" y="262.5" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">សង្ឃឹមរស់ពីកំណើត</text>
+<text x="140" y="286.5" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">(អាយុកាលមធ្យម)</text>
+<rect x="270" y="210" width="220" height="110" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.4"/>
+<path d="M271,241 L271,220 Q271,211 280,211 L480,211 Q489,211 489,220 L489,241 Z" fill="#dbeafe" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="270" y1="241" x2="490" y2="241" stroke="#2563eb" stroke-width="1" stroke-linecap="round"/>
+<text x="380" y="230.9" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">ការអប់រំ</text>
+<text x="380" y="262.5" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">អក្ខរភាពមនុស្សពេញវ័យ</text>
+<text x="380" y="286.5" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">អត្រាចូលរៀន</text>
+<rect x="510" y="210" width="220" height="110" rx="10" fill="#ffffff" stroke="#d97706" stroke-width="1.4"/>
+<path d="M511,241 L511,220 Q511,211 520,211 L720,211 Q729,211 729,220 L729,241 Z" fill="#fef3c7" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="510" y1="241" x2="730" y2="241" stroke="#d97706" stroke-width="1" stroke-linecap="round"/>
+<text x="620" y="230.9" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">កម្រិតជីវភាព</text>
+<text x="620" y="262.5" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">ផ.ក.ស ក្នុងមនុស្សម្នាក់</text>
+<text x="620" y="286.5" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">(PPP ដុល្លារ)</text>
+<text x="380" y="360" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">HDI ខិតជិត 1 = អភិវឌ្ឍខ្ពស់ · ខិតជិត 0 = អភិវឌ្ឍទាប</text>
+</svg>

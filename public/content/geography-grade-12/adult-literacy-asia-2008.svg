@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" width="760" height="560" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="560" fill="#fbfaf5"/>
+<text x="380" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">អក្ខរភាពមនុស្សពេញវ័យ (15 ឆ្នាំឡើង) ឆ្នាំ 2008</text>
+<line x1="170" y1="56" x2="170" y2="496" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="170" y="514" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">0%</text>
+<line x1="292.5" y1="56" x2="292.5" y2="496" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="292.5" y="514" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">25%</text>
+<line x1="415" y1="56" x2="415" y2="496" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="415" y="514" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">50%</text>
+<line x1="537.5" y1="56" x2="537.5" y2="496" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="537.5" y="514" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">75%</text>
+<line x1="660" y1="56" x2="660" y2="496" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="660" y="514" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">100%</text>
+<text x="160" y="77.68" font-size="13" text-anchor="end" fill="#1f2937" font-weight="400">សាធារណរដ្ឋកូរ៉េ</text>
+<rect x="170" y="62" width="485.1" height="22" rx="3" fill="#94a3b8" stroke="none" stroke-width="1.5"/>
+<text x="662.1" y="77.68" font-size="13" text-anchor="start" fill="#1f2937" font-weight="600">99%</text>
+<text x="160" y="111.68" font-size="13" text-anchor="end" fill="#1f2937" font-weight="400">ថៃ</text>
+<rect x="170" y="96" width="453.73999999999995" height="22" rx="3" fill="#94a3b8" stroke="none" stroke-width="1.5"/>
+<text x="630.74" y="111.68" font-size="13" text-anchor="start" fill="#1f2937" font-weight="600">92.6%</text>
+<text x="160" y="145.68" font-size="13" text-anchor="end" fill="#1f2937" font-weight="400">សិង្ហបុរី</text>
+<rect x="170" y="130" width="453.25" height="22" rx="3" fill="#94a3b8" stroke="none" stroke-width="1.5"/>
+<text x="630.25" y="145.68" font-size="13" text-anchor="start" fill="#1f2937" font-weight="600">92.5%</text>
+<text x="160" y="179.68" font-size="13" text-anchor="end" fill="#1f2937" font-weight="400">ឥណ្ឌូណេស៊ី</text>
+<rect x="170" y="164" width="442.96000000000004" height="22" rx="3" fill="#94a3b8" stroke="none" stroke-width="1.5"/>
+<text x="619.96" y="179.68" font-size="13" text-anchor="start" fill="#1f2937" font-weight="600">90.4%</text>
+<text x="160" y="213.68" font-size="13" text-anchor="end" fill="#1f2937" font-weight="400">វៀតណាម</text>
+<rect x="170" y="198" width="442.47" height="22" rx="3" fill="#94a3b8" stroke="none" stroke-width="1.5"/>
+<text x="619.47" y="213.68" font-size="13" text-anchor="start" fill="#1f2937" font-weight="600">90.3%</text>
+<text x="160" y="247.68" font-size="13" text-anchor="end" fill="#1f2937" font-weight="400">ម៉ាឡេស៊ី</text>
+<rect x="170" y="232" width="434.63" height="22" rx="3" fill="#94a3b8" stroke="none" stroke-width="1.5"/>
+<text x="611.63" y="247.68" font-size="13" text-anchor="start" fill="#1f2937" font-weight="600">88.7%</text>
+<text x="160" y="281.68" font-size="13" text-anchor="end" fill="#1f2937" font-weight="700">កម្ពុជា</text>
+<rect x="170" y="266" width="380.19100000000003" height="22" rx="3" fill="#dc2626" stroke="none" stroke-width="1.5"/>
+<text x="557.19" y="281.68" font-size="13" text-anchor="start" fill="#1f2937" font-weight="700">77.59%</text>
+<text x="160" y="315.68" font-size="13" text-anchor="end" fill="#1f2937" font-weight="400">ឡាវ</text>
+<rect x="170" y="300" width="336.63000000000005" height="22" rx="3" fill="#94a3b8" stroke="none" stroke-width="1.5"/>
+<text x="513.63" y="315.68" font-size="13" text-anchor="start" fill="#1f2937" font-weight="600">68.7%</text>
+<text x="160" y="349.68" font-size="13" text-anchor="end" fill="#1f2937" font-weight="400">ឥណ្ឌា</text>
+<rect x="170" y="334" width="299.39" height="22" rx="3" fill="#94a3b8" stroke="none" stroke-width="1.5"/>
+<text x="476.39" y="349.68" font-size="13" text-anchor="start" fill="#1f2937" font-weight="600">61.1%</text>
+<text x="160" y="383.68" font-size="13" text-anchor="end" fill="#1f2937" font-weight="400">ប៉ាគីស្ថាន</text>
+<rect x="170" y="368" width="244.51" height="22" rx="3" fill="#94a3b8" stroke="none" stroke-width="1.5"/>
+<text x="421.51" y="383.68" font-size="13" text-anchor="start" fill="#1f2937" font-weight="600">49.9%</text>
+<text x="160" y="417.68" font-size="13" text-anchor="end" fill="#1f2937" font-weight="400">នេប៉ាល់</text>
+<rect x="170" y="402" width="238.14" height="22" rx="3" fill="#94a3b8" stroke="none" stroke-width="1.5"/>
+<text x="415.14" y="417.68" font-size="13" text-anchor="start" fill="#1f2937" font-weight="600">48.6%</text>
+<text x="160" y="451.68" font-size="13" text-anchor="end" fill="#1f2937" font-weight="400">ប៊ូតង់</text>
+<rect x="170" y="436" width="232.75" height="22" rx="3" fill="#94a3b8" stroke="none" stroke-width="1.5"/>
+<text x="409.75" y="451.68" font-size="13" text-anchor="start" fill="#1f2937" font-weight="600">47.5%</text>
+<text x="160" y="485.68" font-size="13" text-anchor="end" fill="#1f2937" font-weight="400">បង់ក្លាដែស</text>
+<rect x="170" y="470" width="232.75" height="22" rx="3" fill="#94a3b8" stroke="none" stroke-width="1.5"/>
+<text x="409.75" y="485.68" font-size="13" text-anchor="start" fill="#1f2937" font-weight="600">47.5%</text>
+</svg>

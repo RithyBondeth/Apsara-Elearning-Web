@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="380" fill="#fbfaf5"/>
+<text x="380" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">កម្រិតសិក្សាដែលអ្នកចេះអក្សរបានបញ្ចប់ (2008)</text>
+<rect x="466.178" y="70" width="7.644" height="40" rx="3" fill="#a855f7" stroke="none" stroke-width="1.5"/>
+<text x="428" y="96" font-size="13.5" text-anchor="end" fill="#1f2937" font-weight="400">ឧត្តមសិក្សា</text>
+<text x="483.82" y="96" font-size="14" text-anchor="start" fill="#1f2937" font-weight="700">1.47%</text>
+<rect x="465.788" y="124" width="8.424000000000001" height="40" rx="3" fill="#7c3aed" stroke="none" stroke-width="1.5"/>
+<text x="428" y="150" font-size="13.5" text-anchor="end" fill="#1f2937" font-weight="400">ទុតិយភូមិ / បច្ចេកទេស</text>
+<text x="484.21" y="150" font-size="14" text-anchor="start" fill="#1f2937" font-weight="700">1.62%</text>
+<rect x="425.8" y="178" width="88.4" height="40" rx="3" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<text x="413.8" y="204" font-size="13.5" text-anchor="end" fill="#1f2937" font-weight="400">បឋមភូមិ</text>
+<text x="524.2" y="204" font-size="14" text-anchor="start" fill="#1f2937" font-weight="700">17%</text>
+<rect x="394.6" y="232" width="150.8" height="40" rx="3" fill="#0d9488" stroke="none" stroke-width="1.5"/>
+<text x="382.6" y="258" font-size="13.5" text-anchor="end" fill="#1f2937" font-weight="400">បឋមសិក្សា</text>
+<text x="555.4" y="258" font-size="14" text-anchor="start" fill="#1f2937" font-weight="700">29%</text>
+<rect x="342.6" y="286" width="254.8" height="40" rx="3" fill="#94a3b8" stroke="none" stroke-width="1.5"/>
+<text x="330.6" y="312" font-size="13.5" text-anchor="end" fill="#1f2937" font-weight="400">មិនបានបញ្ចប់បឋមសិក្សា</text>
+<text x="607.4" y="312" font-size="14" text-anchor="start" fill="#1f2937" font-weight="700">49%</text>
+<text x="380" y="360" font-size="13" text-anchor="middle" fill="#dc2626" font-weight="400">កំពូលស្រួចខ្លាំង៖ អ្នកមានសញ្ញាបត្រទុតិយភូមិ ឬឧត្តមសិក្សា តិចជាង 4%</text>
+</svg>

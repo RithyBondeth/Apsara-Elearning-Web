@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 486" width="760" height="486" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="486" fill="#fbfaf5"/>
+<text x="380" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ផ្លូវចម្លងមេរោគ «លាមក → មាត់» និងរបាំងការពារ</text>
+<rect x="20" y="180" width="110" height="70" rx="12" fill="#fde68a" stroke="#d97706" stroke-width="1.6"/>
+<text x="75" y="211" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">លាមក</text>
+<text x="75" y="232" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">មានមេរោគ</text>
+<rect x="630" y="180" width="110" height="70" rx="12" fill="#fecaca" stroke="#dc2626" stroke-width="1.6"/>
+<text x="685" y="211" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">មាត់</text>
+<text x="685" y="232" font-size="11.5" text-anchor="middle" fill="#1f2937" font-weight="400">រាគ ជំងឺពោះវៀន</text>
+<rect x="290" y="72" width="180" height="54" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1.3"/>
+<text x="380" y="95" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">ទឹក</text>
+<text x="380" y="115" font-size="11.5" text-anchor="middle" fill="#1f2937" font-weight="400">ទឹកផឹកកខ្វក់</text>
+<line x1="132" y1="215" x2="286" y2="99" stroke="#64748b" stroke-width="1.4" marker-end="url(#ax-64748b)"/>
+<line x1="474" y1="99" x2="626" y2="215" stroke="#64748b" stroke-width="1.4" marker-end="url(#ax-64748b)"/>
+<rect x="290" y="144" width="180" height="54" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1.3"/>
+<text x="380" y="167" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">ដៃ</text>
+<text x="380" y="187" font-size="11.5" text-anchor="middle" fill="#1f2937" font-weight="400">មិនលាងដៃ</text>
+<line x1="132" y1="215" x2="286" y2="171" stroke="#64748b" stroke-width="1.4" marker-end="url(#ax-64748b)"/>
+<line x1="474" y1="171" x2="626" y2="215" stroke="#64748b" stroke-width="1.4" marker-end="url(#ax-64748b)"/>
+<rect x="290" y="216" width="180" height="54" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1.3"/>
+<text x="380" y="239" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">រុយ</text>
+<text x="380" y="259" font-size="11.5" text-anchor="middle" fill="#1f2937" font-weight="400">ទុំលើលាមក រួចលើអាហារ</text>
+<line x1="132" y1="215" x2="286" y2="243" stroke="#64748b" stroke-width="1.4" marker-end="url(#ax-64748b)"/>
+<line x1="474" y1="243" x2="626" y2="215" stroke="#64748b" stroke-width="1.4" marker-end="url(#ax-64748b)"/>
+<rect x="290" y="288" width="180" height="54" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1.3"/>
+<text x="380" y="311" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">ដី</text>
+<text x="380" y="331" font-size="11.5" text-anchor="middle" fill="#1f2937" font-weight="400">ដើរជើងទទេ ក្មេងលេងដី</text>
+<line x1="132" y1="215" x2="286" y2="315" stroke="#64748b" stroke-width="1.4" marker-end="url(#ax-64748b)"/>
+<line x1="474" y1="315" x2="626" y2="215" stroke="#64748b" stroke-width="1.4" marker-end="url(#ax-64748b)"/>
+<rect x="290" y="360" width="180" height="54" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1.3"/>
+<text x="380" y="383" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">អាហារ</text>
+<text x="380" y="403" font-size="11.5" text-anchor="middle" fill="#1f2937" font-weight="400">លាងបន្លែនឹងទឹកកខ្វក់</text>
+<line x1="132" y1="215" x2="286" y2="387" stroke="#64748b" stroke-width="1.4" marker-end="url(#ax-64748b)"/>
+<line x1="474" y1="387" x2="626" y2="215" stroke="#64748b" stroke-width="1.4" marker-end="url(#ax-64748b)"/>
+<rect x="200" y="66" width="12" height="360" rx="3" fill="#16a34a" stroke="none" stroke-width="1.5"/>
+<text x="206" y="446" font-size="12.5" text-anchor="middle" fill="#166534" font-weight="700">បង្គន់អនាម័យ</text>
+<rect x="540" y="66" width="12" height="360" rx="3" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<text x="546" y="446" font-size="12.5" text-anchor="middle" fill="#1e40af" font-weight="700">ទឹកស្អាត លាងដៃនឹងសាប៊ូ គ្របអាហារ</text>
+<text x="380" y="470" font-size="12.5" text-anchor="middle" fill="#64748b" font-weight="400">របាំងទី១ (បិទពីដើម) មានប្រសិទ្ធភាពខ្លាំងជាងគេ ព្រោះកាត់ផ្លូវទាំង 5 ក្នុងពេលតែមួយ</text>
+</svg>

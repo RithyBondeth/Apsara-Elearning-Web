@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="400" fill="#fbfaf5"/>
+<text x="380" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ភាគរយប្រជាជនមានការងារធ្វើតាមវិស័យ</text>
+<line x1="90" y1="320" x2="710" y2="320" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="82" y="324" font-size="11" text-anchor="end" fill="#64748b" font-weight="400">0%</text>
+<line x1="90" y1="257.5" x2="710" y2="257.5" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="82" y="261.5" font-size="11" text-anchor="end" fill="#64748b" font-weight="400">20%</text>
+<line x1="90" y1="195" x2="710" y2="195" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="82" y="199" font-size="11" text-anchor="end" fill="#64748b" font-weight="400">40%</text>
+<line x1="90" y1="132.5" x2="710" y2="132.5" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="82" y="136.5" font-size="11" text-anchor="end" fill="#64748b" font-weight="400">60%</text>
+<line x1="90" y1="70" x2="710" y2="70" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="82" y="74" font-size="11" text-anchor="end" fill="#64748b" font-weight="400">80%</text>
+<line x1="90" y1="320" x2="710" y2="320" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="116.33" y="77.81" width="70" height="242.19" rx="2" fill="#94a3b8" stroke="none" stroke-width="1.5"/>
+<text x="151.33" y="71.81" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="600">77.5%</text>
+<rect x="200.33" y="94.06" width="70" height="225.94" rx="2" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<text x="235.33" y="88.06" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="600">72.3%</text>
+<text x="193.33" y="340" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="400">កសិកម្ម</text>
+<rect x="323" y="306.88" width="70" height="13.13" rx="2" fill="#94a3b8" stroke="none" stroke-width="1.5"/>
+<text x="358" y="300.88" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="600">4.2%</text>
+<rect x="407" y="293.44" width="70" height="26.56" rx="2" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<text x="442" y="287.44" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="600">8.5%</text>
+<text x="400" y="340" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="400">ឧស្សាហកម្ម</text>
+<rect x="529.67" y="263.13" width="70" height="56.88" rx="2" fill="#94a3b8" stroke="none" stroke-width="1.5"/>
+<text x="564.67" y="257.13" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="600">18.2%</text>
+<rect x="613.67" y="260" width="70" height="60" rx="2" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<text x="648.67" y="254" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="600">19.2%</text>
+<text x="606.67" y="340" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="400">សេវាកម្ម</text>
+<rect x="318.88" y="373" width="13" height="13" rx="2" fill="#94a3b8" stroke="none" stroke-width="1.5"/>
+<text x="337.88" y="384" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">1998</text>
+<rect x="393" y="373" width="13" height="13" rx="2" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<text x="412" y="384" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">2008</text>
+</svg>

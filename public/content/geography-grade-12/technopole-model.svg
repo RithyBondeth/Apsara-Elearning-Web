@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 450" width="760" height="450" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ax-7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ax-db2777" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="450" fill="#fbfaf5"/>
+<text x="380" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">គំរូតិចណូប៉ូល (បន្ទាយបច្ចេកវិទ្យា)</text>
+<rect x="30" y="60" width="500" height="340" rx="24" fill="#f8fafc" stroke="#7c3aed" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="280" y="86" font-size="16" text-anchor="middle" fill="#5b21b6" font-weight="700">តិចណូប៉ូល</text>
+<line x1="234" y1="162" x2="326" y2="162" stroke="#1f2937" stroke-width="2" marker-end="url(#ax-1f2937)" marker-start="url(#ax-1f2937)"/>
+<text x="280" y="150" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="700">ចំណេះដឹង</text>
+<line x1="170" y1="208" x2="238" y2="292" stroke="#1f2937" stroke-width="2" marker-end="url(#ax-1f2937)" marker-start="url(#ax-1f2937)"/>
+<text x="168" y="262" font-size="12.5" text-anchor="end" fill="#1f2937" font-weight="700">កម្មករជំនាញ</text>
+<line x1="390" y1="208" x2="322" y2="292" stroke="#1f2937" stroke-width="2" marker-end="url(#ax-1f2937)" marker-start="url(#ax-1f2937)"/>
+<text x="392" y="262" font-size="12.5" text-anchor="start" fill="#1f2937" font-weight="700">គំនិតថ្មី ប៉ាតង់</text>
+<rect x="50" y="136" width="180" height="68" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="140" y="164" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">សាកលវិទ្យាល័យ</text>
+<text x="140" y="186" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">បណ្ដុះជំនាញ</text>
+<rect x="330" y="136" width="180" height="68" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="420" y="164" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">មន្ទីរស្រាវជ្រាវ</text>
+<text x="420" y="186" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">បង្កើតគំនិតថ្មី</text>
+<rect x="190" y="296" width="180" height="68" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="280" y="324" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">រោងចក្របច្ចេកវិទ្យាខ្ពស់</text>
+<text x="280" y="346" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">ផលិតផលថ្មី</text>
+<rect x="560" y="70" width="180" height="56" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="650" y="94" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">រដ្ឋ</text>
+<text x="650" y="114" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">ថវិកា ដី ហេដ្ឋារចនា</text>
+<rect x="560" y="146" width="180" height="56" rx="10" fill="#fce7f3" stroke="#db2777" stroke-width="1.5"/>
+<text x="650" y="170" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ទុនឯកជន</text>
+<text x="650" y="190" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">វិនិយោគ ហ៊ុន</text>
+<line x1="556" y1="98" x2="534" y2="120" stroke="#7c3aed" stroke-width="2" marker-end="url(#ax-7c3aed)"/>
+<line x1="556" y1="174" x2="534" y2="184" stroke="#db2777" stroke-width="2" marker-end="url(#ax-db2777)"/>
+<line x1="530" y1="300" x2="640" y2="300" stroke="#1f2937" stroke-width="5" stroke-linecap="round"/>
+<line x1="530" y1="300" x2="640" y2="300" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-dasharray="8 6"/>
+<text x="585" y="290" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">រថភ្លើងល្បឿនលឿន</text>
+<rect x="650" y="270" width="20" height="60" rx="0" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+<rect x="674" y="250" width="22" height="80" rx="0" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+<rect x="700" y="275" width="18" height="55" rx="0" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+<rect x="720" y="262" width="18" height="68" rx="0" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+<text x="690" y="352" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ទីក្រុងធំ</text>
+<text x="380" y="432" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">ឧទាហរណ៍៖ ស៊ីលីខនវ៉ាលី (អាមេរិក) · ស៊ូគូបា (ជប៉ុន) · សូហ្វីយ៉ា-អង់ទីប៉ូលីស (បារាំង)</text>
+</svg>

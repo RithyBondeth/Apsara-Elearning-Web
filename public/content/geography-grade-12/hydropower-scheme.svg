@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 490" width="760" height="490" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-ffffff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffffff"/></marker><marker id="ax-1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="490" fill="#fbfaf5"/>
+<text x="380" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">របៀបដំណើរការវារីអគ្គិសនី</text>
+<path d="M0,130 L120,120 L250,140 L300,150 L300,380 L0,380 Z" fill="#d6d3d1" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M30,160 L290,160 L290,370 L60,370 Q30,280 30,160 Z" fill="#93c5fd" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="150" y="220" font-size="15" text-anchor="middle" fill="#1e3a8a" font-weight="700">អាងស្តុកទឹក</text>
+<path d="M290.0,140.0 L330.0,140.0 L400.0,380.0 L290.0,380.0 Z" fill="#9ca3af" stroke="#4b5563" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="330" y="132" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ទំនប់</text>
+<path d="M292,300 L360,340 L470,340" fill="none" stroke="#1d4ed8" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="300" y1="286" x2="360" y2="322" stroke="#ffffff" stroke-width="2" marker-end="url(#ax-ffffff)"/>
+<text x="395" y="318" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">បំពង់ទឹក</text>
+<rect x="460" y="300" width="120" height="80" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<circle cx="495" cy="345" r="20" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="495" y="350" font-size="10.5" text-anchor="middle" fill="#1f2937" font-weight="400">ទួរប៊ីន</text>
+<rect x="525" y="325" width="46" height="40" rx="4" fill="#fde68a" stroke="#d97706" stroke-width="1.2"/>
+<text x="548" y="342" font-size="10.5" text-anchor="middle" fill="#1f2937" font-weight="400">ម៉ាស៊ីន</text>
+<text x="548" y="357" font-size="10.5" text-anchor="middle" fill="#1f2937" font-weight="400">ភ្លើង</text>
+<line x1="495" y1="345" x2="525" y2="345" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<path d="M580,372 L760,372 L760,390 L580,390 Z" fill="#93c5fd" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="680" y="410" font-size="12.5" text-anchor="middle" fill="#1e40af" font-weight="400">ទឹកហូរចេញទៅទន្លេ</text>
+<line x1="560" y1="300" x2="600" y2="160" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<line x1="600" y1="160" x2="700" y2="160" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="600" y1="150" x2="600" y2="175" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<line x1="700" y1="150" x2="700" y2="175" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<path d="M600,160 Q650,180 700,160" fill="none" stroke="#334155" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="650" y="140" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ខ្សែបញ្ជូន</text>
+<path d="M712,203.7 L725,190.7 L738,203.7 L734.1,203.7 L734.1,216.7 L715.9,216.7 L715.9,203.7 Z" fill="#92400e" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="725" y="240" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">ផ្ទះ</text>
+<rect x="20" y="430" width="220" height="40" rx="8" fill="#dbeafe" stroke="#64748b" stroke-width="1"/>
+<text x="130" y="455" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">ថាមពលប៉ូតង់ស្យែល (ទឹកនៅកម្ពស់)</text>
+<rect x="270" y="430" width="220" height="40" rx="8" fill="#ede9fe" stroke="#64748b" stroke-width="1"/>
+<text x="380" y="455" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">ថាមពលស៊ីនេទិច (ទឹកហូរ បង្វិលទួរប៊ីន)</text>
+<rect x="520" y="430" width="220" height="40" rx="8" fill="#fef9c3" stroke="#64748b" stroke-width="1"/>
+<text x="630" y="455" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">ថាមពលអគ្គិសនី</text>
+<line x1="242" y1="450" x2="268" y2="450" stroke="#1f2937" stroke-width="2" marker-end="url(#ax-1f2937)"/>
+<line x1="492" y1="450" x2="518" y2="450" stroke="#1f2937" stroke-width="2" marker-end="url(#ax-1f2937)"/>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 446" width="760" height="446" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="446" fill="#fbfaf5"/>
+<text x="380" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">គោលនយោបាយដីធ្លី៖ សសរស្ដម្ភ 3</text>
+<path d="M60.0,130.0 L380.0,56.0 L700.0,130.0 Z" fill="#fde68a" stroke="#b45309" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="380" y="116" font-size="18" text-anchor="middle" fill="#78350f" font-weight="700">គោលនយោបាយដីធ្លី</text>
+<rect x="70" y="130" width="620" height="14" rx="0" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+<rect x="100" y="150" width="160" height="220" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<line x1="130" y1="196" x2="130" y2="360" stroke="#2563eb" stroke-width="0.8" stroke-linecap="round" stroke-dasharray="2 6"/>
+<line x1="180" y1="196" x2="180" y2="360" stroke="#2563eb" stroke-width="0.8" stroke-linecap="round" stroke-dasharray="2 6"/>
+<line x1="230" y1="196" x2="230" y2="360" stroke="#2563eb" stroke-width="0.8" stroke-linecap="round" stroke-dasharray="2 6"/>
+<rect x="94" y="150" width="172" height="40" rx="4" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<text x="180" y="176" font-size="15" text-anchor="middle" fill="#ffffff" font-weight="700">រដ្ឋបាលដីធ្លី</text>
+<rect x="110" y="214" width="140" height="34" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+<text x="180" y="236" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">ចុះបញ្ជីដីធ្លី</text>
+<rect x="110" y="262" width="140" height="34" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+<text x="180" y="284" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">ចេញប្លង់រឹង</text>
+<rect x="110" y="310" width="140" height="34" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+<text x="180" y="332" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">ដោះស្រាយវិវាទ</text>
+<rect x="300" y="150" width="160" height="220" rx="0" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8"/>
+<line x1="330" y1="196" x2="330" y2="360" stroke="#16a34a" stroke-width="0.8" stroke-linecap="round" stroke-dasharray="2 6"/>
+<line x1="380" y1="196" x2="380" y2="360" stroke="#16a34a" stroke-width="0.8" stroke-linecap="round" stroke-dasharray="2 6"/>
+<line x1="430" y1="196" x2="430" y2="360" stroke="#16a34a" stroke-width="0.8" stroke-linecap="round" stroke-dasharray="2 6"/>
+<rect x="294" y="150" width="172" height="40" rx="4" fill="#16a34a" stroke="none" stroke-width="1.5"/>
+<text x="380" y="176" font-size="15" text-anchor="middle" fill="#ffffff" font-weight="700">ការរៀបចំដែនដី</text>
+<rect x="310" y="214" width="140" height="34" rx="6" fill="#ffffff" stroke="#16a34a" stroke-width="1"/>
+<text x="380" y="236" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">ប្លង់ប្រើប្រាស់ដី</text>
+<rect x="310" y="262" width="140" height="34" rx="6" fill="#ffffff" stroke="#16a34a" stroke-width="1"/>
+<text x="380" y="284" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">កំណត់តំបន់ទីក្រុង</text>
+<rect x="310" y="310" width="140" height="34" rx="6" fill="#ffffff" stroke="#16a34a" stroke-width="1"/>
+<text x="380" y="332" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">កសិកម្ម ព្រៃឈើ</text>
+<rect x="500" y="150" width="160" height="220" rx="0" fill="#fce7f3" stroke="#db2777" stroke-width="1.8"/>
+<line x1="530" y1="196" x2="530" y2="360" stroke="#db2777" stroke-width="0.8" stroke-linecap="round" stroke-dasharray="2 6"/>
+<line x1="580" y1="196" x2="580" y2="360" stroke="#db2777" stroke-width="0.8" stroke-linecap="round" stroke-dasharray="2 6"/>
+<line x1="630" y1="196" x2="630" y2="360" stroke="#db2777" stroke-width="0.8" stroke-linecap="round" stroke-dasharray="2 6"/>
+<rect x="494" y="150" width="172" height="40" rx="4" fill="#db2777" stroke="none" stroke-width="1.5"/>
+<text x="580" y="176" font-size="15" text-anchor="middle" fill="#ffffff" font-weight="700">ការបែងចែកដីធ្លី</text>
+<rect x="510" y="214" width="140" height="34" rx="6" fill="#ffffff" stroke="#db2777" stroke-width="1"/>
+<text x="580" y="236" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">ដីសម្បទានសង្គមកិច្ច</text>
+<rect x="510" y="262" width="140" height="34" rx="6" fill="#ffffff" stroke="#db2777" stroke-width="1"/>
+<text x="580" y="284" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">ផ្ដល់ដីដល់អ្នកគ្មានដី</text>
+<rect x="510" y="310" width="140" height="34" rx="6" fill="#ffffff" stroke="#db2777" stroke-width="1"/>
+<text x="580" y="332" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">កាត់បន្ថយភាពក្រីក្រ</text>
+<rect x="70" y="372" width="620" height="16" rx="0" fill="#d6d3d1" stroke="#78716c" stroke-width="1.5"/>
+<rect x="50" y="388" width="660" height="40" rx="0" fill="#a8a29e" stroke="#78716c" stroke-width="1.5"/>
+<text x="380" y="414" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">គោលដៅ៖ សន្តិសុខកម្មសិទ្ធិដីធ្លី និងការប្រើប្រាស់ដីប្រកបដោយចីរភាព</text>
+</svg>

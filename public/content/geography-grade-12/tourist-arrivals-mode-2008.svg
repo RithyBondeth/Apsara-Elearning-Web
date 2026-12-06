@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" width="760" height="370" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="370" fill="#fbfaf5"/>
+<text x="380" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ទេសចរអន្តរជាតិ ឆ្នាំ 2008 តាមមធ្យោបាយធ្វើដំណើរ</text>
+<path d="M220,210 L220,75 A135,135 0 1 1 152.67,327.01 Z" fill="#2563eb" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300.86" y="236.1" font-size="15" text-anchor="middle" fill="#ffffff" font-weight="700">58.31%</text>
+<path d="M220,210 L152.67,327.01 A135,135 0 0 1 146.09,97.03 Z" fill="#ea580c" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="136.33" y="216.89" font-size="15" text-anchor="middle" fill="#ffffff" font-weight="700">32.47%</text>
+<path d="M220,210 L146.09,97.03 A135,135 0 0 1 191.54,78.03 Z" fill="#a855f7" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M220,210 L191.54,78.03 A135,135 0 0 1 220,75 Z" fill="#0d9488" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="420" y="115" width="20" height="20" rx="3" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<text x="450" y="130" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">ផ្លូវអាកាស</text>
+<text x="735" y="130" font-size="14" text-anchor="end" fill="#1f2937" font-weight="700">58.31%</text>
+<rect x="420" y="153" width="20" height="20" rx="3" fill="#ea580c" stroke="none" stroke-width="1.5"/>
+<text x="450" y="168" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">ផ្លូវគោក</text>
+<text x="735" y="168" font-size="14" text-anchor="end" fill="#1f2937" font-weight="700">32.47%</text>
+<rect x="420" y="191" width="20" height="20" rx="3" fill="#a855f7" stroke="none" stroke-width="1.5"/>
+<text x="450" y="206" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">ទេសចរវិលត្រឡប់ក្នុងថ្ងៃ</text>
+<text x="735" y="206" font-size="14" text-anchor="end" fill="#1f2937" font-weight="700">5.84%</text>
+<rect x="420" y="229" width="20" height="20" rx="3" fill="#0d9488" stroke="none" stroke-width="1.5"/>
+<text x="450" y="244" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">ផ្លូវទឹក</text>
+<text x="735" y="244" font-size="14" text-anchor="end" fill="#1f2937" font-weight="700">3.38%</text>
+<line x1="420" y1="270" x2="735" y2="270" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="420" y="298" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">យន្តហោះចុះនៅភ្នំពេញ និងសៀមរាប</text>
+<text x="420" y="322" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ផ្លូវគោកភាគច្រើនមកពីថៃ និងវៀតណាម</text>
+</svg>
