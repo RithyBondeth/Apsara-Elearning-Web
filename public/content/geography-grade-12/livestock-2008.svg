@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="420" fill="#fbfaf5"/>
+<text x="380" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ចំនួនសត្វចិញ្ចឹមសំខាន់ៗ ឆ្នាំ 2008 (លានក្បាល)</text>
+<line x1="100" y1="330" x2="500" y2="330" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="92" y="334" font-size="11" text-anchor="end" fill="#64748b" font-weight="400">0</text>
+<line x1="100" y1="267.5" x2="500" y2="267.5" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="92" y="271.5" font-size="11" text-anchor="end" fill="#64748b" font-weight="400">1</text>
+<line x1="100" y1="205" x2="500" y2="205" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="92" y="209" font-size="11" text-anchor="end" fill="#64748b" font-weight="400">2</text>
+<line x1="100" y1="142.5" x2="500" y2="142.5" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="92" y="146.5" font-size="11" text-anchor="end" fill="#64748b" font-weight="400">3</text>
+<line x1="100" y1="80" x2="500" y2="80" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="92" y="84" font-size="11" text-anchor="end" fill="#64748b" font-weight="400">4</text>
+<line x1="100" y1="330" x2="500" y2="330" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="140" y="113.75" width="80" height="216.25" rx="3" fill="#a16207" stroke="none" stroke-width="1.5"/>
+<text x="180" y="103.75" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">3.46 លាន</text>
+<text x="180" y="354" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="400">គោ</text>
+<rect x="265" y="191.25" width="80" height="138.75" rx="3" fill="#db2777" stroke="none" stroke-width="1.5"/>
+<text x="305" y="181.25" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">2.22 លាន</text>
+<text x="305" y="354" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="400">ជ្រូក</text>
+<rect x="390" y="283.125" width="80" height="46.875" rx="3" fill="#475569" stroke="none" stroke-width="1.5"/>
+<text x="430" y="273.13" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">0.75 លាន</text>
+<text x="430" y="354" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="400">ក្របី</text>
+<rect x="530" y="80" width="210" height="250" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<path d="M531,111 L531,90 Q531,81 540,81 L730,81 Q739,81 739,90 L739,111 Z" fill="#fef3c7" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="530" y1="111" x2="740" y2="111" stroke="#334155" stroke-width="1" stroke-linecap="round"/>
+<text x="635" y="100.9" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">ព័ត៌មានបន្ថែម</text>
+<text x="635" y="132" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">គោ៖ កើន 13% ធៀប 2004</text>
+<text x="635" y="158" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ក្របី៖ ថយចុះ</text>
+<text x="635" y="184" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ជ្រូក៖ ថយ 7.84% ធៀប 2007</text>
+<text x="635" y="210" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400"></text>
+<text x="635" y="236" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">សត្វស្លាប 16.9 លាន</text>
+<text x="635" y="262" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">(ធំពេក មិនដាក់ក្នុង</text>
+<text x="635" y="288" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">មាត្រដ្ឋាននេះ)</text>
+<text x="380" y="400" font-size="12.5" text-anchor="middle" fill="#64748b" font-weight="400">គោ និងក្របីជាកម្លាំងអូសទាញ ជ្រូក និងសត្វស្លាបជាប្រភពប្រូតេអ៊ីន និងចំណូលគ្រួសារ</text>
+</svg>

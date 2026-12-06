@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="440" fill="#fbfaf5"/>
+<text x="380" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ភាគរយអ្នកធ្វើការតាមវិស័យ និងភេទ (1998 → 2008)</text>
+<line x1="70" y1="326" x2="740" y2="326" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="62" y="330" font-size="11" text-anchor="end" fill="#64748b" font-weight="400">0%</text>
+<line x1="70" y1="261" x2="740" y2="261" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="62" y="265" font-size="11" text-anchor="end" fill="#64748b" font-weight="400">25%</text>
+<line x1="70" y1="196" x2="740" y2="196" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="62" y="200" font-size="11" text-anchor="end" fill="#64748b" font-weight="400">50%</text>
+<line x1="70" y1="131" x2="740" y2="131" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="62" y="135" font-size="11" text-anchor="end" fill="#64748b" font-weight="400">75%</text>
+<line x1="70" y1="66" x2="740" y2="66" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="62" y="70" font-size="11" text-anchor="end" fill="#64748b" font-weight="400">100%</text>
+<line x1="70" y1="326" x2="740" y2="326" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="106.17" y="139.71" width="34" height="186.29" rx="2" fill="#93c5fd" stroke="none" stroke-width="1.5"/>
+<text x="123.17" y="133.71" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="600">71.65</text>
+<rect x="145.17" y="145.64" width="34" height="180.36" rx="2" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<text x="162.17" y="139.64" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="600">69.37</text>
+<rect x="184.17" y="109.89" width="34" height="216.11" rx="2" fill="#f9a8d4" stroke="none" stroke-width="1.5"/>
+<text x="201.17" y="103.89" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="600">83.12</text>
+<rect x="223.17" y="130.71" width="34" height="195.29" rx="2" fill="#db2777" stroke="none" stroke-width="1.5"/>
+<text x="240.17" y="124.71" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="600">75.11</text>
+<text x="181.67" y="346" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="400">កសិកម្ម</text>
+<rect x="329.5" y="312.92" width="34" height="13.08" rx="2" fill="#93c5fd" stroke="none" stroke-width="1.5"/>
+<text x="346.5" y="306.92" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="600">5.03</text>
+<rect x="368.5" y="305.04" width="34" height="20.96" rx="2" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<text x="385.5" y="299.04" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="600">8.06</text>
+<rect x="407.5" y="316.95" width="34" height="9.05" rx="2" fill="#f9a8d4" stroke="none" stroke-width="1.5"/>
+<text x="424.5" y="310.95" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="600">3.48</text>
+<rect x="446.5" y="302.6" width="34" height="23.4" rx="2" fill="#db2777" stroke="none" stroke-width="1.5"/>
+<text x="463.5" y="296.6" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="600">9</text>
+<text x="405" y="346" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="400">ឧស្សាហកម្ម</text>
+<rect x="552.83" y="265.37" width="34" height="60.63" rx="2" fill="#93c5fd" stroke="none" stroke-width="1.5"/>
+<text x="569.83" y="259.37" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="600">23.32</text>
+<rect x="591.83" y="267.32" width="34" height="58.68" rx="2" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<text x="608.83" y="261.32" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="600">22.57</text>
+<rect x="630.83" y="291.16" width="34" height="34.84" rx="2" fill="#f9a8d4" stroke="none" stroke-width="1.5"/>
+<text x="647.83" y="285.16" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="600">13.4</text>
+<rect x="669.83" y="284.69" width="34" height="41.31" rx="2" fill="#db2777" stroke="none" stroke-width="1.5"/>
+<text x="686.83" y="278.69" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="600">15.89</text>
+<text x="628.33" y="346" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="400">សេវាកម្ម</text>
+<rect x="318" y="150" width="200" height="66" rx="8" fill="#fdf2f8" stroke="#db2777" stroke-width="1.4"/>
+<text x="418" y="174" font-size="12.5" text-anchor="middle" fill="#9d174d" font-weight="700">ស្ត្រីក្នុងឧស្សាហកម្ម</text>
+<text x="418" y="194" font-size="12.5" text-anchor="middle" fill="#9d174d" font-weight="700">3.48% → 9.00% (លើសបុរស)</text>
+<rect x="194.06" y="399" width="13" height="13" rx="2" fill="#93c5fd" stroke="none" stroke-width="1.5"/>
+<text x="213.06" y="410" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ប្រុស 1998</text>
+<rect x="297.56" y="399" width="13" height="13" rx="2" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<text x="316.56" y="410" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ប្រុស 2008</text>
+<rect x="401.06" y="399" width="13" height="13" rx="2" fill="#f9a8d4" stroke="none" stroke-width="1.5"/>
+<text x="420.06" y="410" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ស្រី 1998</text>
+<rect x="496.5" y="399" width="13" height="13" rx="2" fill="#db2777" stroke="none" stroke-width="1.5"/>
+<text x="515.5" y="410" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ស្រី 2008</text>
+</svg>
