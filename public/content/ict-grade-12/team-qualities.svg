@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" width="760" height="460" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ax-0d9488" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0d9488"/></marker><marker id="ax-7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ax-16a34a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="ax-ea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ax-db2777" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><marker id="ax-ca8a04" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="460" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">គុណសម្បត្តិរបស់សមាជិកក្រុមល្អ</text>
+<line x1="380" y1="190" x2="380" y2="127" stroke="#2563eb" stroke-width="2.2" marker-end="url(#ax-2563eb)"/>
+<line x1="444.72" y1="230.45" x2="538.72" y2="184.62" stroke="#0d9488" stroke-width="2.2" marker-end="url(#ax-0d9488)"/>
+<line x1="451.31" y1="271.95" x2="547.41" y2="285.36" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#ax-7c3aed)"/>
+<line x1="424.55" y1="318.56" x2="474.72" y2="382.24" stroke="#16a34a" stroke-width="2.2" marker-end="url(#ax-16a34a)"/>
+<line x1="335.45" y1="318.56" x2="285.28" y2="382.24" stroke="#ea580c" stroke-width="2.2" marker-end="url(#ax-ea580c)"/>
+<line x1="308.69" y1="271.95" x2="212.59" y2="285.36" stroke="#db2777" stroke-width="2.2" marker-end="url(#ax-db2777)"/>
+<line x1="315.28" y1="230.45" x2="221.28" y2="184.62" stroke="#ca8a04" stroke-width="2.2" marker-end="url(#ax-ca8a04)"/>
+<circle cx="380" cy="262" r="66" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<rect x="295" y="79" width="170" height="42" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="380" y="104.68" font-size="13.5" text-anchor="middle" fill="#2563eb" font-weight="700">ស្ដាប់សកម្ម</text>
+<rect x="502.1853428540279" y="139.99465209888518" width="170" height="42" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.6"/>
+<text x="587.19" y="165.67" font-size="13.5" text-anchor="middle" fill="#0d9488" font-weight="700">ទំនាក់ទំនងច្បាស់</text>
+<rect x="553.3558967281833" y="277.04839130092296" width="170" height="42" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="638.36" y="302.73" font-size="13.5" text-anchor="middle" fill="#7c3aed" font-weight="700">ទទួលខុសត្រូវ</text>
+<rect x="409.9791908661529" y="386.9569566001919" width="170" height="42" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="494.98" y="412.64" font-size="13.5" text-anchor="middle" fill="#16a34a" font-weight="700">ជួយគ្នា</text>
+<rect x="180.02080913384714" y="386.9569566001919" width="170" height="42" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="265.02" y="412.64" font-size="13.5" text-anchor="middle" fill="#ea580c" font-weight="700">គោរពមតិផ្សេង</text>
+<rect x="36.64410327181673" y="277.04839130092296" width="170" height="42" rx="10" fill="#fce7f3" stroke="#db2777" stroke-width="1.6"/>
+<text x="121.64" y="302.73" font-size="13.5" text-anchor="middle" fill="#db2777" font-weight="700">ចែករំលែកព័ត៌មាន</text>
+<rect x="87.81465714597206" y="139.99465209888518" width="170" height="42" rx="10" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.6"/>
+<text x="172.81" y="165.67" font-size="13.5" text-anchor="middle" fill="#ca8a04" font-weight="700">ដោះស្រាយទំនាស់</text>
+<text x="380" y="236" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">ក្រុមការងារ</text>
+<circle cx="354" cy="258" r="5.6000000000000005" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<line x1="354" y1="263.6" x2="354" y2="279.6" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="345.2" y1="270" x2="362.8" y2="270" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="354" y1="279.6" x2="346.8" y2="290.8" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="354" y1="279.6" x2="361.2" y2="290.8" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="380" cy="258" r="5.6000000000000005" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<line x1="380" y1="263.6" x2="380" y2="279.6" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="371.2" y1="270" x2="388.8" y2="270" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="380" y1="279.6" x2="372.8" y2="290.8" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="380" y1="279.6" x2="387.2" y2="290.8" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="406" cy="258" r="5.6000000000000005" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<line x1="406" y1="263.6" x2="406" y2="279.6" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="397.2" y1="270" x2="414.8" y2="270" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="406" y1="279.6" x2="398.8" y2="290.8" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="406" y1="279.6" x2="413.2" y2="290.8" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

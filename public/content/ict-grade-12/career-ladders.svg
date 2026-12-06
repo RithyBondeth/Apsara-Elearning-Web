@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 526" width="760" height="526" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ax-2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ax-7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ax-db2777" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><marker id="ax-0d9488" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0d9488"/></marker><marker id="ax-ea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ax-92400e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#92400e"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="526" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">គន្លងការងារក្នុងវិស័យ ICT</text>
+<text x="380" y="56" font-size="14" text-anchor="middle" fill="#64748b" font-weight="400">ចាប់ផ្ដើមពីការងារមូលដ្ឋាន ហើយឡើងតួនាទីតាមបទពិសោធន៍</text>
+<line x1="150" y1="84" x2="736" y2="84" stroke="#64748b" stroke-width="2" marker-end="url(#ax-64748b)"/>
+<text x="150" y="77" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="400">ការងារដំបូង</text>
+<text x="736" y="77" font-size="11.5" text-anchor="end" fill="#64748b" font-weight="400">បទពិសោធន៍ និងទំនួលខុសត្រូវកើនឡើង</text>
+<rect x="20" y="114.75" width="116" height="24.5" rx="12.25" fill="#2563eb" stroke="#2563eb" stroke-width="1.3"/>
+<text x="78" y="131.5" font-size="12.5" text-anchor="middle" fill="#ffffff" font-weight="700">ប្រព័ន្ធ IT</text>
+<rect x="150" y="104" width="176.66666666666666" height="46" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="238.33" y="131.5" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">អ្នកគ្រប់គ្រងប្រព័ន្ធ</text>
+<line x1="329.67" y1="127" x2="353.67" y2="127" stroke="#2563eb" stroke-width="2" marker-end="url(#ax-2563eb)"/>
+<rect x="356.66666666666663" y="104" width="176.66666666666666" height="46" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="445" y="131.5" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">វិស្វករប្រព័ន្ធ</text>
+<line x1="536.33" y1="127" x2="560.33" y2="127" stroke="#2563eb" stroke-width="2" marker-end="url(#ax-2563eb)"/>
+<rect x="563.3333333333333" y="104" width="176.66666666666666" height="46" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="651.67" y="131.5" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">នាយក IT</text>
+<rect x="20" y="170.75" width="116" height="24.5" rx="12.25" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.3"/>
+<text x="78" y="187.5" font-size="12.5" text-anchor="middle" fill="#ffffff" font-weight="700">កម្មវិធី</text>
+<rect x="150" y="160" width="176.66666666666666" height="46" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="238.33" y="187.5" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">អ្នកវិភាគកម្មវិធី</text>
+<line x1="329.67" y1="183" x2="353.67" y2="183" stroke="#7c3aed" stroke-width="2" marker-end="url(#ax-7c3aed)"/>
+<rect x="356.66666666666663" y="160" width="176.66666666666666" height="46" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="445" y="187.5" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">អ្នកអភិវឌ្ឍកម្មវិធី</text>
+<line x1="536.33" y1="183" x2="560.33" y2="183" stroke="#7c3aed" stroke-width="2" marker-end="url(#ax-7c3aed)"/>
+<rect x="563.3333333333333" y="160" width="176.66666666666666" height="46" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="651.67" y="187.5" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">អ្នកគ្រប់គ្រងគម្រោង</text>
+<rect x="20" y="226.75" width="116" height="24.5" rx="12.25" fill="#db2777" stroke="#db2777" stroke-width="1.3"/>
+<text x="78" y="243.5" font-size="12.5" text-anchor="middle" fill="#ffffff" font-weight="700">ក្រាហ្វិក</text>
+<rect x="150" y="216" width="176.66666666666666" height="46" rx="10" fill="#fce7f3" stroke="#db2777" stroke-width="1.6"/>
+<text x="238.33" y="243.5" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">អ្នករចនាក្រាហ្វិក</text>
+<line x1="329.67" y1="239" x2="353.67" y2="239" stroke="#db2777" stroke-width="2" marker-end="url(#ax-db2777)"/>
+<rect x="356.66666666666663" y="216" width="176.66666666666666" height="46" rx="10" fill="#fce7f3" stroke="#db2777" stroke-width="1.6"/>
+<text x="445" y="234.75" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">នាយករចនា /</text>
+<text x="445" y="252.25" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">ម្ចាស់ក្រុមហ៊ុន</text>
+<rect x="20" y="282.75" width="116" height="24.5" rx="12.25" fill="#0d9488" stroke="#0d9488" stroke-width="1.3"/>
+<text x="78" y="299.5" font-size="12.5" text-anchor="middle" fill="#ffffff" font-weight="700">វេបសាយ</text>
+<rect x="150" y="272" width="176.66666666666666" height="46" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.6"/>
+<text x="238.33" y="299.5" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">អ្នករចនាវេបសាយ</text>
+<line x1="329.67" y1="295" x2="353.67" y2="295" stroke="#0d9488" stroke-width="2" marker-end="url(#ax-0d9488)"/>
+<rect x="356.66666666666663" y="272" width="176.66666666666666" height="46" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.6"/>
+<text x="445" y="290.75" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">អ្នកគ្រប់គ្រង</text>
+<text x="445" y="308.25" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">គម្រោងវេប</text>
+<rect x="20" y="338.75" width="116" height="24.5" rx="12.25" fill="#ea580c" stroke="#ea580c" stroke-width="1.3"/>
+<text x="78" y="355.5" font-size="12.5" text-anchor="middle" fill="#ffffff" font-weight="700">បណ្ដាញសង្គម</text>
+<rect x="150" y="328" width="176.66666666666666" height="46" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="238.33" y="355.5" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">អ្នកគ្រប់គ្រងប្លុក</text>
+<line x1="329.67" y1="351" x2="353.67" y2="351" stroke="#ea580c" stroke-width="2" marker-end="url(#ax-ea580c)"/>
+<rect x="356.66666666666663" y="328" width="176.66666666666666" height="46" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="445" y="355.5" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">តំណាងទីផ្សារ</text>
+<line x1="536.33" y1="351" x2="560.33" y2="351" stroke="#ea580c" stroke-width="2" marker-end="url(#ax-ea580c)"/>
+<rect x="563.3333333333333" y="328" width="176.66666666666666" height="46" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="651.67" y="346.75" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">អ្នកគ្រប់គ្រងទីផ្សារ</text>
+<text x="651.67" y="364.25" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">បណ្ដាញសង្គម</text>
+<rect x="20" y="394.75" width="116" height="24.5" rx="12.25" fill="#16a34a" stroke="#16a34a" stroke-width="1.3"/>
+<text x="78" y="411.5" font-size="12.5" text-anchor="middle" fill="#ffffff" font-weight="700">អប់រំ</text>
+<rect x="150" y="384" width="176.66666666666666" height="46" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="238.33" y="411.5" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">គ្រូ ICT</text>
+<rect x="20" y="450.75" width="116" height="24.5" rx="12.25" fill="#92400e" stroke="#92400e" stroke-width="1.3"/>
+<text x="78" y="467.5" font-size="12.5" text-anchor="middle" fill="#ffffff" font-weight="700">លក់</text>
+<rect x="150" y="440" width="176.66666666666666" height="46" rx="10" fill="#fde7c7" stroke="#92400e" stroke-width="1.6"/>
+<text x="238.33" y="467.5" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">អ្នកលក់ / អ្នកបច្ចេកទេស</text>
+<line x1="329.67" y1="463" x2="353.67" y2="463" stroke="#92400e" stroke-width="2" marker-end="url(#ax-92400e)"/>
+<rect x="356.66666666666663" y="440" width="176.66666666666666" height="46" rx="10" fill="#fde7c7" stroke="#92400e" stroke-width="1.6"/>
+<text x="445" y="467.5" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">ម្ចាស់ហាង</text>
+</svg>

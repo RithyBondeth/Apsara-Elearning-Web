@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="400" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">ពណ៌ក្ដៅ ពណ៌ត្រជាក់ និងពណ៌កណ្ដាល</text>
+<text x="380" y="56" font-size="14" text-anchor="middle" fill="#64748b" font-weight="400">ពណ៌នីមួយៗនាំអារម្មណ៍ខុសគ្នា</text>
+<rect x="20" y="84" width="229.33333333333334" height="286" rx="12" fill="#ffffff" stroke="#dc2626" stroke-width="1.8"/>
+<rect x="20" y="84" width="229.33333333333334" height="40" rx="12" fill="#fee2e2" stroke="none" stroke-width="1.5"/>
+<text x="134.67" y="111" font-size="17" text-anchor="middle" fill="#dc2626" font-weight="700">ពណ៌ក្ដៅ</text>
+<circle cx="80.66666666666669" cy="184" r="26" fill="#dc2626" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="80.67" y="236" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ក្រហម</text>
+<circle cx="134.66666666666669" cy="184" r="26" fill="#f97316" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="134.67" y="236" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ទឹកក្រូច</text>
+<circle cx="188.66666666666669" cy="184" r="26" fill="#facc15" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="188.67" y="236" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">លឿង</text>
+<line x1="40" y1="262" x2="229.33333333333334" y2="262" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="134.67" y="296" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">ថាមពល សប្បាយ រំភើប</text>
+<text x="134.67" y="322" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">ជំរុញចំណង់អាហារ</text>
+<rect x="265.33333333333337" y="84" width="229.33333333333334" height="286" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<rect x="265.33333333333337" y="84" width="229.33333333333334" height="40" rx="12" fill="#dbeafe" stroke="none" stroke-width="1.5"/>
+<text x="380" y="111" font-size="17" text-anchor="middle" fill="#2563eb" font-weight="700">ពណ៌ត្រជាក់</text>
+<circle cx="326.00000000000006" cy="184" r="26" fill="#16a34a" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="326" y="236" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">បៃតង</text>
+<circle cx="380.00000000000006" cy="184" r="26" fill="#2563eb" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="380" y="236" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ខៀវ</text>
+<circle cx="434.00000000000006" cy="184" r="26" fill="#7c3aed" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="434" y="236" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ស្វាយ</text>
+<line x1="285.33333333333337" y1="262" x2="474.66666666666674" y2="262" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="380" y="296" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">ស្ងប់ ទុកចិត្តបាន</text>
+<text x="380" y="322" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">សុខភាព ធនាគារ</text>
+<rect x="510.6666666666667" y="84" width="229.33333333333334" height="286" rx="12" fill="#ffffff" stroke="#475569" stroke-width="1.8"/>
+<rect x="510.6666666666667" y="84" width="229.33333333333334" height="40" rx="12" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<text x="625.33" y="111" font-size="17" text-anchor="middle" fill="#475569" font-weight="700">ពណ៌កណ្ដាល</text>
+<circle cx="545.6" cy="184" r="20" fill="#111827" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="545.6" y="236" font-size="11.5" text-anchor="middle" fill="#1f2937" font-weight="400">ខ្មៅ</text>
+<circle cx="585.4666666666667" cy="184" r="20" fill="#9ca3af" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="585.47" y="236" font-size="11.5" text-anchor="middle" fill="#1f2937" font-weight="400">ប្រផេះ</text>
+<circle cx="625.3333333333334" cy="184" r="20" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="625.33" y="236" font-size="11.5" text-anchor="middle" fill="#1f2937" font-weight="400">ស</text>
+<circle cx="665.2" cy="184" r="20" fill="#efe6cf" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="665.2" y="236" font-size="11.5" text-anchor="middle" fill="#1f2937" font-weight="400">ដំណើប</text>
+<circle cx="705.0666666666667" cy="184" r="20" fill="#92400e" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="705.07" y="236" font-size="11.5" text-anchor="middle" fill="#1f2937" font-weight="400">ត្នោត</text>
+<line x1="530.6666666666667" y1="262" x2="720" y2="262" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="625.33" y="296" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">សម្រាប់ផ្ទៃខាងក្រោយ</text>
+<text x="625.33" y="322" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">ធ្វើឱ្យពណ៌ផ្សេងលេចធ្លោ</text>
+</svg>

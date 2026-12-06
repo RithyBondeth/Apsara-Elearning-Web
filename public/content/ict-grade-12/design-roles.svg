@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 450" width="760" height="450" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ax-ea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="450" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">គន្លងការងាររបស់អ្នករចនាក្រាហ្វិក</text>
+<rect x="20" y="380" width="158.66666666666666" height="0.01" rx="0" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+<rect x="20" y="288" width="158.66666666666666" height="92" rx="10" fill="#e2e8f0" stroke="#475569" stroke-width="1.6"/>
+<text x="99.33" y="313.12" font-size="14" text-anchor="middle" fill="#475569" font-weight="700">អ្នករចនាថ្មីថ្មោង</text>
+<text x="99.33" y="329.92" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">(junior designer)</text>
+<text x="99.33" y="346.72" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">ធ្វើតាមការណែនាំ</text>
+<text x="99.33" y="363.52" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">រៀនពីអ្នកជំនាញ</text>
+<path d="M131.07,284 Q189.67,202 248.27,214" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#ax-64748b)"/>
+<rect x="200.66666666666666" y="310" width="158.66666666666666" height="70.01" rx="0" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+<rect x="200.66666666666666" y="218" width="158.66666666666666" height="92" rx="10" fill="#fce7f3" stroke="#db2777" stroke-width="1.6"/>
+<text x="280" y="243.12" font-size="14" text-anchor="middle" fill="#db2777" font-weight="700">អ្នករចនាជាន់ខ្ពស់</text>
+<text x="280" y="259.92" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">(senior designer)</text>
+<text x="280" y="276.72" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">ទទួលគម្រោងធំ</text>
+<text x="280" y="293.52" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">ណែនាំអ្នកថ្មី</text>
+<path d="M311.73,214 Q370.33,132 428.93,144" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#ax-64748b)"/>
+<rect x="381.3333333333333" y="240" width="158.66666666666666" height="140.01" rx="0" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+<rect x="381.3333333333333" y="148" width="158.66666666666666" height="92" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="460.67" y="173.12" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="700">នាយករចនាច្នៃប្រឌិត</text>
+<text x="460.67" y="189.92" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">(creative director)</text>
+<text x="460.67" y="206.72" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">កំណត់ទិសដៅរចនា</text>
+<text x="460.67" y="223.52" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">ដឹកនាំក្រុម</text>
+<line x1="14" y1="380" x2="546" y2="380" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M370,230 Q520,250 588,300" fill="none" stroke="#ea580c" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ax-ea580c)"/>
+<rect x="556" y="304" width="184" height="84" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="648" y="325.12" font-size="13.5" text-anchor="middle" fill="#ea580c" font-weight="700">អ្នករចនាឯករាជ្យ</text>
+<text x="648" y="341.92" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">(freelance)</text>
+<text x="648" y="358.72" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">ធ្វើការឱ្យខ្លួនឯង</text>
+<text x="648" y="375.52" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">បទពិសោធន៍ ≥ ៥ ឆ្នាំ</text>
+<line x1="30" y1="404" x2="530" y2="404" stroke="#64748b" stroke-width="2" marker-end="url(#ax-64748b)"/>
+<text x="280" y="426" font-size="12.5" text-anchor="middle" fill="#64748b" font-weight="400">បទពិសោធន៍ ផលប័ត្រ (portfolio) និងទំនួលខុសត្រូវកើនឡើង</text>
+</svg>

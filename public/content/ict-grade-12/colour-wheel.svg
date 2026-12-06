@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" width="760" height="500" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="500" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">កង់ពណ៌ ១២ ចម្រៀក</text>
+<path d="M364.0,202.1 L341.2,117.1 A150,150 0 0 1 418.8,117.1 L396.0,202.1 A62,62 0 0 0 364.0,202.1 Z" fill="#facc15" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M396.0,202.1 L418.8,117.1 A150,150 0 0 1 486.1,155.9 L423.8,218.2 A62,62 0 0 0 396.0,202.1 Z" fill="#f59e0b" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M423.8,218.2 L486.1,155.9 A150,150 0 0 1 524.9,223.2 L439.9,246.0 A62,62 0 0 0 423.8,218.2 Z" fill="#f97316" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M439.9,246.0 L524.9,223.2 A150,150 0 0 1 524.9,300.8 L439.9,278.0 A62,62 0 0 0 439.9,246.0 Z" fill="#ef4b23" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M439.9,278.0 L524.9,300.8 A150,150 0 0 1 486.1,368.1 L423.8,305.8 A62,62 0 0 0 439.9,278.0 Z" fill="#dc2626" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M423.8,305.8 L486.1,368.1 A150,150 0 0 1 418.8,406.9 L396.0,321.9 A62,62 0 0 0 423.8,305.8 Z" fill="#be185d" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M396.0,321.9 L418.8,406.9 A150,150 0 0 1 341.2,406.9 L364.0,321.9 A62,62 0 0 0 396.0,321.9 Z" fill="#7c3aed" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M364.0,321.9 L341.2,406.9 A150,150 0 0 1 273.9,368.1 L336.2,305.8 A62,62 0 0 0 364.0,321.9 Z" fill="#4f46e5" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M336.2,305.8 L273.9,368.1 A150,150 0 0 1 235.1,300.8 L320.1,278.0 A62,62 0 0 0 336.2,305.8 Z" fill="#2563eb" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M320.1,278.0 L235.1,300.8 A150,150 0 0 1 235.1,223.2 L320.1,246.0 A62,62 0 0 0 320.1,278.0 Z" fill="#0d9488" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M320.1,246.0 L235.1,223.2 A150,150 0 0 1 273.9,155.9 L336.2,218.2 A62,62 0 0 0 320.1,246.0 Z" fill="#16a34a" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M336.2,218.2 L273.9,155.9 A150,150 0 0 1 341.2,117.1 L364.0,202.1 A62,62 0 0 0 336.2,218.2 Z" fill="#84cc16" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="380" y="156" font-size="16" text-anchor="middle" fill="#ffffff" font-weight="700">P</text>
+<text x="380" y="101" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">លឿង</text>
+<text x="436" y="171.01" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="700">T</text>
+<text x="462" y="124.97" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">លឿង-ទឹកក្រូច</text>
+<text x="476.99" y="212" font-size="16" text-anchor="middle" fill="#ffffff" font-weight="700">S</text>
+<text x="522.03" y="185" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ទឹកក្រូច</text>
+<text x="492" y="268" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="700">T</text>
+<text x="544" y="267" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ក្រហម-ទឹកក្រូច</text>
+<text x="476.99" y="324" font-size="16" text-anchor="middle" fill="#ffffff" font-weight="700">P</text>
+<text x="522.03" y="349" font-size="13" text-anchor="start" fill="#1f2937" font-weight="700">ក្រហម</text>
+<text x="436" y="364.99" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="700">T</text>
+<text x="462" y="409.03" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ក្រហម-ស្វាយ</text>
+<text x="380" y="380" font-size="16" text-anchor="middle" fill="#ffffff" font-weight="700">S</text>
+<text x="380" y="439" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ស្វាយ</text>
+<text x="324" y="364.99" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="700">T</text>
+<text x="298" y="409.03" font-size="13" text-anchor="end" fill="#1f2937" font-weight="400">ខៀវ-ស្វាយ</text>
+<text x="283.01" y="324" font-size="16" text-anchor="middle" fill="#ffffff" font-weight="700">P</text>
+<text x="237.97" y="349" font-size="13" text-anchor="end" fill="#1f2937" font-weight="700">ខៀវ</text>
+<text x="268" y="268" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="700">T</text>
+<text x="216" y="267" font-size="13" text-anchor="end" fill="#1f2937" font-weight="400">ខៀវ-បៃតង</text>
+<text x="283.01" y="212" font-size="16" text-anchor="middle" fill="#ffffff" font-weight="700">S</text>
+<text x="237.97" y="185" font-size="13" text-anchor="end" fill="#1f2937" font-weight="400">បៃតង</text>
+<text x="324" y="171.01" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="700">T</text>
+<text x="298" y="124.97" font-size="13" text-anchor="end" fill="#1f2937" font-weight="400">លឿង-បៃតង</text>
+<text x="380" y="267" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">កង់ពណ៌</text>
+<circle cx="56" cy="460" r="12" fill="#dc2626" stroke="#dc2626" stroke-width="1"/>
+<text x="56" y="465" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="700">P</text>
+<text x="74" y="465" font-size="12" text-anchor="start" fill="#1f2937" font-weight="400">ពណ៌មេ (ក្រហម លឿង ខៀវ)</text>
+<circle cx="294" cy="460" r="12" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<text x="294" y="465" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="700">S</text>
+<text x="312" y="465" font-size="12" text-anchor="start" fill="#1f2937" font-weight="400">ពណ៌បន្ទាប់បន្សំ (មេ + មេ)</text>
+<circle cx="532" cy="460" r="12" fill="#7c3aed" stroke="#7c3aed" stroke-width="1"/>
+<text x="532" y="465" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="700">T</text>
+<text x="550" y="465" font-size="12" text-anchor="start" fill="#1f2937" font-weight="400">ពណ៌លាយ (មេ + បន្ទាប់បន្សំ)</text>
+</svg>

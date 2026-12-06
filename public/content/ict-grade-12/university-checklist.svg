@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="420" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">ជ្រើសសាកលវិទ្យាល័យ៖ ពិនិត្យ ៦ ចំណុច</text>
+<rect x="20" y="74" width="350" height="88" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<rect x="38" y="100" width="34" height="34" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<path d="M46,117 L52.3,123.3 L64,109.8" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="88" y="112" font-size="14" text-anchor="start" fill="#2563eb" font-weight="700">១. ព័ត៌មានវិទ្យាជាជំនាញចម្បង</text>
+<text x="88" y="138" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ដេប៉ាតឺម៉ង់ IT រឹងមាំ</text>
+<rect x="390" y="74" width="350" height="88" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="408" y="100" width="34" height="34" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<path d="M416,117 L422.3,123.3 L434,109.8" fill="none" stroke="#7c3aed" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="458" y="112" font-size="14" text-anchor="start" fill="#7c3aed" font-weight="700">២. មានកម្មវិធីដែលអ្នកចង់រៀន</text>
+<text x="458" y="138" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">បរិញ្ញាបត្រឯកទេសត្រូវចិត្ត</text>
+<rect x="20" y="178" width="350" height="88" rx="12" fill="#ffffff" stroke="#0d9488" stroke-width="1.6"/>
+<rect x="38" y="204" width="34" height="34" rx="6" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<path d="M46,221 L52.3,227.3 L64,213.8" fill="none" stroke="#0d9488" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="88" y="216" font-size="14" text-anchor="start" fill="#0d9488" font-weight="700">៣. មានអនុបណ្ឌិត និងបណ្ឌិត</text>
+<text x="88" y="242" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">និងសកម្មភាពស្រាវជ្រាវ</text>
+<rect x="390" y="178" width="350" height="88" rx="12" fill="#ffffff" stroke="#ea580c" stroke-width="1.6"/>
+<rect x="408" y="204" width="34" height="34" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<path d="M416,221 L422.3,227.3 L434,213.8" fill="none" stroke="#ea580c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="458" y="216" font-size="14" text-anchor="start" fill="#ea580c" font-weight="700">៤. ទំនាក់ទំនងនឹងក្រុមហ៊ុន</text>
+<text x="458" y="242" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">កម្មសិក្សា ឱកាសការងារ</text>
+<rect x="20" y="282" width="350" height="88" rx="12" fill="#ffffff" stroke="#16a34a" stroke-width="1.6"/>
+<rect x="38" y="308" width="34" height="34" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<path d="M46,325 L52.3,331.3 L64,317.8" fill="none" stroke="#16a34a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="88" y="320" font-size="14" text-anchor="start" fill="#16a34a" font-weight="700">៥. លើកទឹកចិត្តគម្រោងផ្ទាល់ខ្លួន</text>
+<text x="88" y="346" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">មន្ទីរពិសោធន៍ ក្លឹប ការប្រកួត</text>
+<rect x="390" y="282" width="350" height="88" rx="12" fill="#ffffff" stroke="#db2777" stroke-width="1.6"/>
+<rect x="408" y="308" width="34" height="34" rx="6" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+<path d="M416,325 L422.3,331.3 L434,317.8" fill="none" stroke="#db2777" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="458" y="320" font-size="14" text-anchor="start" fill="#db2777" font-weight="700">៦. សមាគមនិស្សិត និងអតីតនិស្សិត</text>
+<text x="458" y="346" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">បណ្ដាញជួយគ្នាក្រោយបញ្ចប់</text>
+<text x="380" y="406" font-size="12.5" text-anchor="middle" fill="#64748b" font-weight="400" font-style="italic">ទៅមើលសាលាផ្ទាល់ សួរនិស្សិតកំពុងរៀន និងពិនិត្យការទទួលស្គាល់ (accreditation)</text>
+</svg>

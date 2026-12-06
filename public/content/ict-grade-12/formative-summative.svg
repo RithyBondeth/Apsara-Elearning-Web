@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" height="470" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-334155" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="470" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">ការវាយតម្លៃពីរប្រភេទ</text>
+<text x="380" y="56" font-size="14" text-anchor="middle" fill="#64748b" font-weight="400">តាមដានការរៀនពេញមួយមេរៀន មិនមែនតែនៅចុងបញ្ចប់</text>
+<line x1="40" y1="196" x2="640" y2="196" stroke="#334155" stroke-width="3" marker-end="url(#ax-334155)"/>
+<text x="40" y="182" font-size="12" text-anchor="start" fill="#64748b" font-weight="400">ចាប់ផ្ដើមមេរៀន</text>
+<line x1="130" y1="196" x2="130" y2="162" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M130.0,162.0 L156.0,168.0 L130.0,174.0 Z" fill="#2563eb" stroke="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="130" cy="196" r="6" fill="#ffffff" stroke="#2563eb" stroke-width="2.4"/>
+<text x="130" y="222" font-size="12.5" text-anchor="middle" fill="#2563eb" font-weight="400">លំហាត់ក្រុម</text>
+<line x1="250" y1="196" x2="250" y2="162" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M250.0,162.0 L276.0,168.0 L250.0,174.0 Z" fill="#2563eb" stroke="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="250" cy="196" r="6" fill="#ffffff" stroke="#2563eb" stroke-width="2.4"/>
+<text x="250" y="242" font-size="12.5" text-anchor="middle" fill="#2563eb" font-weight="400">សំណួរខ្លី</text>
+<line x1="370" y1="196" x2="370" y2="162" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M370.0,162.0 L396.0,168.0 L370.0,174.0 Z" fill="#2563eb" stroke="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="370" cy="196" r="6" fill="#ffffff" stroke="#2563eb" stroke-width="2.4"/>
+<text x="370" y="222" font-size="12.5" text-anchor="middle" fill="#2563eb" font-weight="400">មតិកែលម្អ</text>
+<line x1="490" y1="196" x2="490" y2="162" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M490.0,162.0 L516.0,168.0 L490.0,174.0 Z" fill="#2563eb" stroke="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="490" cy="196" r="6" fill="#ffffff" stroke="#2563eb" stroke-width="2.4"/>
+<text x="490" y="242" font-size="12.5" text-anchor="middle" fill="#2563eb" font-weight="400">ពិនិត្យកិច្ចការ</text>
+<line x1="680" y1="206" x2="680" y2="86" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<path d="M680.0,86.0 L740.0,104.0 L680.0,122.0 Z" fill="#ea580c" stroke="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="700" y="110" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="700">ប្រឡង</text>
+<text x="680" y="226" font-size="12.5" text-anchor="middle" fill="#ea580c" font-weight="700">ចុងបញ្ចប់</text>
+<rect x="20" y="282" width="348" height="168" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<path d="M21,326 L21,294 Q21,283 32,283 L356,283 Q367,283 367,294 L367,326 Z" fill="#dbeafe" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="194" y="304" font-size="16" text-anchor="middle" fill="#2563eb" font-weight="700">ពេលកំពុងរៀន (formative)</text>
+<circle cx="42" cy="351" r="4" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="58" y="356" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">ធ្វើញឹកញាប់ ក្នុងមេរៀន</text>
+<circle cx="42" cy="385" r="4" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="58" y="390" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">ជួយសិស្ស និងគ្រូកែលម្អ</text>
+<circle cx="42" cy="419" r="4" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="58" y="424" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">ឧ. សំណួរខ្លី លំហាត់ក្រុម</text>
+<rect x="392" y="282" width="348" height="168" rx="12" fill="#ffffff" stroke="#ea580c" stroke-width="1.8"/>
+<path d="M393,326 L393,294 Q393,283 404,283 L728,283 Q739,283 739,294 L739,326 Z" fill="#ffedd5" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="566" y="304" font-size="16" text-anchor="middle" fill="#ea580c" font-weight="700">លទ្ធផលបញ្ចប់ (summative)</text>
+<circle cx="414" cy="351" r="4" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<text x="430" y="356" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">ចុងជំពូក ឆមាស ឬឆ្នាំ</text>
+<circle cx="414" cy="385" r="4" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<text x="430" y="390" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">វាស់អ្វីដែលសិស្សបានរៀន</text>
+<circle cx="414" cy="419" r="4" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<text x="430" y="424" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">ឧ. ប្រឡង ពិន្ទុ ភាគរយ</text>
+</svg>
