@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="430" fill="#fbfaf5"/>
+<text x="380" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ពីវិបត្តិ ទៅយុទ្ធសាស្ត្របីចំណុច និងលទ្ធផល</text>
+<rect x="16" y="120" width="178" height="214" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<path d="M17,151 L17,130 Q17,121 26,121 L184,121 Q193,121 193,130 L193,151 Z" fill="#fee2e2" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="16" y1="151" x2="194" y2="151" stroke="#334155" stroke-width="1" stroke-linecap="round"/>
+<text x="105" y="140.9" font-size="15" text-anchor="middle" fill="#991b1b" font-weight="700">វិបត្តិ</text>
+<text x="105" y="172.5" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">ប្រេងកាត 1973</text>
+<text x="105" y="197.5" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">ប្រេងកាត 1979</text>
+<text x="105" y="222.5" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">ប្រាក់យ៉េនឡើងថ្លៃ</text>
+<text x="105" y="247.5" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">ការប្រកួតប្រជែងពី</text>
+<text x="105" y="272.5" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">ប្រទេសថ្មីៗ</text>
+<rect x="244" y="70" width="330" height="96" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<path d="M245,99.5 L245,80 Q245,71 254,71 L564,71 Q573,71 573,80 L573,99.5 Z" fill="#dbeafe" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="244" y1="99.5" x2="574" y2="99.5" stroke="#334155" stroke-width="1" stroke-linecap="round"/>
+<text x="409" y="89.61" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="700">ចំណុចទី 1៖ ផ្លាស់រចនាសម្ព័ន្ធផលិតកម្ម</text>
+<text x="409" y="120" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">PME បត់បែន · ពង្រីកវិស័យសេវាកម្ម</text>
+<line x1="198" y1="227" x2="238" y2="118" stroke="#64748b" stroke-width="2.2" marker-end="url(#ax-64748b)"/>
+<line x1="578" y1="118" x2="606" y2="227" stroke="#64748b" stroke-width="2.2" marker-end="url(#ax-64748b)"/>
+<rect x="244" y="182" width="330" height="96" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<path d="M245,211.5 L245,192 Q245,183 254,183 L564,183 Q573,183 573,192 L573,211.5 Z" fill="#ede9fe" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="244" y1="211.5" x2="574" y2="211.5" stroke="#334155" stroke-width="1" stroke-linecap="round"/>
+<text x="409" y="201.61" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="700">ចំណុចទី 2៖ អន្តរជាតូបនីយកម្ម</text>
+<text x="409" y="232" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">តាំងរោងចក្ររថយន្ត អគ្គិសនី</text>
+<text x="409" y="252" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">និងអេឡិចត្រូនិកនៅក្រៅប្រទេស</text>
+<line x1="198" y1="227" x2="238" y2="230" stroke="#64748b" stroke-width="2.2" marker-end="url(#ax-64748b)"/>
+<line x1="578" y1="230" x2="606" y2="227" stroke="#64748b" stroke-width="2.2" marker-end="url(#ax-64748b)"/>
+<rect x="244" y="294" width="330" height="96" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<path d="M245,323.5 L245,304 Q245,295 254,295 L564,295 Q573,295 573,304 L573,323.5 Z" fill="#dcfce7" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="244" y1="323.5" x2="574" y2="323.5" stroke="#334155" stroke-width="1" stroke-linecap="round"/>
+<text x="409" y="313.61" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="700">ចំណុចទី 3៖ ឧស្សាហកម្មបញ្ញា</text>
+<text x="409" y="344" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">បោះបង់ឧស្សាហកម្មស៊ីថាមពល តម្លៃបន្ថែមទាប</text>
+<text x="409" y="364" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">→ R&amp;D អេឡិចត្រូនិក មនុស្សយន្ត</text>
+<line x1="198" y1="227" x2="238" y2="342" stroke="#64748b" stroke-width="2.2" marker-end="url(#ax-64748b)"/>
+<line x1="578" y1="342" x2="606" y2="227" stroke="#64748b" stroke-width="2.2" marker-end="url(#ax-64748b)"/>
+<rect x="612" y="140" width="134" height="174" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<path d="M613,171 L613,150 Q613,141 622,141 L736,141 Q745,141 745,150 L745,171 Z" fill="#fef3c7" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="612" y1="171" x2="746" y2="171" stroke="#334155" stroke-width="1" stroke-linecap="round"/>
+<text x="679" y="160.9" font-size="15" text-anchor="middle" fill="#92400e" font-weight="700">លទ្ធផល</text>
+<text x="679" y="192.5" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">អតិរេក</text>
+<text x="679" y="217.5" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">ពាណិជ្ជកម្ម</text>
+<text x="679" y="242.5" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">ម្ចាស់បំណុល</text>
+<text x="679" y="267.5" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="400">លេខ 1 លើលោក</text>
+<text x="380" y="414" font-size="12.5" text-anchor="middle" fill="#64748b" font-weight="400">យុទ្ធសាស្ត្រនេះ + ផលិតភាពខ្ពស់ → ជប៉ុនដណ្ដើមទីផ្សារខាងក្រៅ</text>
+</svg>

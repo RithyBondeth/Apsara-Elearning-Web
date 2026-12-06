@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" width="760" height="460" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="460" fill="#fbfaf5"/>
+<text x="380" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ទីផ្សារភាគហ៊ុនធំៗ ដំណើរការបន្តគ្នា 24 ម៉ោង</text>
+<circle cx="230" cy="260" r="164" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<line x1="230.0" y1="96.0" x2="230.0" y2="108.0" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+<text x="230" y="82" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">00:00</text>
+<line x1="272.4" y1="101.6" x2="270.9" y2="107.4" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<line x1="312.0" y1="118.0" x2="309.0" y2="123.2" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<line x1="346.0" y1="144.0" x2="337.5" y2="152.5" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+<text x="358.69" y="135.31" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">03:00</text>
+<line x1="372.0" y1="178.0" x2="366.8" y2="181.0" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<line x1="388.4" y1="217.6" x2="382.6" y2="219.1" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<line x1="394.0" y1="260.0" x2="382.0" y2="260.0" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+<text x="412" y="264" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">06:00</text>
+<line x1="388.4" y1="302.4" x2="382.6" y2="300.9" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<line x1="372.0" y1="342.0" x2="366.8" y2="339.0" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<line x1="346.0" y1="376.0" x2="337.5" y2="367.5" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+<text x="358.69" y="392.69" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">09:00</text>
+<line x1="312.0" y1="402.0" x2="309.0" y2="396.8" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<line x1="272.4" y1="418.4" x2="270.9" y2="412.6" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<line x1="230.0" y1="424.0" x2="230.0" y2="412.0" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+<text x="230" y="446" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">12:00</text>
+<line x1="187.6" y1="418.4" x2="189.1" y2="412.6" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<line x1="148.0" y1="402.0" x2="151.0" y2="396.8" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<line x1="114.0" y1="376.0" x2="122.5" y2="367.5" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+<text x="101.31" y="392.69" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">15:00</text>
+<line x1="88.0" y1="342.0" x2="93.2" y2="339.0" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<line x1="71.6" y1="302.4" x2="77.4" y2="300.9" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<line x1="66.0" y1="260.0" x2="78.0" y2="260.0" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+<text x="48" y="264" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">18:00</text>
+<line x1="71.6" y1="217.6" x2="77.4" y2="219.1" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<line x1="88.0" y1="178.0" x2="93.2" y2="181.0" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<line x1="114.0" y1="144.0" x2="122.5" y2="152.5" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+<text x="101.31" y="135.31" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">21:00</text>
+<line x1="148.0" y1="118.0" x2="151.0" y2="123.2" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<line x1="187.6" y1="101.6" x2="189.1" y2="107.4" stroke="#64748b" stroke-width="1" stroke-linecap="round"/>
+<path d="M230.0,116.0 A144,144 0 0 1 374.0,260.0" fill="none" stroke="#dc2626" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M333.9,320.0 A120,120 0 0 1 119.1,305.9" fill="none" stroke="#2563eb" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M142.3,374.2 A144,144 0 0 1 128.2,158.2" fill="none" stroke="#16a34a" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="307.78" y="187.22" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="700">តូក្យូ</text>
+<text x="224.38" y="350.82" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700">ឡុងដ៍</text>
+<text x="120.24" y="272.19" font-size="14" text-anchor="middle" fill="#16a34a" font-weight="700">ញូយ៉ក</text>
+<circle cx="230" cy="260" r="52" fill="#f1f5f9" stroke="#334155" stroke-width="1"/>
+<text x="230" y="256" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ម៉ោង</text>
+<text x="230" y="276" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">GMT</text>
+<rect x="440" y="120" width="300" height="40" rx="8" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<text x="490" y="146" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ទីផ្សារ</text>
+<text x="600" y="146" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ម៉ោងក្នុងស្រុក</text>
+<text x="700" y="146" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">GMT</text>
+<rect x="452" y="172" width="14" height="30" rx="3" fill="#dc2626" stroke="none" stroke-width="1.5"/>
+<text x="476" y="193" font-size="14" text-anchor="start" fill="#1f2937" font-weight="700">តូក្យូ</text>
+<text x="600" y="193" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">09:00–15:00</text>
+<text x="700" y="193" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">00:00–06:00</text>
+<rect x="452" y="218" width="14" height="30" rx="3" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<text x="476" y="239" font-size="14" text-anchor="start" fill="#1f2937" font-weight="700">ឡុងដ៍</text>
+<text x="600" y="239" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">08:00–16:30</text>
+<text x="700" y="239" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">08:00–16:30</text>
+<rect x="452" y="264" width="14" height="30" rx="3" fill="#16a34a" stroke="none" stroke-width="1.5"/>
+<text x="476" y="285" font-size="14" text-anchor="start" fill="#1f2937" font-weight="700">ញូយ៉ក</text>
+<text x="600" y="285" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">09:30–16:00</text>
+<text x="700" y="285" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">14:30–21:00</text>
+<text x="590" y="340" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ពេលតូក្យូបិទ ឡុងដ៍បើក;</text>
+<text x="590" y="362" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ពេលឡុងដ៍ជិតបិទ ញូយ៉កបើក</text>
+<text x="590" y="384" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">→ ប្រាក់ និងភាគហ៊ុនជួញដូរពេញមួយថ្ងៃ</text>
+</svg>

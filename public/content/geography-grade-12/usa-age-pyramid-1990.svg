@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 486" width="760" height="486" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="486" fill="#fbfaf5"/>
+<text x="380" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ពីរ៉ាមីតអាយុប្រជាជនអាមេរិក ឆ្នាំ 1990 (% នៃប្រជាជនសរុប)</text>
+<line x1="354" y1="80" x2="354" y2="420" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="406" y1="80" x2="406" y2="420" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="354" y="435" font-size="10.5" text-anchor="middle" fill="#64748b" font-weight="400">0</text>
+<text x="406" y="435" font-size="10.5" text-anchor="middle" fill="#64748b" font-weight="400">0</text>
+<line x1="307.2" y1="80" x2="307.2" y2="420" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="452.8" y1="80" x2="452.8" y2="420" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="307.2" y="435" font-size="10.5" text-anchor="middle" fill="#64748b" font-weight="400">1</text>
+<text x="452.8" y="435" font-size="10.5" text-anchor="middle" fill="#64748b" font-weight="400">1</text>
+<line x1="260.4" y1="80" x2="260.4" y2="420" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="499.6" y1="80" x2="499.6" y2="420" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="260.4" y="435" font-size="10.5" text-anchor="middle" fill="#64748b" font-weight="400">2</text>
+<text x="499.6" y="435" font-size="10.5" text-anchor="middle" fill="#64748b" font-weight="400">2</text>
+<line x1="213.6" y1="80" x2="213.6" y2="420" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="546.4" y1="80" x2="546.4" y2="420" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="213.6" y="435" font-size="10.5" text-anchor="middle" fill="#64748b" font-weight="400">3</text>
+<text x="546.4" y="435" font-size="10.5" text-anchor="middle" fill="#64748b" font-weight="400">3</text>
+<line x1="166.79999999999998" y1="80" x2="166.79999999999998" y2="420" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="593.2" y1="80" x2="593.2" y2="420" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="166.8" y="435" font-size="10.5" text-anchor="middle" fill="#64748b" font-weight="400">4</text>
+<text x="593.2" y="435" font-size="10.5" text-anchor="middle" fill="#64748b" font-weight="400">4</text>
+<line x1="120" y1="80" x2="120" y2="420" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="640" y1="80" x2="640" y2="420" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="120" y="435" font-size="10.5" text-anchor="middle" fill="#64748b" font-weight="400">5</text>
+<text x="640" y="435" font-size="10.5" text-anchor="middle" fill="#64748b" font-weight="400">5</text>
+<rect x="176.16" y="402.11" width="177.84" height="16.89" rx="0" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="402.11" width="168.48" height="16.89" rx="0" fill="#db2777" stroke="none" stroke-width="1.5"/>
+<text x="380" y="414.52" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="400">0–4</text>
+<rect x="180.84" y="383.22" width="173.16" height="16.89" rx="0" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="383.22" width="163.8" height="16.89" rx="0" fill="#db2777" stroke="none" stroke-width="1.5"/>
+<text x="380" y="395.63" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="400">5–9</text>
+<rect x="185.52" y="364.33" width="168.48" height="16.89" rx="0" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="364.33" width="159.12" height="16.89" rx="0" fill="#db2777" stroke="none" stroke-width="1.5"/>
+<text x="380" y="376.74" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="400">10–14</text>
+<rect x="176.16" y="345.44" width="177.84" height="16.89" rx="0" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="345.44" width="168.48" height="16.89" rx="0" fill="#db2777" stroke="none" stroke-width="1.5"/>
+<text x="380" y="357.85" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="400">15–19</text>
+<rect x="166.8" y="326.56" width="187.2" height="16.89" rx="0" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="326.56" width="182.52" height="16.89" rx="0" fill="#db2777" stroke="none" stroke-width="1.5"/>
+<text x="380" y="338.96" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="400">20–24</text>
+<rect x="148.08" y="307.67" width="205.92" height="16.89" rx="0" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="307.67" width="201.24" height="16.89" rx="0" fill="#db2777" stroke="none" stroke-width="1.5"/>
+<text x="380" y="320.07" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="400">25–29</text>
+<rect x="148.08" y="288.78" width="205.92" height="16.89" rx="0" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="288.78" width="205.92" height="16.89" rx="0" fill="#db2777" stroke="none" stroke-width="1.5"/>
+<text x="380" y="301.18" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="400">30–34</text>
+<rect x="171.48" y="269.89" width="182.52" height="16.89" rx="0" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="269.89" width="187.2" height="16.89" rx="0" fill="#db2777" stroke="none" stroke-width="1.5"/>
+<text x="380" y="282.29" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="400">35–39</text>
+<rect x="190.2" y="251" width="163.8" height="16.89" rx="0" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="251" width="168.48" height="16.89" rx="0" fill="#db2777" stroke="none" stroke-width="1.5"/>
+<text x="380" y="263.4" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="400">40–44</text>
+<rect x="227.64" y="232.11" width="126.36" height="16.89" rx="0" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="232.11" width="131.04" height="16.89" rx="0" fill="#db2777" stroke="none" stroke-width="1.5"/>
+<text x="380" y="244.52" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="400">45–49</text>
+<rect x="251.04" y="213.22" width="102.96" height="16.89" rx="0" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="213.22" width="107.64" height="16.89" rx="0" fill="#db2777" stroke="none" stroke-width="1.5"/>
+<text x="380" y="225.63" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="400">50–54</text>
+<rect x="260.4" y="194.33" width="93.6" height="16.89" rx="0" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="194.33" width="102.96" height="16.89" rx="0" fill="#db2777" stroke="none" stroke-width="1.5"/>
+<text x="380" y="206.74" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="400">55–59</text>
+<rect x="260.4" y="175.44" width="93.6" height="16.89" rx="0" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="175.44" width="102.96" height="16.89" rx="0" fill="#db2777" stroke="none" stroke-width="1.5"/>
+<text x="380" y="187.85" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="400">60–64</text>
+<rect x="269.76" y="156.56" width="84.24" height="16.89" rx="0" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="156.56" width="102.96" height="16.89" rx="0" fill="#db2777" stroke="none" stroke-width="1.5"/>
+<text x="380" y="168.96" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="400">65–69</text>
+<rect x="293.16" y="137.67" width="60.84" height="16.89" rx="0" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="137.67" width="84.24" height="16.89" rx="0" fill="#db2777" stroke="none" stroke-width="1.5"/>
+<text x="380" y="150.07" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="400">70–74</text>
+<rect x="311.88" y="118.78" width="42.12" height="16.89" rx="0" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="118.78" width="65.52" height="16.89" rx="0" fill="#db2777" stroke="none" stroke-width="1.5"/>
+<text x="380" y="131.18" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="400">75–79</text>
+<rect x="330.6" y="99.89" width="23.4" height="16.89" rx="0" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="99.89" width="46.8" height="16.89" rx="0" fill="#db2777" stroke="none" stroke-width="1.5"/>
+<text x="380" y="112.29" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="400">80–84</text>
+<rect x="339.96" y="81" width="14.04" height="16.89" rx="0" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="81" width="37.44" height="16.89" rx="0" fill="#db2777" stroke="none" stroke-width="1.5"/>
+<text x="380" y="93.4" font-size="11" text-anchor="middle" fill="#1f2937" font-weight="400">85+</text>
+<line x1="354" y1="80" x2="354" y2="420" stroke="#334155" stroke-width="1" stroke-linecap="round"/>
+<line x1="406" y1="80" x2="406" y2="420" stroke="#334155" stroke-width="1" stroke-linecap="round"/>
+<text x="250" y="70" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700">ប្រុស</text>
+<text x="510" y="70" font-size="14" text-anchor="middle" fill="#db2777" font-weight="700">ស្រី</text>
+<rect x="120" y="250" width="520" height="75.55555555555554" rx="6" fill="none" stroke="#d97706" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="650" y="281.78" font-size="13" text-anchor="start" fill="#b45309" font-weight="700">ជំនាន់ Baby Boom</text>
+<text x="650" y="301.78" font-size="12" text-anchor="start" fill="#b45309" font-weight="400">(កើត 1946–1964)</text>
+<text x="650" y="400" font-size="12.5" text-anchor="start" fill="#1f2937" font-weight="700">បាតតូច៖</text>
+<text x="650" y="418" font-size="12.5" text-anchor="start" fill="#1f2937" font-weight="400">កំណើតថយ</text>
+<text x="380" y="454" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">តួលេខប្រហាក់ប្រហែល ដើម្បីបង្ហាញទម្រង់ · ខុសពីពីរ៉ាមីតកម្ពុជាដែលបាតធំ</text>
+</svg>

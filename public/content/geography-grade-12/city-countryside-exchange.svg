@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="420" fill="#fbfaf5"/>
+<text x="380" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ទំនាក់ទំនងទីក្រុង ⇄ ជនបទ</text>
+<rect x="20" y="70" width="200" height="290" rx="16" fill="#e0e7ff" stroke="#2563eb" stroke-width="2"/>
+<text x="120" y="104" font-size="20" text-anchor="middle" fill="#1e3a8a" font-weight="700">ទីក្រុង</text>
+<rect x="60" y="170" width="26" height="70" rx="0" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+<rect x="95" y="140" width="30" height="100" rx="0" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+<rect x="135" y="160" width="28" height="80" rx="0" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+<rect x="170" y="185" width="26" height="55" rx="0" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+<path d="M100.8,304.4 L100.8,285.2 L112,275.6 L112,285.2 L123.2,275.6 L123.2,285.2 L134.4,275.6 L134.4,264.4 L139.2,264.4 L139.2,304.4 Z" fill="#475569" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="120" y="336" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">រោងចក្រ សេវា</text>
+<rect x="540" y="70" width="200" height="290" rx="16" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="640" y="104" font-size="20" text-anchor="middle" fill="#14532d" font-weight="700">ជនបទ</text>
+<rect x="565" y="230" width="28" height="14" rx="0" fill="#86efac" stroke="#15803d" stroke-width="1"/>
+<rect x="597" y="230" width="28" height="14" rx="0" fill="#86efac" stroke="#15803d" stroke-width="1"/>
+<rect x="629" y="230" width="28" height="14" rx="0" fill="#86efac" stroke="#15803d" stroke-width="1"/>
+<rect x="661" y="230" width="28" height="14" rx="0" fill="#86efac" stroke="#15803d" stroke-width="1"/>
+<rect x="693" y="230" width="28" height="14" rx="0" fill="#86efac" stroke="#15803d" stroke-width="1"/>
+<path d="M580,168 L600,148 L620,168 L614,168 L614,188 L586,188 L586,168 Z" fill="#92400e" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="667" y="172" width="6" height="16" rx="0" fill="#92400e" stroke="none" stroke-width="1.5"/>
+<path d="M670,144 L686,174 L654,174 Z" fill="#16a34a" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="697.75" y="178" width="4.5" height="12" rx="0" fill="#92400e" stroke="none" stroke-width="1.5"/>
+<path d="M700,157 L712,179.5 L688,179.5 Z" fill="#16a34a" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="640" y="300" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ស្រែចម្ការ ភូមិ</text>
+<path d="M226.0,173.0 L459.6,173.0 L459.6,196.7 L534.0,150.0 L459.6,103.3 L459.6,127.0 L226.0,127.0 Z" fill="#93c5fd" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="370" y="146" font-size="12.5" text-anchor="middle" fill="#1e3a8a" font-weight="700">ទំនិញឧស្សាហកម្ម (ជី ម៉ាស៊ីន សម្លៀកបំពាក់)</text>
+<text x="370" y="164" font-size="12" text-anchor="middle" fill="#1e3a8a" font-weight="400">សេវា៖ សុខាភិបាល អប់រំ ធនាគារ ព័ត៌មាន</text>
+<path d="M534.0,257.0 L300.4,257.0 L300.4,233.3 L226.0,280.0 L300.4,326.7 L300.4,303.0 L534.0,303.0 Z" fill="#86efac" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="390" y="276" font-size="12.5" text-anchor="middle" fill="#14532d" font-weight="700">កសិផល (ស្រូវ បន្លែ ត្រី សាច់)</text>
+<text x="390" y="294" font-size="12" text-anchor="middle" fill="#14532d" font-weight="400">កម្លាំងពលកម្ម (ចំណាកស្រុក)</text>
+<text x="380" y="400" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">«ដើមនៅស្រែ ផ្លែនៅក្រុង» — ទីក្រុង និងជនបទត្រូវការគ្នាទៅវិញទៅមក</text>
+</svg>

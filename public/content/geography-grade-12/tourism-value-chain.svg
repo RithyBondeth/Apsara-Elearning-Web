@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 482" width="760" height="482" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-d97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ax-16a34a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="482" fill="#fbfaf5"/>
+<text x="380" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ខ្សែច្រវាក់តម្លៃទេសចរណ៍៖ ប្រាក់ហូរទៅណា?</text>
+<rect x="20" y="190" width="130" height="90" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<circle cx="85" cy="200.7" r="4.4" fill="#1f2937" stroke="none" stroke-width="0"/>
+<path d="M78.4,223.8 L79.5,208.4 Q85,205.1 90.5,208.4 L91.6,223.8 Z" fill="#1f2937" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="85" y="256" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">ទេសចរ</text>
+<text x="85" y="274" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">ចំណាយប្រាក់</text>
+<rect x="250" y="62" width="220" height="44" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="360" y="89" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">សណ្ឋាគារ ផ្ទះសំណាក់</text>
+<line x1="154" y1="235" x2="246" y2="84" stroke="#d97706" stroke-width="1.5" marker-end="url(#ax-d97706)"/>
+<rect x="250" y="122" width="220" height="44" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="360" y="149" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ភោជនីយដ្ឋាន</text>
+<line x1="154" y1="235" x2="246" y2="144" stroke="#d97706" stroke-width="1.5" marker-end="url(#ax-d97706)"/>
+<rect x="250" y="182" width="220" height="44" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="360" y="209" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ភ្នាក់ងារទេសចរណ៍</text>
+<line x1="154" y1="235" x2="246" y2="204" stroke="#d97706" stroke-width="1.5" marker-end="url(#ax-d97706)"/>
+<rect x="250" y="242" width="220" height="44" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="360" y="269" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">មគ្គុទ្ទេសក៍</text>
+<line x1="154" y1="235" x2="246" y2="264" stroke="#d97706" stroke-width="1.5" marker-end="url(#ax-d97706)"/>
+<rect x="250" y="302" width="220" height="44" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="360" y="329" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">អ្នកបើកបរ ដឹកជញ្ជូន</text>
+<line x1="154" y1="235" x2="246" y2="324" stroke="#d97706" stroke-width="1.5" marker-end="url(#ax-d97706)"/>
+<rect x="250" y="362" width="220" height="44" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="360" y="389" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">សិប្បករ អ្នកលក់វត្ថុអនុស្សាវរីយ៍</text>
+<line x1="154" y1="235" x2="246" y2="384" stroke="#d97706" stroke-width="1.5" marker-end="url(#ax-d97706)"/>
+<rect x="560" y="110" width="180" height="64" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.4"/>
+<text x="650" y="137" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">កសិករ</text>
+<text x="650" y="158" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">បន្លែ ផ្លែឈើ សាច់ ពង</text>
+<rect x="560" y="210" width="180" height="64" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.4"/>
+<text x="650" y="237" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">អ្នកនេសាទ</text>
+<text x="650" y="258" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">ត្រី បង្កង</text>
+<rect x="560" y="310" width="180" height="64" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.4"/>
+<text x="650" y="337" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">កម្មករ សំណង់</text>
+<text x="650" y="358" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">ការងារ ប្រាក់ខែ</text>
+<line x1="474" y1="84" x2="556" y2="136" stroke="#16a34a" stroke-width="1.5" marker-end="url(#ax-16a34a)"/>
+<line x1="474" y1="144" x2="556" y2="146" stroke="#16a34a" stroke-width="1.5" marker-end="url(#ax-16a34a)"/>
+<line x1="474" y1="144" x2="556" y2="236" stroke="#16a34a" stroke-width="1.5" marker-end="url(#ax-16a34a)"/>
+<line x1="474" y1="84" x2="556" y2="334" stroke="#16a34a" stroke-width="1.5" marker-end="url(#ax-16a34a)"/>
+<text x="360" y="440" font-size="13" text-anchor="middle" fill="#1e40af" font-weight="700">អាជីវកម្មផ្ទាល់</text>
+<text x="650" y="440" font-size="13" text-anchor="middle" fill="#166534" font-weight="700">អ្នកផ្គត់ផ្គង់ (ប្រយោល)</text>
+<text x="380" y="466" font-size="12.5" text-anchor="middle" fill="#64748b" font-weight="400">ទិញផលិតផលក្នុងស្រុក = ប្រាក់ទេសចរណ៍នៅក្នុងប្រទេសច្រើនជាង</text>
+</svg>

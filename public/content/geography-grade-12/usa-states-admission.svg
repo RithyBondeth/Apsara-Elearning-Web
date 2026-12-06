@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 556" width="760" height="556" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="556" fill="#fbfaf5"/>
+<text x="380" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">រដ្ឋទាំង 50 និងឆ្នាំចូលសហព័ន្ធ (ផែនទីក្រឡា)</text>
+<rect x="26" y="60" width="56" height="50" rx="6" fill="#60a5fa" stroke="#ffffff" stroke-width="1.5"/>
+<text x="54" y="82" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">AK</text>
+<text x="54" y="100" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1959</text>
+<rect x="675" y="60" width="56" height="50" rx="6" fill="#f97316" stroke="#ffffff" stroke-width="1.5"/>
+<text x="703" y="82" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">ME</text>
+<text x="703" y="100" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1820</text>
+<rect x="380" y="114" width="56" height="50" rx="6" fill="#f97316" stroke="#ffffff" stroke-width="1.5"/>
+<text x="408" y="136" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">WI</text>
+<text x="408" y="154" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1848</text>
+<rect x="616" y="114" width="56" height="50" rx="6" fill="#f97316" stroke="#ffffff" stroke-width="1.5"/>
+<text x="644" y="136" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">VT</text>
+<text x="644" y="154" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1791</text>
+<rect x="675" y="114" width="56" height="50" rx="6" fill="#7f1d1d" stroke="#ffffff" stroke-width="1.5"/>
+<text x="703" y="136" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">NH</text>
+<text x="703" y="154" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1788</text>
+<rect x="85" y="168" width="56" height="50" rx="6" fill="#fde68a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="113" y="190" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">WA</text>
+<text x="113" y="208" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">1889</text>
+<rect x="144" y="168" width="56" height="50" rx="6" fill="#fde68a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="172" y="190" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ID</text>
+<text x="172" y="208" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">1890</text>
+<rect x="203" y="168" width="56" height="50" rx="6" fill="#fde68a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="231" y="190" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">MT</text>
+<text x="231" y="208" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">1889</text>
+<rect x="262" y="168" width="56" height="50" rx="6" fill="#fde68a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="290" y="190" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ND</text>
+<text x="290" y="208" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">1889</text>
+<rect x="321" y="168" width="56" height="50" rx="6" fill="#fde68a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="349" y="190" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">MN</text>
+<text x="349" y="208" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">1858</text>
+<rect x="380" y="168" width="56" height="50" rx="6" fill="#f97316" stroke="#ffffff" stroke-width="1.5"/>
+<text x="408" y="190" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">IL</text>
+<text x="408" y="208" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1818</text>
+<rect x="439" y="168" width="56" height="50" rx="6" fill="#f97316" stroke="#ffffff" stroke-width="1.5"/>
+<text x="467" y="190" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">MI</text>
+<text x="467" y="208" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1837</text>
+<rect x="557" y="168" width="56" height="50" rx="6" fill="#7f1d1d" stroke="#ffffff" stroke-width="1.5"/>
+<text x="585" y="190" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">NY</text>
+<text x="585" y="208" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1788</text>
+<rect x="616" y="168" width="56" height="50" rx="6" fill="#7f1d1d" stroke="#ffffff" stroke-width="1.5"/>
+<text x="644" y="190" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">MA</text>
+<text x="644" y="208" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1788</text>
+<rect x="85" y="222" width="56" height="50" rx="6" fill="#fde68a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="113" y="244" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">OR</text>
+<text x="113" y="262" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">1859</text>
+<rect x="144" y="222" width="56" height="50" rx="6" fill="#fde68a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="172" y="244" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">NV</text>
+<text x="172" y="262" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">1864</text>
+<rect x="203" y="222" width="56" height="50" rx="6" fill="#fde68a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="231" y="244" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">WY</text>
+<text x="231" y="262" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">1890</text>
+<rect x="262" y="222" width="56" height="50" rx="6" fill="#fde68a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="290" y="244" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">SD</text>
+<text x="290" y="262" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">1889</text>
+<rect x="321" y="222" width="56" height="50" rx="6" fill="#f97316" stroke="#ffffff" stroke-width="1.5"/>
+<text x="349" y="244" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">IA</text>
+<text x="349" y="262" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1846</text>
+<rect x="380" y="222" width="56" height="50" rx="6" fill="#f97316" stroke="#ffffff" stroke-width="1.5"/>
+<text x="408" y="244" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">IN</text>
+<text x="408" y="262" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1816</text>
+<rect x="439" y="222" width="56" height="50" rx="6" fill="#f97316" stroke="#ffffff" stroke-width="1.5"/>
+<text x="467" y="244" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">OH</text>
+<text x="467" y="262" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1803</text>
+<rect x="498" y="222" width="56" height="50" rx="6" fill="#7f1d1d" stroke="#ffffff" stroke-width="1.5"/>
+<text x="526" y="244" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">PA</text>
+<text x="526" y="262" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1787</text>
+<rect x="557" y="222" width="56" height="50" rx="6" fill="#7f1d1d" stroke="#ffffff" stroke-width="1.5"/>
+<text x="585" y="244" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">NJ</text>
+<text x="585" y="262" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1787</text>
+<rect x="616" y="222" width="56" height="50" rx="6" fill="#7f1d1d" stroke="#ffffff" stroke-width="1.5"/>
+<text x="644" y="244" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">CT</text>
+<text x="644" y="262" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1788</text>
+<rect x="675" y="222" width="56" height="50" rx="6" fill="#7f1d1d" stroke="#ffffff" stroke-width="1.5"/>
+<text x="703" y="244" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">RI</text>
+<text x="703" y="262" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1790</text>
+<rect x="85" y="276" width="56" height="50" rx="6" fill="#f97316" stroke="#ffffff" stroke-width="1.5"/>
+<text x="113" y="298" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">CA</text>
+<text x="113" y="316" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1850</text>
+<rect x="144" y="276" width="56" height="50" rx="6" fill="#fde68a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="172" y="298" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">UT</text>
+<text x="172" y="316" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">1896</text>
+<rect x="203" y="276" width="56" height="50" rx="6" fill="#fde68a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="231" y="298" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">CO</text>
+<text x="231" y="316" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">1876</text>
+<rect x="262" y="276" width="56" height="50" rx="6" fill="#fde68a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="290" y="298" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">NE</text>
+<text x="290" y="316" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">1867</text>
+<rect x="321" y="276" width="56" height="50" rx="6" fill="#f97316" stroke="#ffffff" stroke-width="1.5"/>
+<text x="349" y="298" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">MO</text>
+<text x="349" y="316" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1821</text>
+<rect x="380" y="276" width="56" height="50" rx="6" fill="#f97316" stroke="#ffffff" stroke-width="1.5"/>
+<text x="408" y="298" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">KY</text>
+<text x="408" y="316" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1792</text>
+<rect x="439" y="276" width="56" height="50" rx="6" fill="#fde68a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="467" y="298" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">WV</text>
+<text x="467" y="316" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">1863</text>
+<rect x="498" y="276" width="56" height="50" rx="6" fill="#7f1d1d" stroke="#ffffff" stroke-width="1.5"/>
+<text x="526" y="298" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">VA</text>
+<text x="526" y="316" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1788</text>
+<rect x="557" y="276" width="56" height="50" rx="6" fill="#7f1d1d" stroke="#ffffff" stroke-width="1.5"/>
+<text x="585" y="298" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">MD</text>
+<text x="585" y="316" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1788</text>
+<rect x="616" y="276" width="56" height="50" rx="6" fill="#7f1d1d" stroke="#ffffff" stroke-width="1.5"/>
+<text x="644" y="298" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">DE</text>
+<text x="644" y="316" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1787</text>
+<rect x="144" y="330" width="56" height="50" rx="6" fill="#60a5fa" stroke="#ffffff" stroke-width="1.5"/>
+<text x="172" y="352" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">AZ</text>
+<text x="172" y="370" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1912</text>
+<rect x="203" y="330" width="56" height="50" rx="6" fill="#60a5fa" stroke="#ffffff" stroke-width="1.5"/>
+<text x="231" y="352" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">NM</text>
+<text x="231" y="370" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1912</text>
+<rect x="262" y="330" width="56" height="50" rx="6" fill="#fde68a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="290" y="352" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">KS</text>
+<text x="290" y="370" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">1861</text>
+<rect x="321" y="330" width="56" height="50" rx="6" fill="#f97316" stroke="#ffffff" stroke-width="1.5"/>
+<text x="349" y="352" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">AR</text>
+<text x="349" y="370" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1836</text>
+<rect x="380" y="330" width="56" height="50" rx="6" fill="#f97316" stroke="#ffffff" stroke-width="1.5"/>
+<text x="408" y="352" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">TN</text>
+<text x="408" y="370" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1796</text>
+<rect x="439" y="330" width="56" height="50" rx="6" fill="#7f1d1d" stroke="#ffffff" stroke-width="1.5"/>
+<text x="467" y="352" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">NC</text>
+<text x="467" y="370" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1789</text>
+<rect x="498" y="330" width="56" height="50" rx="6" fill="#7f1d1d" stroke="#ffffff" stroke-width="1.5"/>
+<text x="526" y="352" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">SC</text>
+<text x="526" y="370" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1788</text>
+<rect x="262" y="384" width="56" height="50" rx="6" fill="#60a5fa" stroke="#ffffff" stroke-width="1.5"/>
+<text x="290" y="406" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">OK</text>
+<text x="290" y="424" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1907</text>
+<rect x="321" y="384" width="56" height="50" rx="6" fill="#f97316" stroke="#ffffff" stroke-width="1.5"/>
+<text x="349" y="406" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">LA</text>
+<text x="349" y="424" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1812</text>
+<rect x="380" y="384" width="56" height="50" rx="6" fill="#f97316" stroke="#ffffff" stroke-width="1.5"/>
+<text x="408" y="406" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">MS</text>
+<text x="408" y="424" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1817</text>
+<rect x="439" y="384" width="56" height="50" rx="6" fill="#f97316" stroke="#ffffff" stroke-width="1.5"/>
+<text x="467" y="406" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">AL</text>
+<text x="467" y="424" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1819</text>
+<rect x="498" y="384" width="56" height="50" rx="6" fill="#7f1d1d" stroke="#ffffff" stroke-width="1.5"/>
+<text x="526" y="406" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">GA</text>
+<text x="526" y="424" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1788</text>
+<rect x="26" y="438" width="56" height="50" rx="6" fill="#60a5fa" stroke="#ffffff" stroke-width="1.5"/>
+<text x="54" y="460" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">HI</text>
+<text x="54" y="478" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1959</text>
+<rect x="262" y="438" width="56" height="50" rx="6" fill="#f97316" stroke="#ffffff" stroke-width="1.5"/>
+<text x="290" y="460" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">TX</text>
+<text x="290" y="478" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1845</text>
+<rect x="557" y="438" width="56" height="50" rx="6" fill="#f97316" stroke="#ffffff" stroke-width="1.5"/>
+<text x="585" y="460" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="700">FL</text>
+<text x="585" y="478" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="400">1845</text>
+<rect x="132.7" y="501" width="13" height="13" rx="2" fill="#7f1d1d" stroke="none" stroke-width="1.5"/>
+<text x="151.7" y="512" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">13 រដ្ឋដើម (1787–1790)</text>
+<rect x="321.74000000000007" y="501" width="13" height="13" rx="2" fill="#f97316" stroke="none" stroke-width="1.5"/>
+<text x="340.74" y="512" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">1791–1850</text>
+<rect x="432.2600000000001" y="501" width="13" height="13" rx="2" fill="#fde68a" stroke="none" stroke-width="1.5"/>
+<text x="451.26" y="512" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">1851–1900</text>
+<rect x="542.7800000000001" y="501" width="13" height="13" rx="2" fill="#60a5fa" stroke="none" stroke-width="1.5"/>
+<text x="561.78" y="512" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">1901–1959</text>
+<text x="380" y="538" font-size="11.5" text-anchor="middle" fill="#64748b" font-weight="400">ប្រអប់នីមួយៗ = រដ្ឋមួយ (អក្សរកាត់អង់គ្លេស) តម្រៀបប្រហាក់ប្រហែលតាមទីតាំងពិត · អាឡាស្កា (AK) និងហាវ៉ៃ (HI) ចូលចុងក្រោយ 1959</text>
+</svg>

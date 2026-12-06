@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 486" width="760" height="486" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="486" fill="#fbfaf5"/>
+<text x="380" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">អំណាចទាំង 5 នៃមជ្ឈមណ្ឌលជុំវិញសេដ្ឋកិច្ច</text>
+<line x1="380" y1="255" x2="380" y2="90" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
+<line x1="380" y1="255" x2="627.27469423674" y2="204.01219592813368" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
+<line x1="380" y1="255" x2="532.824165596043" y2="388.4878040718663" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
+<line x1="380" y1="255" x2="227.17583440395703" y2="388.4878040718663" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
+<line x1="380" y1="255" x2="132.72530576326005" y2="204.0121959281337" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
+<circle cx="380" cy="255" r="78" fill="#1e293b" stroke="#ffffff" stroke-width="3"/>
+<text x="380" y="247" font-size="15" text-anchor="middle" fill="#ffffff" font-weight="700">មជ្ឈមណ្ឌល</text>
+<text x="380" y="269" font-size="15" text-anchor="middle" fill="#ffffff" font-weight="700">ជុំវិញសេដ្ឋកិច្ច</text>
+<rect x="270" y="54" width="220" height="72" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="380" y="84" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">ហិរញ្ញវត្ថុ</text>
+<text x="380" y="108" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">ធនាគារ ផ្សារហ៊ុន</text>
+<rect x="517.27469423674" y="168.01219592813368" width="220" height="72" rx="14" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="627.27" y="198.01" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">ការសម្រេច</text>
+<text x="627.27" y="222.01" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">ទីស្នាក់ការក្រុមហ៊ុនធំៗ</text>
+<rect x="422.82416559604303" y="352.4878040718663" width="220" height="72" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="532.82" y="382.49" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">ស្រាវជ្រាវ នវានុវត្តន៍</text>
+<text x="532.82" y="406.49" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">សាកលវិទ្យាល័យ មន្ទីរពិសោធន៍</text>
+<rect x="117.17583440395703" y="352.4878040718663" width="220" height="72" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="227.18" y="382.49" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">ថ្នាំងព័ត៌មាន-ដឹកជញ្ជូន</text>
+<text x="227.18" y="406.49" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">ព្រលានយន្តហោះ កំពង់ផែ សារព័ត៌មាន</text>
+<rect x="22.725305763260053" y="168.0121959281337" width="220" height="72" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="132.73" y="198.01" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">នយោបាយ</text>
+<text x="132.73" y="222.01" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">រដ្ឋធានី អង្គការអន្តរជាតិ</text>
+<text x="380" y="470" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">ឧទាហរណ៍៖ ញូយ៉ក ឡុងដ៍ ប៉ារីស តូក្យូ មានអំណាចទាំង 5 ក្នុងពេលតែមួយ</text>
+</svg>

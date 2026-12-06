@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" width="760" height="480" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="480" fill="#fbfaf5"/>
+<text x="380" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ផ្ទៃដីដំណាំក្រៅពីស្រូវ ឆ្នាំ 2008 (ហិកតា)</text>
+<line x1="140" y1="56" x2="140" y2="394" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="140" y="412" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">0</text>
+<line x1="272.5" y1="56" x2="272.5" y2="394" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="272.5" y="412" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">50</text>
+<line x1="405" y1="56" x2="405" y2="394" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="405" y="412" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">100</text>
+<line x1="537.5" y1="56" x2="537.5" y2="394" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="537.5" y="412" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">150</text>
+<line x1="670" y1="56" x2="670" y2="394" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="670" y="412" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">200</text>
+<text x="130" y="77.86" font-size="13.5" text-anchor="end" fill="#1f2937" font-weight="400">ដំឡូងឈើ</text>
+<rect x="140" y="62" width="476.735" height="22" rx="3" fill="#16a34a" stroke="none" stroke-width="1.5"/>
+<text x="623.74" y="77.68" font-size="13" text-anchor="start" fill="#1f2937" font-weight="600">179 900</text>
+<text x="130" y="111.86" font-size="13.5" text-anchor="end" fill="#1f2937" font-weight="400">ពោត</text>
+<rect x="140" y="96" width="432.215" height="22" rx="3" fill="#16a34a" stroke="none" stroke-width="1.5"/>
+<text x="579.21" y="111.68" font-size="13" text-anchor="start" fill="#1f2937" font-weight="600">163 100</text>
+<text x="130" y="145.86" font-size="13.5" text-anchor="end" fill="#1f2937" font-weight="400">សណ្ដែកសៀង</text>
+<rect x="140" y="130" width="197.16000000000003" height="22" rx="3" fill="#ea580c" stroke="none" stroke-width="1.5"/>
+<text x="344.16" y="145.68" font-size="13" text-anchor="start" fill="#1f2937" font-weight="600">74 400</text>
+<text x="130" y="179.86" font-size="13.5" text-anchor="end" fill="#1f2937" font-weight="400">បន្លែ</text>
+<rect x="140" y="164" width="126.67" height="22" rx="3" fill="#16a34a" stroke="none" stroke-width="1.5"/>
+<text x="273.67" y="179.68" font-size="13" text-anchor="start" fill="#1f2937" font-weight="600">47 800</text>
+<text x="130" y="213.86" font-size="13.5" text-anchor="end" fill="#1f2937" font-weight="400">សណ្ដែកបាយ</text>
+<rect x="140" y="198" width="120.84" height="22" rx="3" fill="#16a34a" stroke="none" stroke-width="1.5"/>
+<text x="267.84" y="213.68" font-size="13" text-anchor="start" fill="#1f2937" font-weight="600">45 600</text>
+<text x="130" y="247.86" font-size="13.5" text-anchor="end" fill="#1f2937" font-weight="400">ល្ង</text>
+<rect x="140" y="232" width="95.13499999999999" height="22" rx="3" fill="#ea580c" stroke="none" stroke-width="1.5"/>
+<text x="242.13" y="247.68" font-size="13" text-anchor="start" fill="#1f2937" font-weight="600">35 900</text>
+<text x="130" y="281.86" font-size="13.5" text-anchor="end" fill="#1f2937" font-weight="400">សណ្ដែកដី</text>
+<rect x="140" y="266" width="48.23" height="22" rx="3" fill="#ea580c" stroke="none" stroke-width="1.5"/>
+<text x="195.23" y="281.68" font-size="13" text-anchor="start" fill="#1f2937" font-weight="600">18 200</text>
+<text x="130" y="315.86" font-size="13.5" text-anchor="end" fill="#1f2937" font-weight="400">អំពៅ</text>
+<rect x="140" y="300" width="35.245000000000005" height="22" rx="3" fill="#ea580c" stroke="none" stroke-width="1.5"/>
+<text x="182.25" y="315.68" font-size="13" text-anchor="start" fill="#1f2937" font-weight="600">13 300</text>
+<text x="130" y="349.86" font-size="13.5" text-anchor="end" fill="#1f2937" font-weight="400">ថ្នាំជក់</text>
+<rect x="140" y="334" width="24.91" height="22" rx="3" fill="#ea580c" stroke="none" stroke-width="1.5"/>
+<text x="171.91" y="349.68" font-size="13" text-anchor="start" fill="#1f2937" font-weight="600">9 400</text>
+<text x="130" y="383.86" font-size="13.5" text-anchor="end" fill="#1f2937" font-weight="400">ដំឡូងជ្វា</text>
+<rect x="140" y="368" width="21.729999999999997" height="22" rx="3" fill="#16a34a" stroke="none" stroke-width="1.5"/>
+<text x="168.73" y="383.68" font-size="13" text-anchor="start" fill="#1f2937" font-weight="600">8 200</text>
+<text x="380" y="436" font-size="11.5" text-anchor="middle" fill="#64748b" font-weight="400">មាត្រដ្ឋាន៖ ពាន់ហិកតា</text>
+<rect x="252.97" y="451" width="13" height="13" rx="2" fill="#16a34a" stroke="none" stroke-width="1.5"/>
+<text x="271.97" y="462" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ដំណាំរួមផ្សំ (ចំណីអាហារ)</text>
+<rect x="411.59000000000003" y="451" width="13" height="13" rx="2" fill="#ea580c" stroke="none" stroke-width="1.5"/>
+<text x="430.59" y="462" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ដំណាំឧស្សាហកម្ម</text>
+</svg>

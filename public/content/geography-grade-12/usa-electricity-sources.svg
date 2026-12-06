@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 412" width="760" height="412" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="412" fill="#fbfaf5"/>
+<text x="380" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ប្រភពអគ្គិសនីសហរដ្ឋអាមេរិក (ដើមទសវត្ស 2000)</text>
+<rect x="170" y="120" width="60" height="50" rx="0" fill="#a8a29e" stroke="#57534e" stroke-width="1.5"/>
+<rect x="200" y="70" width="14" height="52" rx="0" fill="#78716c" stroke="#57534e" stroke-width="1.2"/>
+<path d="M207,68 Q197,58 212,50" fill="none" stroke="#9ca3af" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M560,170 Q570,130 560,90 L610,90 Q600,130 610,170 Z" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M585,86 Q575,70 590,60" fill="none" stroke="#d1d5db" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M680,170 L690,110 L716,110 L730,170 Z" fill="#9ca3af" stroke="#4b5563" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="650" y="130" width="38" height="40" rx="0" fill="#93c5fd" stroke="none" stroke-width="1.5"/>
+<rect x="30" y="190" width="489.99999999999994" height="60" rx="0" fill="#57534e" stroke="#ffffff" stroke-width="2"/>
+<text x="275" y="227" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="700">≈ 70%</text>
+<text x="275" y="276" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="700">កម្ដៅ (ធ្យូងថ្ម ឧស្ម័ន ប្រេង)</text>
+<rect x="520" y="190" width="140" height="60" rx="0" fill="#a855f7" stroke="#ffffff" stroke-width="2"/>
+<text x="590" y="227" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="700">≈ 20%</text>
+<text x="590" y="276" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="700">នុយក្លេអ៊ែរ</text>
+<rect x="660" y="190" width="70" height="60" rx="0" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+<text x="695" y="227" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="700">≈ 10%</text>
+<text x="695" y="276" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="700">វារី</text>
+<path d="M520,294 L520,304 L730,304 L730,294" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="625" y="326" font-size="13.5" text-anchor="middle" fill="#5b21b6" font-weight="700">អគ្គិសនីបឋម ≈ 30%</text>
+<path d="M30,294 L30,304 L520,304 L520,294" fill="none" stroke="#57534e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="275" y="326" font-size="13.5" text-anchor="middle" fill="#44403c" font-weight="700">រោងចក្រកម្ដៅ ≈ 70% (បញ្ចេញ CO₂ ច្រើន)</text>
+<rect x="30" y="352" width="700" height="44" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.4"/>
+<text x="380" y="380" font-size="13.5" text-anchor="middle" fill="#166534" font-weight="700">ថាមពលថ្មី (ព្រះអាទិត្យ ខ្យល់ កម្ដៅក្នុងដី) នៅតិចតួចនៅពេលនោះ តែកំពុងកើនលឿន</text>
+</svg>
