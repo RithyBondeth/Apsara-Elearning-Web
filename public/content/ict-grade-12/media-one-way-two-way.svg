@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-ea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ax-2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="420" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">មេឌាបុរាណ និងអ៊ីនធឺណិត</text>
+<rect x="20" y="70" width="340" height="330" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+<rect x="400" y="70" width="340" height="330" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="190" y="96" font-size="15" text-anchor="middle" fill="#ea580c" font-weight="700">មេឌាបុរាណ៖ ទិសតែមួយ</text>
+<text x="570" y="96" font-size="15" text-anchor="middle" fill="#2563eb" font-weight="700">អ៊ីនធឺណិត៖ ពីរទិស</text>
+<rect x="161.4" y="127.9" width="57.2" height="37.7" rx="3" fill="#ffedd5" stroke="#334155" stroke-width="1.8"/>
+<line x1="190" y1="165.6" x2="190" y2="173.4" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="177" y1="174.7" x2="203" y2="174.7" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/>
+<text x="190" y="196" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="700">ទូរទស្សន៍ វិទ្យុ កាសែត</text>
+<line x1="190" y1="206" x2="70" y2="276" stroke="#ea580c" stroke-width="1.8" marker-end="url(#ax-ea580c)"/>
+<circle cx="70" cy="288" r="5.6000000000000005" fill="#ffffff" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="70" y1="293.6" x2="70" y2="309.6" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="61.2" y1="300" x2="78.8" y2="300" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="70" y1="309.6" x2="62.8" y2="320.8" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="70" y1="309.6" x2="77.2" y2="320.8" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="190" y1="206" x2="130" y2="306" stroke="#ea580c" stroke-width="1.8" marker-end="url(#ax-ea580c)"/>
+<circle cx="130" cy="318" r="5.6000000000000005" fill="#ffffff" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="130" y1="323.6" x2="130" y2="339.6" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="121.2" y1="330" x2="138.8" y2="330" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="130" y1="339.6" x2="122.8" y2="350.8" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="130" y1="339.6" x2="137.2" y2="350.8" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="190" y1="206" x2="190" y2="276" stroke="#ea580c" stroke-width="1.8" marker-end="url(#ax-ea580c)"/>
+<circle cx="190" cy="288" r="5.6000000000000005" fill="#ffffff" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="190" y1="293.6" x2="190" y2="309.6" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="181.2" y1="300" x2="198.8" y2="300" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="190" y1="309.6" x2="182.8" y2="320.8" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="190" y1="309.6" x2="197.2" y2="320.8" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="190" y1="206" x2="250" y2="306" stroke="#ea580c" stroke-width="1.8" marker-end="url(#ax-ea580c)"/>
+<circle cx="250" cy="318" r="5.6000000000000005" fill="#ffffff" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="250" y1="323.6" x2="250" y2="339.6" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="241.2" y1="330" x2="258.8" y2="330" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="250" y1="339.6" x2="242.8" y2="350.8" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="250" y1="339.6" x2="257.2" y2="350.8" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="190" y1="206" x2="310" y2="276" stroke="#ea580c" stroke-width="1.8" marker-end="url(#ax-ea580c)"/>
+<circle cx="310" cy="288" r="5.6000000000000005" fill="#ffffff" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="310" y1="293.6" x2="310" y2="309.6" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="301.2" y1="300" x2="318.8" y2="300" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="310" y1="309.6" x2="302.8" y2="320.8" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="310" y1="309.6" x2="317.2" y2="320.8" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<text x="190" y="380" font-size="12.5" text-anchor="middle" fill="#64748b" font-weight="400">អ្នកផ្សាយម្នាក់ → អ្នកទស្សនាច្រើន</text>
+<line x1="470" y1="150" x2="560" y2="240" stroke="#2563eb" stroke-width="1.6" marker-end="url(#ax-2563eb)" marker-start="url(#ax-2563eb)"/>
+<line x1="620" y1="140" x2="560" y2="240" stroke="#2563eb" stroke-width="1.6" marker-end="url(#ax-2563eb)" marker-start="url(#ax-2563eb)"/>
+<line x1="700" y1="250" x2="560" y2="240" stroke="#2563eb" stroke-width="1.6" marker-end="url(#ax-2563eb)" marker-start="url(#ax-2563eb)"/>
+<line x1="610" y1="350" x2="560" y2="240" stroke="#2563eb" stroke-width="1.6" marker-end="url(#ax-2563eb)" marker-start="url(#ax-2563eb)"/>
+<line x1="470" y1="330" x2="560" y2="240" stroke="#2563eb" stroke-width="1.6" marker-end="url(#ax-2563eb)" marker-start="url(#ax-2563eb)"/>
+<line x1="470" y1="150" x2="620" y2="140" stroke="#2563eb" stroke-width="1.6" marker-end="url(#ax-2563eb)" marker-start="url(#ax-2563eb)"/>
+<line x1="620" y1="140" x2="700" y2="250" stroke="#2563eb" stroke-width="1.6" marker-end="url(#ax-2563eb)" marker-start="url(#ax-2563eb)"/>
+<line x1="700" y1="250" x2="610" y2="350" stroke="#2563eb" stroke-width="1.6" marker-end="url(#ax-2563eb)" marker-start="url(#ax-2563eb)"/>
+<line x1="610" y1="350" x2="470" y2="330" stroke="#2563eb" stroke-width="1.6" marker-end="url(#ax-2563eb)" marker-start="url(#ax-2563eb)"/>
+<line x1="470" y1="330" x2="470" y2="150" stroke="#2563eb" stroke-width="1.6" marker-end="url(#ax-2563eb)" marker-start="url(#ax-2563eb)"/>
+<circle cx="470" cy="150" r="24" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<circle cx="470" cy="138" r="4.2" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<line x1="470" y1="142.2" x2="470" y2="154.2" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="463.4" y1="147" x2="476.6" y2="147" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="470" y1="154.2" x2="464.6" y2="162.6" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="470" y1="154.2" x2="475.4" y2="162.6" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="620" cy="140" r="24" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<circle cx="620" cy="128" r="4.2" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<line x1="620" y1="132.2" x2="620" y2="144.2" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="613.4" y1="137" x2="626.6" y2="137" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="620" y1="144.2" x2="614.6" y2="152.6" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="620" y1="144.2" x2="625.4" y2="152.6" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="700" cy="250" r="24" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<circle cx="700" cy="238" r="4.2" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<line x1="700" y1="242.2" x2="700" y2="254.2" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="693.4" y1="247" x2="706.6" y2="247" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="700" y1="254.2" x2="694.6" y2="262.59999999999997" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="700" y1="254.2" x2="705.4" y2="262.59999999999997" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="610" cy="350" r="24" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<circle cx="610" cy="338" r="4.2" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<line x1="610" y1="342.2" x2="610" y2="354.2" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="603.4" y1="347" x2="616.6" y2="347" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="610" y1="354.2" x2="604.6" y2="362.59999999999997" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="610" y1="354.2" x2="615.4" y2="362.59999999999997" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="470" cy="330" r="24" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<circle cx="470" cy="318" r="4.2" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<line x1="470" y1="322.2" x2="470" y2="334.2" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="463.4" y1="327" x2="476.6" y2="327" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="470" y1="334.2" x2="464.6" y2="342.59999999999997" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="470" y1="334.2" x2="475.4" y2="342.59999999999997" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="560" cy="240" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<circle cx="560" cy="228" r="4.2" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<line x1="560" y1="232.2" x2="560" y2="244.2" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="553.4" y1="237" x2="566.6" y2="237" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="560" y1="244.2" x2="554.6" y2="252.6" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="560" y1="244.2" x2="565.4" y2="252.6" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<text x="570" y="380" font-size="12.5" text-anchor="middle" fill="#64748b" font-weight="400">អ្នកណាក៏បង្កើតមាតិកា Comment និងចែករំលែកបាន</text>
+</svg>

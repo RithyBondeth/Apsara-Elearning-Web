@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="420" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">ប្រភេទសេវាប្រព័ន្ធផ្សព្វផ្សាយសង្គម</text>
+<rect x="20" y="76" width="230.66666666666666" height="118" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M21,108 L21,86 Q21,77 30,77 L240.66666666666666,77 Q249.66666666666666,77 249.66666666666666,86 L249.66666666666666,108 Z" fill="#dbeafe" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="135.33" y="98" font-size="14.5" text-anchor="middle" fill="#2563eb" font-weight="700">ប្លុក</text>
+<text x="135.33" y="128" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">WordPress · Blogger</text>
+<text x="135.33" y="150" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ប្រកាសវែង មានមតិ</text>
+<rect x="264.66666666666663" y="76" width="230.66666666666666" height="118" rx="10" fill="#ffffff" stroke="#475569" stroke-width="1.6"/>
+<path d="M265.66666666666663,108 L265.66666666666663,86 Q265.66666666666663,77 274.66666666666663,77 L485.33333333333326,77 Q494.33333333333326,77 494.33333333333326,86 L494.33333333333326,108 Z" fill="#e2e8f0" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="380" y="98" font-size="14.5" text-anchor="middle" fill="#475569" font-weight="700">មីក្រូប្លុក</text>
+<text x="380" y="128" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">X (Twitter) · Threads</text>
+<text x="380" y="150" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ប្រកាសខ្លីៗ លឿន</text>
+<rect x="509.3333333333333" y="76" width="230.66666666666666" height="118" rx="10" fill="#ffffff" stroke="#0d9488" stroke-width="1.6"/>
+<path d="M510.3333333333333,108 L510.3333333333333,86 Q510.3333333333333,77 519.3333333333333,77 L730,77 Q739,77 739,86 L739,108 Z" fill="#ccfbf1" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="624.67" y="98" font-size="14.5" text-anchor="middle" fill="#0d9488" font-weight="700">វិគី</text>
+<text x="624.67" y="128" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">Wikipedia</text>
+<text x="624.67" y="150" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">មនុស្សច្រើនសរសេររួមគ្នា</text>
+<rect x="142.33333333333331" y="210" width="230.66666666666666" height="118" rx="10" fill="#ffffff" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M143.33333333333331,242 L143.33333333333331,220 Q143.33333333333331,211 152.33333333333331,211 L363,211 Q372,211 372,220 L372,242 Z" fill="#ffedd5" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="257.67" y="232" font-size="14.5" text-anchor="middle" fill="#ea580c" font-weight="700">វេទិកាពិភាក្សា</text>
+<text x="257.67" y="262" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">សំណួរ-ចម្លើយតាមប្រធានបទ</text>
+<text x="257.67" y="284" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">មានអ្នកសម្របសម្រួល</text>
+<rect x="387" y="210" width="230.66666666666666" height="118" rx="10" fill="#ffffff" stroke="#db2777" stroke-width="1.6"/>
+<path d="M388,242 L388,220 Q388,211 397,211 L607.6666666666666,211 Q616.6666666666666,211 616.6666666666666,220 L616.6666666666666,242 Z" fill="#fce7f3" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="502.33" y="232" font-size="14.5" text-anchor="middle" fill="#db2777" font-weight="700">ចែករំលែករូប / វីដេអូ</text>
+<text x="502.33" y="262" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">Instagram · YouTube · TikTok</text>
+<text x="502.33" y="284" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">មាតិកាដែលមើលឃើញ</text>
+<text x="380" y="402" font-size="12.5" text-anchor="middle" fill="#64748b" font-weight="400" font-style="italic">វេទិកាមួយអាចមានលក្ខណៈច្រើនប្រភេទ — ឧ. Facebook មានក្រុម ទំព័រ និងវីដេអូ</text>
+</svg>

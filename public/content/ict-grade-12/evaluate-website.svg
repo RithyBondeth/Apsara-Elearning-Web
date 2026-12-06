@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" height="470" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="470" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">វាយតម្លៃវេបសាយមួយ</text>
+<rect x="262" y="120" width="236" height="250" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+<path d="M263,144 L263,128 Q263,121 270,121 L490,121 Q497,121 497,128 L497,144 Z" fill="#e2e8f0" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="262" y1="144" x2="498" y2="144" stroke="#94a3b8" stroke-width="1" stroke-linecap="round"/>
+<circle cx="274" cy="132" r="3.6" fill="#dc2626" stroke="none" stroke-width="0"/>
+<circle cx="285" cy="132" r="3.6" fill="#ca8a04" stroke="none" stroke-width="0"/>
+<circle cx="296" cy="132" r="3.6" fill="#16a34a" stroke="none" stroke-width="0"/>
+<rect x="312" y="125" width="174" height="14" rx="7" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="320" y="136" font-size="10" text-anchor="start" fill="#64748b" font-weight="400">news.example</text>
+<rect x="278" y="160" width="204" height="18" rx="3" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<line x1="278" y1="200" x2="482" y2="200" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
+<line x1="278" y1="211" x2="482" y2="211" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
+<line x1="278" y1="222" x2="482" y2="222" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
+<line x1="278" y1="233" x2="400.4" y2="233" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
+<rect x="278" y="252" width="90" height="64" rx="4" fill="#dbeafe" stroke="none" stroke-width="1.5"/>
+<line x1="380" y1="258" x2="482" y2="258" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
+<line x1="380" y1="269" x2="482" y2="269" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
+<line x1="380" y1="280" x2="482" y2="280" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
+<line x1="380" y1="291" x2="482" y2="291" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
+<line x1="380" y1="302" x2="441.2" y2="302" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
+<text x="380" y="350" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">ចុះផ្សាយ៖ ?</text>
+<line x1="234" y1="117" x2="262" y2="170" stroke="#2563eb" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+<rect x="20" y="84" width="214" height="66" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="127" y="112.92" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700">១ អ្នកណាជាម្ចាស់?</text>
+<text x="127" y="129.72" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">មើល «អំពីយើង» ទំនាក់ទំនង</text>
+<line x1="234" y1="237" x2="262" y2="250" stroke="#7c3aed" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+<rect x="20" y="204" width="214" height="66" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="127" y="232.92" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="700">២ គោលបំណងអ្វី?</text>
+<text x="127" y="249.72" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">ផ្ដល់ព័ត៌មាន លក់ ឬបញ្ចុះបញ្ចូល?</text>
+<line x1="234" y1="357" x2="262" y2="330" stroke="#0d9488" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+<rect x="20" y="324" width="214" height="66" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.6"/>
+<text x="127" y="352.92" font-size="14" text-anchor="middle" fill="#0d9488" font-weight="700">៣ ប្រភពគួរទុកចិត្តទេ?</text>
+<text x="127" y="369.72" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">ស្ថាប័ន អ្នកជំនាញ ឯកសារយោង</text>
+<line x1="526" y1="117" x2="498" y2="170" stroke="#ea580c" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+<rect x="526" y="84" width="214" height="66" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="633" y="112.92" font-size="14" text-anchor="middle" fill="#ea580c" font-weight="700">៤ កាលបរិច្ឆេទ?</text>
+<text x="633" y="129.72" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">សរសេរ ឬកែចុងក្រោយពេលណា?</text>
+<line x1="526" y1="237" x2="498" y2="250" stroke="#db2777" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+<rect x="526" y="204" width="214" height="66" rx="10" fill="#fce7f3" stroke="#db2777" stroke-width="1.6"/>
+<text x="633" y="232.92" font-size="14" text-anchor="middle" fill="#db2777" font-weight="700">៥ ការពិត ឬមតិ?</text>
+<text x="633" y="249.72" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">មានភស្តុតាង តួលេខទេ?</text>
+<line x1="526" y1="366" x2="498" y2="330" stroke="#16a34a" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+<rect x="526" y="324" width="214" height="84" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="633" y="353.52" font-size="14" text-anchor="middle" fill="#16a34a" font-weight="700">៦ ភាសាច្បាស់ទេ?</text>
+<text x="633" y="370.32" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">ឆ្លើយ អ្នកណា អ្វី ពេលណា</text>
+<text x="633" y="387.12" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">កន្លែងណា ហេតុអ្វី របៀបណា?</text>
+</svg>

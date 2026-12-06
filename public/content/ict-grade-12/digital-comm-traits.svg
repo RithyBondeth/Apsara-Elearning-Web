@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ax-ea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ax-7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ax-dc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ax-16a34a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="ax-ca8a04" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="440" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">លក្ខណៈ ៦ នៃទំនាក់ទំនងឌីជីថល</text>
+<line x1="308.03" y1="212.69" x2="194.85" y2="150.88" stroke="#2563eb" stroke-width="2.2" marker-end="url(#ax-2563eb)"/>
+<line x1="298.38" y1="244.13" x2="247.97" y2="239.27" stroke="#ea580c" stroke-width="2.2" marker-end="url(#ax-ea580c)"/>
+<line x1="302.69" y1="279.32" x2="227.2" y2="306" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#ax-7c3aed)"/>
+<line x1="451.97" y1="212.69" x2="565.15" y2="150.88" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ax-dc2626)"/>
+<line x1="461.62" y1="244.13" x2="512.03" y2="239.27" stroke="#16a34a" stroke-width="2.2" marker-end="url(#ax-16a34a)"/>
+<line x1="457.31" y1="279.32" x2="532.8" y2="306" stroke="#ca8a04" stroke-width="2.2" marker-end="url(#ax-ca8a04)"/>
+<circle cx="380" cy="252" r="76" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<rect x="20" y="84" width="222" height="64" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="131" y="111.92" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700">១ ងាយស្រួល</text>
+<text x="131" y="128.72" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">ជ្រើសពេល និងអ្នកទទួលបាន</text>
+<rect x="20" y="196" width="222" height="64" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="131" y="223.92" font-size="14" text-anchor="middle" fill="#ea580c" font-weight="700">២ លឿនណាស់</text>
+<text x="131" y="240.72" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">ល្អ តែក៏មានហានិភ័យ</text>
+<rect x="20" y="308" width="222" height="64" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="131" y="335.92" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="700">៣ អន្តរកម្មសង្ខេប</text>
+<text x="131" y="352.72" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">គ្មានទឹកមុខ គ្មានកាយវិការ</text>
+<rect x="518" y="84" width="222" height="64" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="629" y="111.92" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="700">៤ ទិន្នន័យងាយរងគ្រោះ</text>
+<text x="629" y="128.72" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">គេចម្លង កែ ផ្សាយបន្តបាន</text>
+<rect x="518" y="196" width="222" height="64" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="629" y="223.92" font-size="14" text-anchor="middle" fill="#16a34a" font-weight="700">៥ ជិតស្និទ្ធបានងាយ</text>
+<text x="629" y="240.72" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">នឹងអ្នកចំណាប់អារម្មណ៍ដូចគ្នា</text>
+<rect x="518" y="308" width="222" height="64" rx="10" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.6"/>
+<text x="629" y="335.92" font-size="14" text-anchor="middle" fill="#ca8a04" font-weight="700">៦ អាចភ្លេចមនុស្សជុំវិញ</text>
+<text x="629" y="352.72" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">ពេលសម្លឹងតែអេក្រង់</text>
+<rect x="355.8" y="208" width="48.400000000000006" height="88" rx="8.8" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+<rect x="362.4" y="219" width="35.2" height="61.60000000000001" rx="0" fill="#dbeafe" stroke="none" stroke-width="1.5"/>
+<circle cx="380" cy="288.3" r="3.5200000000000005" fill="#334155" stroke="#334155" stroke-width="0.5"/>
+<rect x="364" y="228" width="30" height="14" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+<rect x="372" y="248" width="22" height="12" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="1"/>
+</svg>
