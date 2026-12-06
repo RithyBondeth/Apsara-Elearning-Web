@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ax-7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="400" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">The Earth and the Moon</text>
+<text x="380" y="56" font-size="14" text-anchor="middle" fill="#64748b" font-weight="400">not to scale · មិនតាមមាត្រដ្ឋាន</text>
+<circle cx="10" cy="220" r="60" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+<text x="14" y="300" font-size="13" text-anchor="start" fill="#ca8a04" font-weight="700">Sun</text>
+<line x1="60" y1="120" x2="120" y2="120" stroke="#ca8a04" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="60" y1="150" x2="120" y2="150" stroke="#ca8a04" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="60" y1="180" x2="120" y2="180" stroke="#ca8a04" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="60" y1="210" x2="120" y2="210" stroke="#ca8a04" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="60" y1="240" x2="120" y2="240" stroke="#ca8a04" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="60" y1="270" x2="120" y2="270" stroke="#ca8a04" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="60" y1="300" x2="120" y2="300" stroke="#ca8a04" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<path d="M190,220 a170,120 0 1,0 340,0 a170,120 0 1,0 -340,0" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<circle cx="360" cy="220" r="48" fill="#93c5fd" stroke="#2563eb" stroke-width="2"/>
+<path d="M334,194 q16,-10 26,4 q-2,18 -16,22 q-4,16 6,26 q-22,-2 -24,-24 Z" fill="#16a34a" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M370,224 q18,-8 26,8 q-4,20 -18,24 q-12,-12 -8,-32 Z" fill="#16a34a" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="360" y="292" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700">Earth</text>
+<circle cx="530" cy="220" r="13" fill="#d1d5db" stroke="#64748b" stroke-width="1.6"/>
+<text x="530" y="252" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Moon</text>
+<line x1="410" y1="216" x2="515" y2="216" stroke="#1f2937" stroke-width="1.4" marker-end="url(#ax-1f2937)" marker-start="url(#ax-1f2937)"/>
+<text x="462" y="208" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="700">≈ 384,000 km</text>
+<path d="M510,120 Q560,150 536,194" fill="none" stroke="#7c3aed" stroke-width="2" marker-end="url(#ax-7c3aed)"/>
+<rect x="560" y="80" width="180" height="92" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="650" y="104.25" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">Moon facts</text>
+<text x="650" y="121.75" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">orbit: 27.3 days</text>
+<text x="650" y="139.25" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">size: about ¼ of Earth</text>
+<text x="650" y="156.75" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">no air, no water</text>
+<rect x="560" y="290" width="180" height="80" rx="10" fill="#e2e8f0" stroke="#475569" stroke-width="1.6"/>
+<text x="650" y="317" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">It turns once in</text>
+<text x="650" y="334.5" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">the same 27.3 days →</text>
+<text x="650" y="352" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">we always see one side</text>
+</svg>

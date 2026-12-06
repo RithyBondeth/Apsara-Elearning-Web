@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-334155" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="ax-16a34a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="430" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">Six tenses on one timeline</text>
+<text x="380" y="56" font-size="14" text-anchor="middle" fill="#64748b" font-weight="400">tense ទាំង ៦ នៅលើបន្ទាត់ពេលវេលា</text>
+<line x1="60" y1="250" x2="706" y2="250" stroke="#334155" stroke-width="2.2" marker-end="url(#ax-334155)"/>
+<text x="60" y="274" font-size="12" text-anchor="start" fill="#64748b" font-weight="400">past · អតីតកាល</text>
+<text x="700" y="274" font-size="12" text-anchor="end" fill="#64748b" font-weight="400">future · អនាគត</text>
+<line x1="412" y1="204" x2="412" y2="260" stroke="#dc2626" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="412" y="198" font-size="13" text-anchor="middle" fill="#dc2626" font-weight="700">NOW</text>
+<line x1="117" y1="243" x2="131" y2="257" stroke="#7c3aed" stroke-width="3" stroke-linecap="round"/>
+<line x1="117" y1="257" x2="131" y2="243" stroke="#7c3aed" stroke-width="3" stroke-linecap="round"/>
+<text x="124" y="218" font-size="13" text-anchor="middle" fill="#7c3aed" font-weight="700">past simple</text>
+<text x="124" y="234" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">I applied last week.</text>
+<path d="M200.8,214 Q206.8,204.4 212.8,214 Q218.8,223.6 224.8,214 Q230.8,204.4 236.8,214 Q242.8,223.6 248.8,214 Q254.8,204.4 260.8,214 Q266.8,223.6 272.8,214 Q278.8,204.4 284.8,214 Q290.8,223.6 296.8,214 Q302.8,204.4 308.8,214 Q312.4,223.6 316,214" fill="none" stroke="#0891b2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="258.8" y1="208" x2="270.8" y2="220" stroke="#ea580c" stroke-width="3" stroke-linecap="round"/>
+<line x1="258.8" y1="220" x2="270.8" y2="208" stroke="#ea580c" stroke-width="3" stroke-linecap="round"/>
+<text x="258.4" y="186" font-size="13" text-anchor="middle" fill="#0891b2" font-weight="700">past continuous</text>
+<text x="258.4" y="168" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">I was working when he called.</text>
+<line x1="136.8" y1="300" x2="412" y2="300" stroke="#16a34a" stroke-width="3" marker-end="url(#ax-16a34a)"/>
+<text x="271.2" y="322" font-size="13" text-anchor="middle" fill="#16a34a" font-weight="700">present perfect</text>
+<text x="271.2" y="340" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">I have worked here since 2024.</text>
+<path d="M373.6,249.9 Q379.6,240.3 385.6,249.9 Q391.6,259.5 397.6,249.9 Q403.6,240.3 409.6,249.9 Q415.6,259.5 421.6,249.9 Q427.6,240.3 433.6,249.9 Q439.6,259.5 445.6,249.9 Q451.6,240.3 457.6,249.9 Q460.4,259.5 463.2,249.9" fill="none" stroke="#db2777" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="418.4" y="120" font-size="13" text-anchor="middle" fill="#db2777" font-weight="700">present continuous</text>
+<text x="418.4" y="138" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">I am writing a letter now.</text>
+<line x1="418.40000000000003" y1="144" x2="418.40000000000003" y2="238" stroke="#db2777" stroke-width="1" stroke-linecap="round" stroke-dasharray="2 3"/>
+<circle cx="156" cy="384" r="4" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="252" cy="384" r="4" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="348" cy="384" r="4" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="444" cy="384" r="4" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="540" cy="384" r="4" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="636" cy="384" r="4" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<line x1="124" y1="384" x2="668" y2="384" stroke="#2563eb" stroke-width="1" stroke-linecap="round" stroke-dasharray="2 4"/>
+<text x="392.8" y="410" font-size="12.5" text-anchor="middle" fill="#2563eb" font-weight="400">present simple — habits &amp; facts: I go to work every day.</text>
+<line x1="603.4" y1="243" x2="617.4" y2="257" stroke="#ea580c" stroke-width="3" stroke-linecap="round"/>
+<line x1="603.4" y1="257" x2="617.4" y2="243" stroke="#ea580c" stroke-width="3" stroke-linecap="round"/>
+<text x="610.4" y="218" font-size="13" text-anchor="middle" fill="#ea580c" font-weight="700">future (will)</text>
+<text x="610.4" y="234" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">I will start in July.</text>
+</svg>

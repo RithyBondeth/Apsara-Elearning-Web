@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 450" width="760" height="450" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ax-16a34a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="ax-0d9488" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0d9488"/></marker><marker id="ax-ca8a04" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="450" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">Why breast milk is best for the first 6 months</text>
+<line x1="309.44" y1="181.77" x2="230.57" y2="150.23" stroke="#2563eb" stroke-width="2.2" marker-end="url(#ax-2563eb)"/>
+<line x1="450.56" y1="181.77" x2="529.43" y2="150.23" stroke="#16a34a" stroke-width="2.2" marker-end="url(#ax-16a34a)"/>
+<line x1="309.44" y1="238.23" x2="230.57" y2="269.77" stroke="#0d9488" stroke-width="2.2" marker-end="url(#ax-0d9488)"/>
+<line x1="450.56" y1="238.23" x2="529.43" y2="269.77" stroke="#ca8a04" stroke-width="2.2" marker-end="url(#ax-ca8a04)"/>
+<circle cx="380" cy="210" r="70" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+<text x="380" y="206" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">Breast milk</text>
+<text x="380" y="224" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">first 6 months</text>
+<rect x="30" y="84" width="230" height="64" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="145" y="111.58" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700">food and water</text>
+<text x="145" y="129.78" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">everything a baby needs</text>
+<rect x="500" y="84" width="230" height="64" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="615" y="111.58" font-size="14" text-anchor="middle" fill="#16a34a" font-weight="700">protects from disease</text>
+<text x="615" y="129.78" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">the first milk is special</text>
+<rect x="30" y="272" width="230" height="64" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.6"/>
+<text x="145" y="299.58" font-size="14" text-anchor="middle" fill="#0d9488" font-weight="700">always clean</text>
+<text x="145" y="317.78" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">and the right temperature</text>
+<rect x="500" y="272" width="230" height="64" rx="10" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.6"/>
+<text x="615" y="299.58" font-size="14" text-anchor="middle" fill="#ca8a04" font-weight="700">free</text>
+<text x="615" y="317.78" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">saves the family money</text>
+<rect x="130" y="370" width="500" height="52" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="380" y="394" font-size="15" text-anchor="middle" fill="#dc2626" font-weight="700">Dirty water  →  diarrhoea  →  danger for babies</text>
+<text x="380" y="412" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">Bottles and water must be boiled if a baby cannot breastfeed.</text>
+</svg>

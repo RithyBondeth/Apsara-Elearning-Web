@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="400" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">as if / as though: real or unreal?</text>
+<rect x="30" y="70" width="340" height="250" rx="12" fill="#ffffff" stroke="#16a34a" stroke-width="1.8"/>
+<rect x="137.77999999999997" y="79.5" width="124.44000000000003" height="25" rx="12.5" fill="#16a34a" stroke="#16a34a" stroke-width="1.3"/>
+<text x="200" y="96.68" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="700">REAL / POSSIBLE</text>
+<g transform="translate(0,26)">
+<path d="M140,160 q-30,0 -30,-24 q0,-26 30,-24 q10,-24 40,-20 q26,-16 50,4 q30,-4 34,24 q24,6 16,28 q-4,14 -24,12 Z" fill="#64748b" stroke="#334155" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="150" y1="172" x2="142" y2="192" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+<line x1="180" y1="172" x2="172" y2="192" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+<line x1="210" y1="172" x2="202" y2="192" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+<line x1="240" y1="172" x2="232" y2="192" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+</g>
+<text x="200" y="246" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">It looks as if it is</text>
+<text x="200" y="268" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">going to rain.</text>
+<text x="200" y="298" font-size="13" text-anchor="middle" fill="#16a34a" font-weight="400">(probably true)</text>
+<rect x="390" y="70" width="340" height="250" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<rect x="527.16" y="79.5" width="65.68" height="25" rx="12.5" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.3"/>
+<text x="560" y="96.68" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="700">UNREAL</text>
+<circle cx="470" cy="150" r="7.700000000000001" fill="#ffffff" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="470" y1="157.7" x2="470" y2="179.7" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="457.9" y1="166.5" x2="482.1" y2="166.5" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="470" y1="179.7" x2="460.1" y2="195.1" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="470" y1="179.7" x2="479.9" y2="195.1" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="600" cy="150" r="40" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<circle cx="548" cy="182" r="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="530" cy="194" r="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<text x="600" y="146" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">a famous</text>
+<text x="600" y="162" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="400">writer</text>
+<text x="560" y="236" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">He talks as if he were</text>
+<text x="560" y="258" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">a professional writer.</text>
+<text x="560" y="290" font-size="13" text-anchor="middle" fill="#7c3aed" font-weight="400">(but he is a student)</text>
+<rect x="150" y="336" width="460" height="44" rx="10" fill="#ede9fe" stroke="none" stroke-width="1.5"/>
+<text x="380" y="364" font-size="14.5" text-anchor="middle" fill="#7c3aed" font-weight="700">unreal → step back:  is → were ·  has been → had been</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" height="470" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="470" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">Stigma or support?</text>
+<rect x="20" y="64" width="720" height="150" rx="14" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<rect x="57.16" y="75.5" width="65.68" height="25" rx="12.5" fill="#dc2626" stroke="#dc2626" stroke-width="1.3"/>
+<text x="90" y="92.68" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="700">STIGMA</text>
+<rect x="36" y="112" width="160" height="50" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="116" y="132.75" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">"Don’t sit</text>
+<text x="116" y="150.25" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">with him."</text>
+<rect x="208" y="112" width="160" height="50" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="288" y="132.75" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">"She can’t</text>
+<text x="288" y="150.25" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">work here."</text>
+<rect x="380" y="112" width="160" height="50" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="460" y="141.5" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">gossip</text>
+<rect x="552" y="112" width="160" height="50" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="632" y="141.5" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">fear</text>
+<text x="380" y="190" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="700">→ people hide and do not get tested</text>
+<rect x="290" y="222" width="180" height="28" rx="14" fill="#ffffff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="380" y="241" font-size="13" text-anchor="middle" fill="#7c3aed" font-weight="700">↓ choose compassion ↓</text>
+<rect x="20" y="256" width="720" height="150" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<rect x="53.519999999999996" y="267.5" width="72.96000000000001" height="25" rx="12.5" fill="#16a34a" stroke="#16a34a" stroke-width="1.3"/>
+<text x="90" y="284.68" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="700">SUPPORT</text>
+<rect x="36" y="304" width="160" height="50" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="116" y="324.75" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">"You can sit</text>
+<text x="116" y="342.25" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">with us."</text>
+<rect x="208" y="304" width="160" height="50" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="288" y="324.75" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">equal jobs</text>
+<text x="288" y="342.25" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">and school</text>
+<rect x="380" y="304" width="160" height="50" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="460" y="324.75" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">private (confidential)</text>
+<text x="460" y="342.25" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">testing</text>
+<rect x="552" y="304" width="160" height="50" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="632" y="333.5" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">treatment</text>
+<text x="380" y="382" font-size="14" text-anchor="middle" fill="#16a34a" font-weight="700">→ people get tested early and stay healthy</text>
+<circle cx="300" cy="420" r="4.8999999999999995" fill="#ffffff" stroke="#16a34a" stroke-width="1.8"/>
+<line x1="300" y1="424.9" x2="300" y2="438.9" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="292.3" y1="430.5" x2="307.7" y2="430.5" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="300" y1="438.9" x2="293.7" y2="448.7" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="300" y1="438.9" x2="306.3" y2="448.7" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="340" cy="420" r="4.8999999999999995" fill="#ffffff" stroke="#16a34a" stroke-width="1.8"/>
+<line x1="340" y1="424.9" x2="340" y2="438.9" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="332.3" y1="430.5" x2="347.7" y2="430.5" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="340" y1="438.9" x2="333.7" y2="448.7" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="340" y1="438.9" x2="346.3" y2="448.7" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="380" cy="420" r="4.8999999999999995" fill="#ffffff" stroke="#dc2626" stroke-width="1.8"/>
+<line x1="380" y1="424.9" x2="380" y2="438.9" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="372.3" y1="430.5" x2="387.7" y2="430.5" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="380" y1="438.9" x2="373.7" y2="448.7" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="380" y1="438.9" x2="386.3" y2="448.7" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="420" cy="420" r="4.8999999999999995" fill="#ffffff" stroke="#16a34a" stroke-width="1.8"/>
+<line x1="420" y1="424.9" x2="420" y2="438.9" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="412.3" y1="430.5" x2="427.7" y2="430.5" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="420" y1="438.9" x2="413.7" y2="448.7" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="420" y1="438.9" x2="426.3" y2="448.7" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="460" cy="420" r="4.8999999999999995" fill="#ffffff" stroke="#16a34a" stroke-width="1.8"/>
+<line x1="460" y1="424.9" x2="460" y2="438.9" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="452.3" y1="430.5" x2="467.7" y2="430.5" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="460" y1="438.9" x2="453.7" y2="448.7" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="460" y1="438.9" x2="466.3" y2="448.7" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M290,416 Q380,392 470,416" fill="none" stroke="#16a34a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 404" width="760" height="404" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="404" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">Reality and wishes: I wish + past</text>
+<rect x="118.36999999999998" y="71.5" width="113.26000000000005" height="25" rx="12.5" fill="#475569" stroke="#475569" stroke-width="1.3"/>
+<text x="175" y="88.68" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="700">REALITY (now)</text>
+<rect x="559.44" y="71.5" width="51.120000000000005" height="25" rx="12.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.3"/>
+<text x="585" y="88.68" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="700">WISH</text>
+<rect x="20" y="106" width="310" height="60" rx="10" fill="#e2e8f0" stroke="#475569" stroke-width="1.6"/>
+<text x="175" y="141.22" font-size="14.5" text-anchor="middle" fill="#1f2937" font-weight="400">My parents work in the city.</text>
+<rect x="430" y="106" width="310" height="60" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="585" y="141.22" font-size="14.5" text-anchor="middle" fill="#1f2937" font-weight="400">I wish my parents lived at home.</text>
+<line x1="340" y1="136" x2="420" y2="136" stroke="#64748b" stroke-width="2.2" marker-end="url(#ax-64748b)"/>
+<rect x="20" y="182" width="310" height="60" rx="10" fill="#e2e8f0" stroke="#475569" stroke-width="1.6"/>
+<text x="175" y="217.22" font-size="14.5" text-anchor="middle" fill="#1f2937" font-weight="400">I don't have a bicycle.</text>
+<rect x="430" y="182" width="310" height="60" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="585" y="217.22" font-size="14.5" text-anchor="middle" fill="#1f2937" font-weight="400">If only I had a bicycle!</text>
+<line x1="340" y1="212" x2="420" y2="212" stroke="#64748b" stroke-width="2.2" marker-end="url(#ax-64748b)"/>
+<rect x="20" y="258" width="310" height="60" rx="10" fill="#e2e8f0" stroke="#475569" stroke-width="1.6"/>
+<text x="175" y="293.22" font-size="14.5" text-anchor="middle" fill="#1f2937" font-weight="400">The school is far.</text>
+<rect x="430" y="258" width="310" height="60" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="585" y="293.22" font-size="14.5" text-anchor="middle" fill="#1f2937" font-weight="400">I wish the school were nearer.</text>
+<line x1="340" y1="288" x2="420" y2="288" stroke="#64748b" stroke-width="2.2" marker-end="url(#ax-64748b)"/>
+<rect x="140" y="342" width="480" height="40" rx="10" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.4"/>
+<text x="380" y="368" font-size="14" text-anchor="middle" fill="#92400e" font-weight="700">present reality  →  past tense after wish / if only</text>
+</svg>

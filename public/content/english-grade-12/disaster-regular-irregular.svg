@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 314" width="760" height="314" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="314" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">Regular and irregular natural disasters</text>
+<rect x="20" y="80" width="348" height="204" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<path d="M21,124 L21,92 Q21,81 32,81 L356,81 Q367,81 367,92 L367,124 Z" fill="#dbeafe" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="194" y="102" font-size="16" text-anchor="middle" fill="#2563eb" font-weight="700">REGULAR</text>
+<text x="194" y="118" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">ទៀងទាត់ — we know when they come</text>
+<circle cx="42" cy="155" r="4" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="58" y="160" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">seasonal river floods</text>
+<circle cx="42" cy="201" r="4" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="58" y="199" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">people can plan ahead:</text>
+<text x="58" y="215" font-size="12" text-anchor="start" fill="#64748b" font-weight="400">canals, irrigation, stilt houses</text>
+<circle cx="42" cy="247" r="4" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="58" y="245" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">plant after the flood —</text>
+<text x="58" y="261" font-size="12" text-anchor="start" fill="#64748b" font-weight="400">the water brings rich soil</text>
+<rect x="392" y="80" width="348" height="204" rx="12" fill="#ffffff" stroke="#dc2626" stroke-width="1.8"/>
+<path d="M393,124 L393,92 Q393,81 404,81 L728,81 Q739,81 739,92 L739,124 Z" fill="#fee2e2" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="566" y="102" font-size="16" text-anchor="middle" fill="#dc2626" font-weight="700">IRREGULAR</text>
+<text x="566" y="118" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">មិនទៀង — sudden and powerful</text>
+<circle cx="414" cy="155" r="4" fill="#dc2626" stroke="#dc2626" stroke-width="1"/>
+<text x="430" y="160" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">cyclones, earthquakes, flash floods</text>
+<circle cx="414" cy="201" r="4" fill="#dc2626" stroke="#dc2626" stroke-width="1"/>
+<text x="430" y="199" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">hard to control:</text>
+<text x="430" y="215" font-size="12" text-anchor="start" fill="#64748b" font-weight="400">warning systems, shelters</text>
+<circle cx="414" cy="247" r="4" fill="#dc2626" stroke="#dc2626" stroke-width="1"/>
+<text x="430" y="245" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">emergency aid —</text>
+<text x="430" y="261" font-size="12" text-anchor="start" fill="#64748b" font-weight="400">food, water, medicine</text>
+<path d="M305,100 Q308.75,96 312.5,100 T320,100 T327.5,100 T335,100" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M305,108 Q308.75,104 312.5,108 T320,108 T327.5,108 T335,108" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M690,92 l-10,16 h9 l-7,16 l16,-20 h-9 l8,-12 Z" fill="#ca8a04" stroke="#ca8a04" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
