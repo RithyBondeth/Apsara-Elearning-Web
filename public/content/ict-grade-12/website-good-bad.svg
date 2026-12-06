@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" width="760" height="500" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="500" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">វេបសាយរចនាមិនល្អ និងរចនាល្អ</text>
+<rect x="167.23" y="57.5" width="55.54" height="25" rx="12.5" fill="#dc2626" stroke="#dc2626" stroke-width="1.3"/>
+<text x="195" y="74.68" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="700">មិនល្អ</text>
+<rect x="545.615" y="57.5" width="38.769999999999996" height="25" rx="12.5" fill="#16a34a" stroke="#16a34a" stroke-width="1.3"/>
+<text x="565" y="74.68" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="700">ល្អ</text>
+<rect x="25" y="92" width="340" height="300" rx="8" fill="#fdf4ff" stroke="#94a3b8" stroke-width="1.6"/>
+<path d="M26,116 L26,100 Q26,93 33,93 L357,93 Q364,93 364,100 L364,116 Z" fill="#e2e8f0" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="25" y1="116" x2="365" y2="116" stroke="#94a3b8" stroke-width="1" stroke-linecap="round"/>
+<circle cx="37" cy="104" r="3.6" fill="#dc2626" stroke="none" stroke-width="0"/>
+<circle cx="48" cy="104" r="3.6" fill="#ca8a04" stroke="none" stroke-width="0"/>
+<circle cx="59" cy="104" r="3.6" fill="#16a34a" stroke="none" stroke-width="0"/>
+<rect x="75" y="97" width="278" height="14" rx="7" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="83" y="108" font-size="10" text-anchor="start" fill="#64748b" font-weight="400">bad-shop.example</text>
+<rect x="26" y="117" width="338" height="40" rx="0" fill="#d946ef" stroke="none" stroke-width="1.5"/>
+<text x="43" y="144" font-size="15" text-anchor="start" fill="#84cc16" font-weight="700">ហាងកុំព្យូទ័រ</text>
+<text x="349" y="144" font-size="14" text-anchor="end" fill="#facc15" font-weight="700">NEW!!!</text>
+<line x1="39" y1="176" x2="351" y2="176" stroke="#f0abfc" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="39" y1="185" x2="351" y2="185" stroke="#f0abfc" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="39" y1="194" x2="351" y2="194" stroke="#f0abfc" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="39" y1="203" x2="351" y2="203" stroke="#f0abfc" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="39" y1="212" x2="351" y2="212" stroke="#f0abfc" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="39" y1="221" x2="351" y2="221" stroke="#f0abfc" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="39" y1="230" x2="351" y2="230" stroke="#f0abfc" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="39" y1="239" x2="351" y2="239" stroke="#f0abfc" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="39" y1="248" x2="226.2" y2="248" stroke="#f0abfc" stroke-width="2.6" stroke-linecap="round"/>
+<rect x="43" y="262" width="70" height="46" rx="0" fill="#facc15" stroke="#dc2626" stroke-width="2"/>
+<text x="78" y="291" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="700">SALE</text>
+<rect x="135" y="268" width="90" height="34" rx="4" fill="#22d3ee" stroke="none" stroke-width="1.5"/>
+<rect x="245" y="260" width="100" height="50" rx="4" fill="#fb7185" stroke="none" stroke-width="1.5"/>
+<line x1="39" y1="328" x2="351" y2="328" stroke="#f0abfc" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="39" y1="337" x2="351" y2="337" stroke="#f0abfc" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="39" y1="346" x2="351" y2="346" stroke="#f0abfc" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="39" y1="355" x2="351" y2="355" stroke="#f0abfc" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="39" y1="364" x2="226.2" y2="364" stroke="#f0abfc" stroke-width="2.6" stroke-linecap="round"/>
+<text x="325" y="262" font-size="18" text-anchor="middle" fill="#f59e0b" font-weight="400">★</text>
+<text x="121" y="318" font-size="18" text-anchor="middle" fill="#f59e0b" font-weight="400">★</text>
+<rect x="395" y="92" width="340" height="300" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+<path d="M396,116 L396,100 Q396,93 403,93 L727,93 Q734,93 734,100 L734,116 Z" fill="#e2e8f0" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="395" y1="116" x2="735" y2="116" stroke="#94a3b8" stroke-width="1" stroke-linecap="round"/>
+<circle cx="407" cy="104" r="3.6" fill="#dc2626" stroke="none" stroke-width="0"/>
+<circle cx="418" cy="104" r="3.6" fill="#ca8a04" stroke="none" stroke-width="0"/>
+<circle cx="429" cy="104" r="3.6" fill="#16a34a" stroke="none" stroke-width="0"/>
+<rect x="445" y="97" width="278" height="14" rx="7" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="453" y="108" font-size="10" text-anchor="start" fill="#64748b" font-weight="400">shop.example</text>
+<circle cx="419" cy="136" r="10" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="435" y="141" font-size="13" text-anchor="start" fill="#1f2937" font-weight="700">ហាងកុំព្យូទ័រ</text>
+<text x="577" y="140" font-size="10.5" text-anchor="middle" fill="#64748b" font-weight="400">ទំព័រដើម</text>
+<text x="633" y="140" font-size="10.5" text-anchor="middle" fill="#64748b" font-weight="400">ផលិតផល</text>
+<text x="689" y="140" font-size="10.5" text-anchor="middle" fill="#64748b" font-weight="400">ទំនាក់ទំនង</text>
+<line x1="395" y1="156" x2="735" y2="156" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round"/>
+<rect x="411" y="170" width="308" height="26" rx="13" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="427" y="188" font-size="11" text-anchor="start" fill="#64748b" font-weight="400">ស្វែងរក…</text>
+<text x="415" y="232" font-size="16" text-anchor="start" fill="#1f2937" font-weight="700">កុំព្យូទ័រយួរដៃសម្រាប់សិស្ស</text>
+<line x1="415" y1="252" x2="585" y2="252" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
+<line x1="415" y1="262" x2="585" y2="262" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
+<line x1="415" y1="272" x2="517" y2="272" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
+<rect x="637.8" y="239" width="50.4" height="33.599999999999994" rx="2" fill="#dbeafe" stroke="#334155" stroke-width="1.8"/>
+<path d="M628,272.6 L698,272.6 L692.4,281 L633.6,281 Z" fill="#e2e8f0" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="415" y="292" width="120" height="32" rx="16" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<text x="475" y="313" font-size="12.5" text-anchor="middle" fill="#ffffff" font-weight="700">មើលផលិតផល</text>
+<rect x="396" y="348" width="338" height="43" rx="6" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+<text x="565" y="374" font-size="11.5" text-anchor="middle" fill="#64748b" font-weight="400">ទំនាក់ទំនង · អាសយដ្ឋាន · ម៉ោងបើក</text>
+<line x1="42" y1="413" x2="52" y2="423" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<line x1="42" y1="423" x2="52" y2="413" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<text x="61" y="423" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">អក្សរច្រើនពេក ពណ៌ប្រជែងគ្នា</text>
+<line x1="42" y1="437" x2="52" y2="447" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<line x1="42" y1="447" x2="52" y2="437" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<text x="61" y="447" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">គ្មានម៉ឺនុយ គ្មានការស្វែងរក</text>
+<line x1="42" y1="461" x2="52" y2="471" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<line x1="42" y1="471" x2="52" y2="461" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<text x="61" y="471" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ចលនា និងស្លាកលោតច្រើន</text>
+<path d="M411,418 L415.2,422.2 L423,413.2" fill="none" stroke="#16a34a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="431" y="423" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ម៉ឺនុយ និងរូបសញ្ញាច្បាស់ខាងលើ</text>
+<path d="M411,442 L415.2,446.2 L423,437.2" fill="none" stroke="#16a34a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="431" y="447" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ចំណងជើងធំ ប៊ូតុងសកម្មភាពមួយ</text>
+<path d="M411,466 L415.2,470.2 L423,461.2" fill="none" stroke="#16a34a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="431" y="471" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ព័ត៌មានទំនាក់ទំនងនៅបាតទំព័រ</text>
+</svg>

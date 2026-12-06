@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="420" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">ដំណាក់កាលបង្កើតប្លុក</text>
+<path d="M20.0,70.0 L254.0,70.0 L272.0,97.0 L254.0,124.0 L20.0,124.0 Z" fill="#2563eb" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="140" y="103" font-size="16" text-anchor="middle" fill="#ffffff" font-weight="700">១ គ្រោង</text>
+<rect x="28" y="140" width="224" height="250" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<circle cx="46" cy="172" r="4" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="58" y="177" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">គោលបំណង និងអ្នកអាន</text>
+<circle cx="46" cy="218" r="4" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="58" y="223" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ប្រធានបទ ពាក្យគន្លឹះ</text>
+<circle cx="46" cy="264" r="4" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="58" y="269" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ចំណងជើងទាក់ទាញ</text>
+<circle cx="46" cy="310" r="4" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="58" y="315" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">កាលវិភាគប្រកាស</text>
+<circle cx="46" cy="356" r="4" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="58" y="361" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ការកំណត់ភាពឯកជន</text>
+<path d="M260.0,70.0 L494.0,70.0 L512.0,97.0 L494.0,124.0 L260.0,124.0 L278.0,97.0 Z" fill="#7c3aed" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="380" y="103" font-size="16" text-anchor="middle" fill="#ffffff" font-weight="700">២ បង្កើត</text>
+<rect x="268" y="140" width="224" height="250" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<circle cx="286" cy="172" r="4" fill="#7c3aed" stroke="#7c3aed" stroke-width="1"/>
+<text x="298" y="177" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">សរសេររឿងឱ្យរស់រវើក</text>
+<circle cx="286" cy="218" r="4" fill="#7c3aed" stroke="#7c3aed" stroke-width="1"/>
+<text x="298" y="223" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ធ្វើឱ្យងាយអាន</text>
+<circle cx="286" cy="264" r="4" fill="#7c3aed" stroke="#7c3aed" stroke-width="1"/>
+<text x="298" y="269" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ចំណងជើងរង បញ្ជីចំណុច</text>
+<circle cx="286" cy="310" r="4" fill="#7c3aed" stroke="#7c3aed" stroke-width="1"/>
+<text x="298" y="315" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">បញ្ចូលរូប វីដេអូ សំឡេង</text>
+<circle cx="286" cy="356" r="4" fill="#7c3aed" stroke="#7c3aed" stroke-width="1"/>
+<text x="298" y="361" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ពិនិត្យអក្ខរាវិរុទ្ធ</text>
+<path d="M500.0,70.0 L722.0,70.0 L740.0,97.0 L722.0,124.0 L500.0,124.0 L518.0,97.0 Z" fill="#16a34a" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="620" y="103" font-size="16" text-anchor="middle" fill="#ffffff" font-weight="700">៣ ផ្សព្វផ្សាយ</text>
+<rect x="508" y="140" width="224" height="250" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.4"/>
+<circle cx="526" cy="172" r="4" fill="#16a34a" stroke="#16a34a" stroke-width="1"/>
+<text x="538" y="177" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ជ្រើសអាជ្ញាប័ណ្ណ CC</text>
+<circle cx="526" cy="218" r="4" fill="#16a34a" stroke="#16a34a" stroke-width="1"/>
+<text x="538" y="223" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ចូលបណ្ដាញប្លុក</text>
+<circle cx="526" cy="264" r="4" fill="#16a34a" stroke="#16a34a" stroke-width="1"/>
+<text x="538" y="269" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ចែករំលែកលើបណ្ដាញសង្គម</text>
+<circle cx="526" cy="310" r="4" fill="#16a34a" stroke="#16a34a" stroke-width="1"/>
+<text x="538" y="315" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ឆ្លើយតបមតិអ្នកអាន</text>
+<circle cx="526" cy="356" r="4" fill="#16a34a" stroke="#16a34a" stroke-width="1"/>
+<text x="538" y="361" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ប្រកាសជាប្រចាំ</text>
+</svg>

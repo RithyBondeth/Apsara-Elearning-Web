@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ax-16a34a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="420" fill="#fbfaf5"/>
+<text x="380" y="32" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">តួនាទីក្នុងគម្រោងអភិវឌ្ឍកម្មវិធី</text>
+<rect x="200" y="66" width="360" height="62" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="380" y="92.75" font-size="14.5" text-anchor="middle" fill="#ea580c" font-weight="700">អ្នកគ្រប់គ្រងគម្រោង (project manager)</text>
+<text x="380" y="110.25" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">គ្រប់គ្រងកាលវិភាគ ថវិកា និងក្រុម</text>
+<line x1="276" y1="128" x2="276" y2="210" stroke="#ea580c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="472" y1="128" x2="472" y2="210" stroke="#ea580c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<circle cx="90" cy="154" r="7.700000000000001" fill="#ffffff" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="90" y1="161.7" x2="90" y2="183.7" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="77.9" y1="170.5" x2="102.1" y2="170.5" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="90" y1="183.7" x2="80.1" y2="199.1" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="90" y1="183.7" x2="99.9" y2="199.1" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="20" y="214" width="140" height="76" rx="10" fill="#e2e8f0" stroke="#475569" stroke-width="1.6"/>
+<text x="90" y="247.75" font-size="14" text-anchor="middle" fill="#475569" font-weight="700">អតិថិជន</text>
+<text x="90" y="265.25" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">មានតម្រូវការ</text>
+<rect x="196" y="214" width="160" height="76" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.6"/>
+<text x="276" y="239" font-size="14" text-anchor="middle" fill="#0d9488" font-weight="700">អ្នកវិភាគកម្មវិធី</text>
+<text x="276" y="256.5" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">ស្ដាប់តម្រូវការ</text>
+<text x="276" y="274" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">សរសេរការណែនាំលម្អិត</text>
+<rect x="392" y="214" width="160" height="76" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="472" y="239" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="700">អ្នកអភិវឌ្ឍកម្មវិធី</text>
+<text x="472" y="256.5" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">សរសេរកូដ</text>
+<text x="472" y="274" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">តេស្ត និងកែកំហុស</text>
+<rect x="588" y="214" width="152" height="76" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="664" y="247.75" font-size="14" text-anchor="middle" fill="#16a34a" font-weight="700">កម្មវិធីរួចរាល់</text>
+<text x="664" y="265.25" font-size="12.5" text-anchor="middle" fill="#1f2937" font-weight="400">ដំណើរការត្រឹមត្រូវ</text>
+<line x1="163" y1="252" x2="193" y2="252" stroke="#64748b" stroke-width="2.2" marker-end="url(#ax-64748b)"/>
+<text x="178" y="244" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">តម្រូវការ</text>
+<line x1="359" y1="252" x2="389" y2="252" stroke="#64748b" stroke-width="2.2" marker-end="url(#ax-64748b)"/>
+<text x="374" y="244" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">spec</text>
+<line x1="555" y1="252" x2="585" y2="252" stroke="#64748b" stroke-width="2.2" marker-end="url(#ax-64748b)"/>
+<text x="570" y="244" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">កូដ</text>
+<rect x="642" y="151" width="44" height="29" rx="3" fill="#dcfce7" stroke="#334155" stroke-width="1.8"/>
+<line x1="664" y1="180" x2="664" y2="186" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="654" y1="187" x2="674" y2="187" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M657,164 L661.9,168.9 L671,158.4" fill="none" stroke="#16a34a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M664,294 Q380,400 90,296" fill="none" stroke="#16a34a" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#ax-16a34a)"/>
+<text x="380" y="384" font-size="12.5" text-anchor="middle" fill="#16a34a" font-weight="700">ប្រគល់ឱ្យអតិថិជនប្រើ ហើយទទួលមតិកែលម្អ</text>
+</svg>
