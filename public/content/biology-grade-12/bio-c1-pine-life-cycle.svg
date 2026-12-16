@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 580" width="920" height="580" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="920" height="580" fill="#fbfaf5"/>
+<text x="460" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">វដ្តជីវិតស្រល់ (ស៊ីមណូស្ពែម)</text>
+<line x1="567.09" y1="138.94" x2="595.28" y2="147.61" stroke="#64748b" stroke-width="2.2" marker-end="url(#ax-64748b)"/>
+<line x1="716.45" y1="219.97" x2="748.14" y2="308.64" stroke="#64748b" stroke-width="2.2" marker-end="url(#ax-64748b)"/>
+<line x1="716.97" y1="384.31" x2="639.77" y2="446.14" stroke="#64748b" stroke-width="2.2" marker-end="url(#ax-64748b)"/>
+<line x1="476.5" y1="482.39" x2="443.5" y2="482.39" stroke="#64748b" stroke-width="2.2" marker-end="url(#ax-64748b)"/>
+<line x1="280.23" y1="446.14" x2="203.03" y2="384.31" stroke="#64748b" stroke-width="2.2" marker-end="url(#ax-64748b)"/>
+<line x1="171.86" y1="308.64" x2="203.55" y2="219.97" stroke="#64748b" stroke-width="2.2" marker-end="url(#ax-64748b)"/>
+<line x1="324.72" y1="147.61" x2="352.91" y2="138.94" stroke="#64748b" stroke-width="2.2" marker-end="url(#ax-64748b)"/>
+<rect x="352" y="76" width="216" height="60" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
+<text x="460" y="102" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ដើមស្រល់ពេញវ័យ</text>
+<text x="460" y="123" font-size="13" text-anchor="middle" fill="#15803d" font-weight="600">ស្ព័រភីត 2n</text>
+<rect x="594.37" y="150.55" width="216" height="60" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
+<text x="702.37" y="176.55" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">កោនឈ្មោល និងកោនញី</text>
+<text x="702.37" y="197.55" font-size="13" text-anchor="middle" fill="#15803d" font-weight="600">លើដើមតែមួយ 2n</text>
+<rect x="654.23" y="318.06" width="216" height="60" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text x="762.23" y="344.06" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">មីក្រូស្ព័រ និងមេហ្គាស្ព័រ</text>
+<text x="762.23" y="365.06" font-size="13" text-anchor="middle" fill="#b45309" font-weight="600">ស្ព័រ n</text>
+<rect x="486.5" y="452.39" width="216" height="60" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text x="594.5" y="478.39" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">គ្រាប់លំអង និងអូអូស្វ៊ែ</text>
+<text x="594.5" y="499.39" font-size="13" text-anchor="middle" fill="#b45309" font-weight="600">កាម៉េតូភីត n</text>
+<rect x="217.5" y="452.39" width="216" height="60" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
+<text x="325.5" y="478.39" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ស៊ីកូត</text>
+<text x="325.5" y="499.39" font-size="13" text-anchor="middle" fill="#15803d" font-weight="600">ក្នុងអូវុល 2n</text>
+<rect x="49.77" y="318.06" width="216" height="60" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
+<text x="157.77" y="344.06" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">គ្រាប់ (មានអំប្រីយ៉ុង)</text>
+<text x="157.77" y="365.06" font-size="13" text-anchor="middle" fill="#15803d" font-weight="600">នៅលើស្រកាកោន 2n</text>
+<rect x="109.63" y="150.55" width="216" height="60" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
+<text x="217.63" y="176.55" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">កូនស្រល់</text>
+<text x="217.63" y="197.55" font-size="13" text-anchor="middle" fill="#15803d" font-weight="600">2n</text>
+<text x="686.78" y="275.94" font-size="13" text-anchor="middle" fill="#dc2626" font-weight="700">មេយ៉ូស</text>
+<text x="460" y="441.39" font-size="13" text-anchor="middle" fill="#dc2626" font-weight="700">ដំណើរលំអង + បង្កកំណើត</text>
+<text x="233.22" y="275.94" font-size="13" text-anchor="middle" fill="#dc2626" font-weight="700">ដុះពន្លក</text>
+<rect x="24" y="540" width="18" height="18" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="50" y="554" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ជំនាន់ 2n (ស្ព័រភីត)</text>
+<rect x="214" y="540" width="18" height="18" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="240" y="554" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ជំនាន់ n (កាម៉េតូភីត)</text>
+</svg>
