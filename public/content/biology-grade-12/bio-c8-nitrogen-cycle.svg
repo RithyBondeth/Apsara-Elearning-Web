@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 590" width="1000" height="590" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-16a34a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="ax-ca8a04" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="ax-334155" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="ax-dc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ax-2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="1000" height="590" fill="#fbfaf5"/>
+<text x="500" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">វដ្តអាសូត</text>
+<rect x="335" y="55" width="330" height="50" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="500" y="85.76" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">N₂ ក្នុងបរិយាកាស (78%)</text>
+<rect x="460" y="275" width="200" height="50" rx="10" fill="#fef3c7" stroke="#a16207" stroke-width="1.6"/>
+<text x="560" y="297" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">សាកសព លាមក</text>
+<text x="560" y="315" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">ទឹកនោម (ប្រូតេអ៊ីន)</text>
+<rect x="65" y="275" width="210" height="50" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="170" y="297" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">អាម៉ូញ៉ាក់</text>
+<text x="170" y="315" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">NH₃ / NH₄⁺</text>
+<rect x="75" y="455" width="190" height="50" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="170" y="477" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">នីទ្រីត</text>
+<text x="170" y="495" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">NO₂⁻</text>
+<rect x="405" y="455" width="190" height="50" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="500" y="477" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">នីត្រាត</text>
+<text x="500" y="495" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">NO₃⁻</text>
+<rect x="715" y="375" width="170" height="50" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
+<text x="800" y="397" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">រុក្ខជាតិ</text>
+<text x="800" y="415" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">ប្រូតេអ៊ីន ADN</text>
+<rect x="715" y="205" width="170" height="50" rx="10" fill="#ffedd5" stroke="#c2410c" stroke-width="1.6"/>
+<text x="800" y="227" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">សត្វ</text>
+<text x="800" y="245" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">ប្រូតេអ៊ីន ADN</text>
+<line x1="360" y1="108" x2="212" y2="272" stroke="#16a34a" stroke-width="2.6" marker-end="url(#ax-16a34a)"/>
+<text x="262" y="170" font-size="13" text-anchor="end" fill="#16a34a" font-weight="700">ការភ្ជាប់អាសូត</text>
+<text x="262" y="188" font-size="12" text-anchor="end" fill="#16a34a" font-weight="400">(បាក់តេរី កំពកឫស)</text>
+<line x1="400" y1="108" x2="444" y2="452" stroke="#ca8a04" stroke-width="2.2" stroke-dasharray="7 4" marker-end="url(#ax-ca8a04)"/>
+<path d="M432,170 l-12,18 h10 l-10,20" fill="none" stroke="#ca8a04" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="438" y="232" font-size="13" text-anchor="start" fill="#a16207" font-weight="700">ផ្លេកបន្ទោរ</text>
+<text x="438" y="250" font-size="12" text-anchor="start" fill="#a16207" font-weight="400">+ ភ្លៀង</text>
+<line x1="457" y1="300" x2="278" y2="300" stroke="#334155" stroke-width="2.2" marker-end="url(#ax-334155)"/>
+<text x="368" y="290" font-size="12" text-anchor="middle" fill="#334155" font-weight="700">អ្នកបំបែក</text>
+<line x1="170" y1="328" x2="170" y2="452" stroke="#334155" stroke-width="2.2" marker-end="url(#ax-334155)"/>
+<text x="180" y="392" font-size="12" text-anchor="start" fill="#334155" font-weight="700">បាក់តេរីនីទ្រីតកម្ម</text>
+<line x1="268" y1="480" x2="402" y2="480" stroke="#334155" stroke-width="2.2" marker-end="url(#ax-334155)"/>
+<text x="335" y="470" font-size="12" text-anchor="middle" fill="#334155" font-weight="400">បាក់តេរី</text>
+<line x1="598" y1="466" x2="713" y2="418" stroke="#16a34a" stroke-width="2.4" marker-end="url(#ax-16a34a)"/>
+<text x="668" y="470" font-size="12" text-anchor="start" fill="#16a34a" font-weight="700">ស្រូបតាមឫស</text>
+<line x1="800" y1="374" x2="800" y2="258" stroke="#334155" stroke-width="2.2" marker-end="url(#ax-334155)"/>
+<text x="810" y="320" font-size="12" text-anchor="start" fill="#334155" font-weight="700">ការស៊ី</text>
+<line x1="713" y1="245" x2="640" y2="274" stroke="#334155" stroke-width="2" marker-end="url(#ax-334155)"/>
+<line x1="713" y1="392" x2="662" y2="322" stroke="#334155" stroke-width="2" marker-end="url(#ax-334155)"/>
+<text x="650" y="360" font-size="12" text-anchor="end" fill="#334155" font-weight="400">ងាប់</text>
+<path d="M596,505 C1060,560 1060,40 668,78" fill="none" stroke="#dc2626" stroke-width="2.4" marker-end="url(#ax-dc2626)"/>
+<text x="985" y="560" font-size="12" text-anchor="end" fill="#dc2626" font-weight="700">បាក់តេរីបំប្លែងនីត្រាត → N₂</text>
+<line x1="470" y1="506" x2="470" y2="548" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#ax-2563eb)"/>
+<text x="462" y="562" font-size="12" text-anchor="end" fill="#2563eb" font-weight="400">ទឹកភ្លៀងលាងទៅទន្លេ</text>
+</svg>

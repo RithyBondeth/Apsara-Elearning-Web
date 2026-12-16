@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="1000" height="380" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-16a34a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="ax-dc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="1000" height="380" fill="#fbfaf5"/>
+<text x="500" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">កត្តាបួនដែលប្ដូរទំហំពពួក</text>
+<ellipse cx="500" cy="210" rx="150" ry="92" fill="#f0fdf4" stroke="#16a34a" stroke-width="2.4"/>
+<text x="500" y="204" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="700">ពពួក (N)</text>
+<text x="500" y="232" font-size="14" text-anchor="middle" fill="#64748b" font-weight="400">ΔN = ចូល − ចេញ</text>
+<rect x="50" y="94" width="180" height="52" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8"/>
+<text x="140" y="126" font-size="16" text-anchor="middle" fill="#16a34a" font-weight="700">+ កំណើត</text>
+<line x1="232" y1="120" x2="360" y2="170" stroke="#16a34a" stroke-width="3" marker-end="url(#ax-16a34a)"/>
+<rect x="50" y="274" width="180" height="52" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8"/>
+<text x="140" y="306" font-size="16" text-anchor="middle" fill="#16a34a" font-weight="700">+ ចំណូលស្រុក</text>
+<line x1="232" y1="300" x2="360" y2="250" stroke="#16a34a" stroke-width="3" marker-end="url(#ax-16a34a)"/>
+<rect x="770" y="94" width="180" height="52" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="1.8"/>
+<text x="860" y="126" font-size="16" text-anchor="middle" fill="#dc2626" font-weight="700">− ការងាប់</text>
+<line x1="640" y1="170" x2="768" y2="120" stroke="#dc2626" stroke-width="3" marker-end="url(#ax-dc2626)"/>
+<rect x="770" y="274" width="180" height="52" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="1.8"/>
+<text x="860" y="306" font-size="16" text-anchor="middle" fill="#dc2626" font-weight="700">− ចំណាកស្រុក</text>
+<line x1="640" y1="250" x2="768" y2="300" stroke="#dc2626" stroke-width="3" marker-end="url(#ax-dc2626)"/>
+<text x="500" y="360" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">កំណើត + ចំណូលស្រុក &gt; ការងាប់ + ចំណាកស្រុក ⇒ ពពួកកើន</text>
+</svg>

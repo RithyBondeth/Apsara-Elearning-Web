@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 600" width="880" height="600" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-1d4ed8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="880" height="600" fill="#fbfaf5"/>
+<text x="440" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ការបង្កកំណើតទ្វេក្នុងអូវុល</text>
+<ellipse cx="320" cy="262" rx="170" ry="200" fill="#fdf4ff" stroke="#a21caf" stroke-width="2.2"/>
+<rect x="311" y="450" width="18" height="20" rx="0" fill="#fbfaf5" stroke="none" stroke-width="1.5"/>
+<ellipse cx="320" cy="250" rx="92" ry="152" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<circle cx="298" cy="124" r="15" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+<circle cx="298" cy="124" r="4.5" fill="#7c3aed" stroke="#7c3aed" stroke-width="0.5"/>
+<circle cx="342" cy="124" r="15" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+<circle cx="342" cy="124" r="4.5" fill="#7c3aed" stroke="#7c3aed" stroke-width="0.5"/>
+<circle cx="320" cy="152" r="15" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+<circle cx="320" cy="152" r="4.5" fill="#7c3aed" stroke="#7c3aed" stroke-width="0.5"/>
+<circle cx="306" cy="240" r="9" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<circle cx="334" cy="240" r="9" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<ellipse cx="282" cy="370" rx="16" ry="22" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+<ellipse cx="358" cy="370" rx="16" ry="22" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+<circle cx="320" cy="350" r="22" fill="#fff1f2" stroke="#be123c" stroke-width="1.8"/>
+<circle cx="320" cy="346" r="6" fill="#be123c" stroke="#be123c" stroke-width="0.5"/>
+<path d="M70,84 C60,300 110,520 320,512 C326,500 320,470 320,400" fill="none" stroke="#ca8a04" stroke-width="17" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M70,84 C60,300 110,520 320,512 C326,500 320,470 320,400" fill="none" stroke="#fef9c3" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="324" cy="404" rx="4" ry="7" fill="#1d4ed8" stroke="none" stroke-width="1.4"/>
+<ellipse cx="316" cy="414" rx="4" ry="7" fill="#1d4ed8" stroke="none" stroke-width="1.4"/>
+<line x1="314" y1="400" x2="308" y2="376" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#ax-1d4ed8)"/>
+<path d="M328,400 Q390,330 326,256" fill="none" stroke="#1d4ed8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="334" y1="266" x2="326" y2="254" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#ax-1d4ed8)"/>
+<text x="60" y="70" font-size="14" text-anchor="start" fill="#a16207" font-weight="700">បំពង់លំអង (មកពីស្ទិចម៉ាត)</text>
+<circle cx="440" cy="120" r="2.6" fill="#64748b"/>
+<polyline points="440,120 546,92 560,92" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="566" y="97.04" font-size="14" text-anchor="start" fill="#a21caf" font-weight="700">អូវុល</text>
+<circle cx="356" cy="124" r="2.6" fill="#64748b"/>
+<polyline points="356,124 546,128 560,128" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="566" y="133.04" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">កោសិកាអង់ទីប៉ូត (៣)</text>
+<circle cx="409" cy="210" r="2.6" fill="#64748b"/>
+<polyline points="409,210 546,170 560,170" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="566" y="175.04" font-size="14" text-anchor="start" fill="#7c3aed" font-weight="700">ថង់អំប្រីយ៉ុង</text>
+<circle cx="342" cy="240" r="2.6" fill="#64748b"/>
+<polyline points="342,240 546,222 560,222" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="566" y="227.04" font-size="14" text-anchor="start" fill="#7c3aed" font-weight="400">ណ្វៃយ៉ូប៉ូលែ (២)</text>
+<circle cx="340" cy="350" r="2.6" fill="#64748b"/>
+<polyline points="340,350 546,300 560,300" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="566" y="305.04" font-size="14" text-anchor="start" fill="#be123c" font-weight="700">អូអូស្វ៊ែ</text>
+<circle cx="372" cy="378" r="2.6" fill="#64748b"/>
+<polyline points="372,378 546,352 560,352" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="566" y="357.04" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">កោសិកាស៊ីណែរហ្ស៊ីត (២)</text>
+<circle cx="326" cy="408" r="2.6" fill="#64748b"/>
+<polyline points="326,408 546,400 560,400" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="566" y="405.04" font-size="14" text-anchor="start" fill="#1d4ed8" font-weight="700">ស្ពែម៉ាតូសូអ៊ីត (២)</text>
+<circle cx="330" cy="458" r="2.6" fill="#64748b"/>
+<polyline points="330,458 546,446 560,446" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="566" y="451.04" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">មីក្រូពីល</text>
+<rect x="40" y="532" width="800" height="56" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+<text x="440" y="554" font-size="14" text-anchor="middle" fill="#be123c" font-weight="700">ស្ពែម៉ាតូសូអ៊ីត ១ (n) + អូអូស្វ៊ែ (n) → ស៊ីកូត (2n) → អំប្រីយ៉ុង</text>
+<text x="440" y="578" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="700">ស្ពែម៉ាតូសូអ៊ីត ២ (n) + ណ្វៃយ៉ូប៉ូលែ ២ (n + n) → អាល់ប៊ុយមែន (3n)</text>
+</svg>

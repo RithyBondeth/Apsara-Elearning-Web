@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="1000" height="440" fill="#fbfaf5"/>
+<text x="500" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ដំណាក់កាលដំបូងនៃអំប្រ៊ីយ៉ុងសត្វឆ្អឹងកង</text>
+<rect x="85" y="54" width="200" height="210" rx="12" fill="#fff1f2" stroke="#fecdd3" stroke-width="1.2"/>
+<path d="M177,126 C145,150 151,206 189,212 C217,216 227,196 213,190 C203,186 203,200 189,198 C169,194 169,156 197,138 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="189" cy="120" r="19.8" fill="#fecdd3" stroke="#be123c" stroke-width="1.6"/>
+<circle cx="196.4" cy="116" r="3.5" fill="#be123c" stroke="#be123c" stroke-width="1"/>
+<path d="M195,146 q8,-2 12,2" fill="none" stroke="#be123c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M195,153 q8,-2 12,2" fill="none" stroke="#be123c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M195,160 q8,-2 12,2" fill="none" stroke="#be123c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="185" y="290" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">ត្រី</text>
+<rect x="320" y="54" width="200" height="210" rx="12" fill="#fff1f2" stroke="#fecdd3" stroke-width="1.2"/>
+<path d="M412,126 C380,150 386,206 424,212 C452,216 462,196 448,190 C438,186 438,200 424,198 C404,194 404,156 432,138 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="424" cy="120" r="20.9" fill="#fecdd3" stroke="#be123c" stroke-width="1.6"/>
+<circle cx="431.7" cy="116" r="3.5" fill="#be123c" stroke="#be123c" stroke-width="1"/>
+<path d="M430,146 q8,-2 12,2" fill="none" stroke="#be123c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M430,153 q8,-2 12,2" fill="none" stroke="#be123c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M430,160 q8,-2 12,2" fill="none" stroke="#be123c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="400" cy="168" rx="6" ry="4" fill="#fecdd3" stroke="#be123c" stroke-width="1.2"/>
+<ellipse cx="408" cy="198" rx="6" ry="4" fill="#fecdd3" stroke="#be123c" stroke-width="1.2"/>
+<text x="420" y="290" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">កង្កែប</text>
+<rect x="555" y="54" width="200" height="210" rx="12" fill="#fff1f2" stroke="#fecdd3" stroke-width="1.2"/>
+<path d="M647,126 C615,150 621,206 659,212 C687,216 697,196 683,190 C673,186 673,200 659,198 C639,194 639,156 667,138 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="659" cy="120" r="23.1" fill="#fecdd3" stroke="#be123c" stroke-width="1.6"/>
+<circle cx="667.3" cy="116" r="3.5" fill="#be123c" stroke="#be123c" stroke-width="1"/>
+<path d="M665,146 q8,-2 12,2" fill="none" stroke="#be123c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M665,153 q8,-2 12,2" fill="none" stroke="#be123c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M665,160 q8,-2 12,2" fill="none" stroke="#be123c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="635" cy="168" rx="6" ry="4" fill="#fecdd3" stroke="#be123c" stroke-width="1.2"/>
+<ellipse cx="643" cy="198" rx="6" ry="4" fill="#fecdd3" stroke="#be123c" stroke-width="1.2"/>
+<text x="655" y="290" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">មាន់</text>
+<rect x="790" y="54" width="200" height="210" rx="12" fill="#fff1f2" stroke="#fecdd3" stroke-width="1.2"/>
+<path d="M882,126 C850,150 856,206 894,212 C922,216 932,196 918,190 C908,186 908,200 894,198 C874,194 874,156 902,138 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="894" cy="120" r="26.4" fill="#fecdd3" stroke="#be123c" stroke-width="1.6"/>
+<circle cx="903.2" cy="116" r="3.5" fill="#be123c" stroke="#be123c" stroke-width="1"/>
+<path d="M900,146 q8,-2 12,2" fill="none" stroke="#be123c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M900,153 q8,-2 12,2" fill="none" stroke="#be123c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M900,160 q8,-2 12,2" fill="none" stroke="#be123c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="870" cy="168" rx="6" ry="4" fill="#fecdd3" stroke="#be123c" stroke-width="1.2"/>
+<ellipse cx="878" cy="198" rx="6" ry="4" fill="#fecdd3" stroke="#be123c" stroke-width="1.2"/>
+<text x="890" y="290" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">មនុស្ស</text>
+<circle cx="201" cy="151" r="2.6" fill="#64748b"/>
+<polyline points="201,151 94,104 80,104" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="74" y="108.68" font-size="13" text-anchor="end" fill="#be123c" font-weight="700">រន្ធស្រកី</text>
+<circle cx="222" cy="200" r="2.6" fill="#64748b"/>
+<polyline points="222,200 222,244 236,244" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="242" y="248.68" font-size="13" text-anchor="start" fill="#be123c" font-weight="700">កន្ទុយ</text>
+<rect x="40" y="316" width="920" height="108" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="60" y="346" font-size="14" text-anchor="start" fill="#1f2937" font-weight="700">ក្រោយមក៖</text>
+<text x="60" y="374" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">រន្ធស្រកី → ស្រកីពិត (ត្រី) | ផ្នែកនៃត្រចៀក និងក (បក្សី ថនិកសត្វ)</text>
+<text x="60" y="402" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">កន្ទុយ → កន្ទុយ (ត្រី កង្កែបតូច មាន់) | រួមតូចជាឆ្អឹងគូទ (មនុស្ស)</text>
+</svg>

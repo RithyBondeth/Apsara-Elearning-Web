@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 630" width="1000" height="630" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-0f766e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker><marker id="ax-f59e0b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="1000" height="630" fill="#fbfaf5"/>
+<text x="500" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ការសម្របតម្រូវ៖ មើលជិត និងមើលឆ្ងាយ</text>
+<circle cx="360" cy="180" r="110" fill="#f8fafc" stroke="#64748b" stroke-width="3"/>
+<path d="M412,89.9 A104,104 0 0 1 412,270.1" fill="none" stroke="#db2777" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="278" cy="106" rx="12" ry="9" fill="#a16207" stroke="#7c2d12" stroke-width="1"/>
+<ellipse cx="278" cy="254" rx="12" ry="9" fill="#a16207" stroke="#7c2d12" stroke-width="1"/>
+<path d="M278,114 Q292,128 278,136" fill="none" stroke="#a8a29e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M278,246 Q292,232 278,224" fill="none" stroke="#a8a29e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="278" cy="180" rx="24" ry="44" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+<line x1="170" y1="134" x2="170" y2="180" stroke="#0f766e" stroke-width="3" marker-start="url(#ax-0f766e)"/>
+<text x="170" y="204" font-size="13" text-anchor="middle" fill="#0f766e" font-weight="700">វត្ថុជិត</text>
+<line x1="170" y1="136" x2="278" y2="150" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+<line x1="278" y1="150" x2="464" y2="200" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+<line x1="170" y1="136" x2="278" y2="210" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+<line x1="278" y1="210" x2="464" y2="200" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+<circle cx="464" cy="200" r="4" fill="#f59e0b" stroke="none" stroke-width="0"/>
+<circle cx="278" cy="254" r="2.6" fill="#64748b"/>
+<polyline points="278,254 234,308 220,308" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="214" y="312.68" font-size="13" text-anchor="end" fill="#1f2937" font-weight="400">អង្គស៊ីលីយែ</text>
+<circle cx="300" cy="200" r="2.6" fill="#64748b"/>
+<polyline points="300,200 406,308 420,308" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="426" y="312.68" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">កែវភ្នែក</text>
+<rect x="560" y="88" width="400" height="184" rx="14" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="580" y="122" font-size="16" text-anchor="start" fill="#dc2626" font-weight="700">ក. មើលវត្ថុជិត</text>
+<text x="588" y="160" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">អង្គស៊ីលីយែ៖ កន្ត្រាក់</text>
+<text x="588" y="190" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">សរសៃចំណង៖ ធូរ</text>
+<text x="588" y="220" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">កែវភ្នែក៖ ក្រាស់ (ប៉ោងខ្លាំង)</text>
+<text x="588" y="250" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">កម្លាំងបត់ពន្លឺ៖ ខ្លាំង</text>
+<circle cx="360" cy="475" r="110" fill="#f8fafc" stroke="#64748b" stroke-width="3"/>
+<path d="M412,384.9 A104,104 0 0 1 412,565.1" fill="none" stroke="#db2777" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="278" cy="401" rx="8" ry="6" fill="#a16207" stroke="#7c2d12" stroke-width="1"/>
+<ellipse cx="278" cy="549" rx="8" ry="6" fill="#a16207" stroke="#7c2d12" stroke-width="1"/>
+<line x1="278" y1="407" x2="278" y2="421" stroke="#57534e" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="278" y1="543" x2="278" y2="529" stroke="#57534e" stroke-width="1.8" stroke-linecap="round"/>
+<ellipse cx="278" cy="475" rx="11" ry="54" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+<text x="60" y="431" font-size="13" text-anchor="start" fill="#0f766e" font-weight="700">វត្ថុឆ្ងាយ (កាំរស្មីស្រប)</text>
+<line x1="60" y1="445" x2="150" y2="445" stroke="#f59e0b" stroke-width="2" marker-end="url(#ax-f59e0b)"/>
+<line x1="150" y1="445" x2="278" y2="445" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+<line x1="278" y1="445" x2="464" y2="475" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+<line x1="60" y1="505" x2="150" y2="505" stroke="#f59e0b" stroke-width="2" marker-end="url(#ax-f59e0b)"/>
+<line x1="150" y1="505" x2="278" y2="505" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+<line x1="278" y1="505" x2="464" y2="475" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+<circle cx="464" cy="475" r="4" fill="#f59e0b" stroke="none" stroke-width="0"/>
+<circle cx="278" cy="549" r="2.6" fill="#64748b"/>
+<polyline points="278,549 234,603 220,603" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="214" y="607.68" font-size="13" text-anchor="end" fill="#1f2937" font-weight="400">អង្គស៊ីលីយែ</text>
+<circle cx="287" cy="495" r="2.6" fill="#64748b"/>
+<polyline points="287,495 406,603 420,603" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="426" y="607.68" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">កែវភ្នែក</text>
+<rect x="560" y="383" width="400" height="184" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="580" y="417" font-size="16" text-anchor="start" fill="#2563eb" font-weight="700">ខ. មើលវត្ថុឆ្ងាយ</text>
+<text x="588" y="455" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">អង្គស៊ីលីយែ៖ បន្ធូរ</text>
+<text x="588" y="485" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">សរសៃចំណង៖ តឹង (ទាញកែវ)</text>
+<text x="588" y="515" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">កែវភ្នែក៖ ស្ដើង</text>
+<text x="588" y="545" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">កម្លាំងបត់ពន្លឺ៖ ខ្សោយ</text>
+<line x1="30" y1="328" x2="970" y2="328" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+</svg>

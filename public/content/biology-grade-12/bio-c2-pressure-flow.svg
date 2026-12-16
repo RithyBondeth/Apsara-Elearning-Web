@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 540" width="840" height="540" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-ea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ax-2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ax-64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="840" height="540" fill="#fbfaf5"/>
+<text x="420" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ទ្រឹស្ដីហូរសម្ពាធក្នុងផ្លូអែម</text>
+<rect x="470" y="70" width="250" height="110" rx="14" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+<text x="595" y="100" font-size="15" text-anchor="middle" fill="#15803d" font-weight="700">ប្រភព (កោសិកាស្លឹក)</text>
+<text x="595" y="126" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">រស្មីសំយោគផលិតស្ករ</text>
+<circle cx="500" cy="150" r="5" fill="#fdba74" stroke="#ea580c" stroke-width="1"/>
+<circle cx="540" cy="150" r="5" fill="#fdba74" stroke="#ea580c" stroke-width="1"/>
+<circle cx="580" cy="150" r="5" fill="#fdba74" stroke="#ea580c" stroke-width="1"/>
+<circle cx="620" cy="150" r="5" fill="#fdba74" stroke="#ea580c" stroke-width="1"/>
+<circle cx="660" cy="150" r="5" fill="#fdba74" stroke="#ea580c" stroke-width="1"/>
+<circle cx="520" cy="164" r="5" fill="#fdba74" stroke="#ea580c" stroke-width="1"/>
+<circle cx="560" cy="164" r="5" fill="#fdba74" stroke="#ea580c" stroke-width="1"/>
+<circle cx="600" cy="164" r="5" fill="#fdba74" stroke="#ea580c" stroke-width="1"/>
+<circle cx="640" cy="164" r="5" fill="#fdba74" stroke="#ea580c" stroke-width="1"/>
+<rect x="470" y="380" width="250" height="110" rx="14" fill="#fef3c7" stroke="#a16207" stroke-width="1.8"/>
+<text x="595" y="410" font-size="15" text-anchor="middle" fill="#a16207" font-weight="700">កន្លែងប្រើ/ស្តុក (ឫស ផ្លែ)</text>
+<text x="595" y="436" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="400">ស្ករ → ថាមពល ឬអាមីដុង</text>
+<rect x="182" y="80" width="36" height="410" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<rect x="312" y="80" width="36" height="410" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.8"/>
+<circle cx="320" cy="96" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="327" cy="100" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="334" cy="96" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="341" cy="100" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="320" cy="111" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="327" cy="115" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="334" cy="111" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="341" cy="115" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="320" cy="126" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="327" cy="130" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="334" cy="126" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="341" cy="130" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="320" cy="141" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="327" cy="145" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="334" cy="141" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="341" cy="145" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="320" cy="156" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="327" cy="160" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="334" cy="156" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="341" cy="160" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="320" cy="171" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="327" cy="175" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="334" cy="171" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="320" cy="186" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="327" cy="190" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="334" cy="186" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="320" cy="201" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="327" cy="205" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="334" cy="201" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="320" cy="216" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="327" cy="220" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="334" cy="216" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="320" cy="231" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="327" cy="235" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="334" cy="231" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="320" cy="246" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="327" cy="250" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="334" cy="246" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="320" cy="261" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="327" cy="265" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="334" cy="261" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="320" cy="276" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="327" cy="280" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="334" cy="276" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="320" cy="291" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="327" cy="295" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="320" cy="306" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="327" cy="310" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="320" cy="321" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="327" cy="325" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="320" cy="336" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="327" cy="340" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="320" cy="351" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="327" cy="355" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="320" cy="366" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="327" cy="370" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="320" cy="381" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="327" cy="385" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="320" cy="396" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="327" cy="400" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="320" cy="411" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="320" cy="426" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="320" cy="441" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="320" cy="456" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<circle cx="320" cy="471" r="3" fill="#fdba74" stroke="#ea580c" stroke-width="0.8"/>
+<text x="200" y="72" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700">ស៊ីឡែម</text>
+<text x="330" y="72" font-size="14" text-anchor="middle" fill="#ea580c" font-weight="700">ផ្លូអែម</text>
+<line x1="468" y1="150" x2="352" y2="150" stroke="#ea580c" stroke-width="2.6" marker-end="url(#ax-ea580c)"/>
+<text x="410" y="140" font-size="12" text-anchor="middle" fill="#ea580c" font-weight="700">ស្ករចូល (សកម្ម)</text>
+<line x1="220" y1="120" x2="310" y2="120" stroke="#2563eb" stroke-width="2.4" marker-end="url(#ax-2563eb)"/>
+<text x="265" y="112" font-size="12" text-anchor="middle" fill="#2563eb" font-weight="700">ទឹកចូល</text>
+<path d="M358.0,200.0 L358.0,333.2 L349.6,333.2 L364.0,360.0 L378.4,333.2 L370.0,333.2 L370.0,200.0 Z" fill="#fed7aa" stroke="#ea580c" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="396" y="290" font-size="13" text-anchor="start" fill="#ea580c" font-weight="700">រុក្ខរសហូរ</text>
+<line x1="352" y1="430" x2="468" y2="430" stroke="#ea580c" stroke-width="2.6" marker-end="url(#ax-ea580c)"/>
+<line x1="310" y1="460" x2="220" y2="460" stroke="#2563eb" stroke-width="2.4" marker-end="url(#ax-2563eb)"/>
+<text x="265" y="452" font-size="12" text-anchor="middle" fill="#2563eb" font-weight="700">ទឹកចេញ</text>
+<path d="M172.0,360.0 L172.0,226.8 L180.4,226.8 L166.0,200.0 L151.6,226.8 L160.0,226.8 L160.0,360.0 Z" fill="#bfdbfe" stroke="#2563eb" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="144" y="290" font-size="13" text-anchor="end" fill="#2563eb" font-weight="700">ទឹកឡើង</text>
+<text x="265" y="205" font-size="13" text-anchor="middle" fill="#dc2626" font-weight="700">សម្ពាធខ្ពស់</text>
+<text x="265" y="372" font-size="13" text-anchor="middle" fill="#2563eb" font-weight="700">សម្ពាធទាប</text>
+<line x1="265" y1="214" x2="265" y2="352" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 4" marker-end="url(#ax-64748b)"/>
+<text x="420" y="526" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ស្ករ ផ្លាស់ទីពីប្រភព (សម្ពាធខ្ពស់) ទៅកន្លែងប្រើ (សម្ពាធទាប)</text>
+</svg>

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 450" width="980" height="450" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ax-a21caf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a21caf"/></marker><marker id="ax-7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="980" height="450" fill="#fbfaf5"/>
+<text x="490" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ពីសែនទៅប៉ិបទីត</text>
+<text x="30" y="95" font-size="14" text-anchor="start" fill="#2563eb" font-weight="700">ច្រវាក់ពុម្ពគំរូ ADN</text>
+<rect x="234" y="72" width="112" height="36" rx="6" fill="none" stroke="#94a3b8" stroke-width="1"/>
+<rect x="354" y="72" width="112" height="36" rx="6" fill="none" stroke="#94a3b8" stroke-width="1"/>
+<rect x="474" y="72" width="112" height="36" rx="6" fill="none" stroke="#94a3b8" stroke-width="1"/>
+<rect x="594" y="72" width="112" height="36" rx="6" fill="none" stroke="#94a3b8" stroke-width="1"/>
+<rect x="714" y="72" width="112" height="36" rx="6" fill="none" stroke="#94a3b8" stroke-width="1"/>
+<rect x="236" y="77" width="28" height="26" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.4"/>
+<text x="250" y="95.04" font-size="14" text-anchor="middle" fill="#d97706" font-weight="700">T</text>
+<rect x="276" y="77" width="28" height="26" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+<text x="290" y="95.04" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="700">A</text>
+<rect x="316" y="77" width="28" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="330" y="95.04" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700">C</text>
+<rect x="356" y="77" width="28" height="26" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+<text x="370" y="95.04" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="700">A</text>
+<rect x="396" y="77" width="28" height="26" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+<text x="410" y="95.04" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="700">A</text>
+<rect x="436" y="77" width="28" height="26" rx="4" fill="#d1fae5" stroke="#059669" stroke-width="1.4"/>
+<text x="450" y="95.04" font-size="14" text-anchor="middle" fill="#059669" font-weight="700">G</text>
+<rect x="476" y="77" width="28" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="490" y="95.04" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700">C</text>
+<rect x="516" y="77" width="28" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="530" y="95.04" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700">C</text>
+<rect x="556" y="77" width="28" height="26" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.4"/>
+<text x="570" y="95.04" font-size="14" text-anchor="middle" fill="#d97706" font-weight="700">T</text>
+<rect x="596" y="77" width="28" height="26" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+<text x="610" y="95.04" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="700">A</text>
+<rect x="636" y="77" width="28" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="650" y="95.04" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700">C</text>
+<rect x="676" y="77" width="28" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="690" y="95.04" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700">C</text>
+<rect x="716" y="77" width="28" height="26" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+<text x="730" y="95.04" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="700">A</text>
+<rect x="756" y="77" width="28" height="26" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.4"/>
+<text x="770" y="95.04" font-size="14" text-anchor="middle" fill="#d97706" font-weight="700">T</text>
+<rect x="796" y="77" width="28" height="26" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.4"/>
+<text x="810" y="95.04" font-size="14" text-anchor="middle" fill="#d97706" font-weight="700">T</text>
+<text x="30" y="185" font-size="14" text-anchor="start" fill="#7c3aed" font-weight="700">ARNm (កូដុង)</text>
+<rect x="234" y="162" width="112" height="36" rx="6" fill="none" stroke="#94a3b8" stroke-width="1"/>
+<rect x="354" y="162" width="112" height="36" rx="6" fill="none" stroke="#94a3b8" stroke-width="1"/>
+<rect x="474" y="162" width="112" height="36" rx="6" fill="none" stroke="#94a3b8" stroke-width="1"/>
+<rect x="594" y="162" width="112" height="36" rx="6" fill="none" stroke="#94a3b8" stroke-width="1"/>
+<rect x="714" y="162" width="112" height="36" rx="6" fill="none" stroke="#94a3b8" stroke-width="1"/>
+<rect x="236" y="167" width="28" height="26" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+<text x="250" y="185.04" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="700">A</text>
+<rect x="276" y="167" width="28" height="26" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="290" y="185.04" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="700">U</text>
+<rect x="316" y="167" width="28" height="26" rx="4" fill="#d1fae5" stroke="#059669" stroke-width="1.4"/>
+<text x="330" y="185.04" font-size="14" text-anchor="middle" fill="#059669" font-weight="700">G</text>
+<rect x="356" y="167" width="28" height="26" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="370" y="185.04" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="700">U</text>
+<rect x="396" y="167" width="28" height="26" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="410" y="185.04" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="700">U</text>
+<rect x="436" y="167" width="28" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="450" y="185.04" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700">C</text>
+<rect x="476" y="167" width="28" height="26" rx="4" fill="#d1fae5" stroke="#059669" stroke-width="1.4"/>
+<text x="490" y="185.04" font-size="14" text-anchor="middle" fill="#059669" font-weight="700">G</text>
+<rect x="516" y="167" width="28" height="26" rx="4" fill="#d1fae5" stroke="#059669" stroke-width="1.4"/>
+<text x="530" y="185.04" font-size="14" text-anchor="middle" fill="#059669" font-weight="700">G</text>
+<rect x="556" y="167" width="28" height="26" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+<text x="570" y="185.04" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="700">A</text>
+<rect x="596" y="167" width="28" height="26" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="610" y="185.04" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="700">U</text>
+<rect x="636" y="167" width="28" height="26" rx="4" fill="#d1fae5" stroke="#059669" stroke-width="1.4"/>
+<text x="650" y="185.04" font-size="14" text-anchor="middle" fill="#059669" font-weight="700">G</text>
+<rect x="676" y="167" width="28" height="26" rx="4" fill="#d1fae5" stroke="#059669" stroke-width="1.4"/>
+<text x="690" y="185.04" font-size="14" text-anchor="middle" fill="#059669" font-weight="700">G</text>
+<rect x="716" y="167" width="28" height="26" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="730" y="185.04" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="700">U</text>
+<rect x="756" y="167" width="28" height="26" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+<text x="770" y="185.04" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="700">A</text>
+<rect x="796" y="167" width="28" height="26" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+<text x="810" y="185.04" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="700">A</text>
+<text x="30" y="275" font-size="14" text-anchor="start" fill="#a21caf" font-weight="700">អង់ទីកូដុង ARNt</text>
+<rect x="234" y="252" width="112" height="36" rx="6" fill="none" stroke="#94a3b8" stroke-width="1"/>
+<rect x="354" y="252" width="112" height="36" rx="6" fill="none" stroke="#94a3b8" stroke-width="1"/>
+<rect x="474" y="252" width="112" height="36" rx="6" fill="none" stroke="#94a3b8" stroke-width="1"/>
+<rect x="594" y="252" width="112" height="36" rx="6" fill="none" stroke="#94a3b8" stroke-width="1"/>
+<rect x="714" y="252" width="112" height="36" rx="6" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="236" y="257" width="28" height="26" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="250" y="275.04" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="700">U</text>
+<rect x="276" y="257" width="28" height="26" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+<text x="290" y="275.04" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="700">A</text>
+<rect x="316" y="257" width="28" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="330" y="275.04" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700">C</text>
+<rect x="356" y="257" width="28" height="26" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+<text x="370" y="275.04" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="700">A</text>
+<rect x="396" y="257" width="28" height="26" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+<text x="410" y="275.04" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="700">A</text>
+<rect x="436" y="257" width="28" height="26" rx="4" fill="#d1fae5" stroke="#059669" stroke-width="1.4"/>
+<text x="450" y="275.04" font-size="14" text-anchor="middle" fill="#059669" font-weight="700">G</text>
+<rect x="476" y="257" width="28" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="490" y="275.04" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700">C</text>
+<rect x="516" y="257" width="28" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="530" y="275.04" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700">C</text>
+<rect x="556" y="257" width="28" height="26" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="570" y="275.04" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="700">U</text>
+<rect x="596" y="257" width="28" height="26" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+<text x="610" y="275.04" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="700">A</text>
+<rect x="636" y="257" width="28" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="650" y="275.04" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700">C</text>
+<rect x="676" y="257" width="28" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="690" y="275.04" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700">C</text>
+<text x="770" y="275" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">គ្មាន ARNt</text>
+<line x1="150" y1="108" x2="150" y2="160" stroke="#2563eb" stroke-width="2" marker-end="url(#ax-2563eb)"/>
+<text x="160" y="140" font-size="13" text-anchor="start" fill="#2563eb" font-weight="400">ចម្លងក្រម</text>
+<line x1="150" y1="198" x2="150" y2="250" stroke="#a21caf" stroke-width="2" marker-end="url(#ax-a21caf)"/>
+<text x="160" y="230" font-size="13" text-anchor="start" fill="#a21caf" font-weight="400">ផ្គូបាស</text>
+<line x1="150" y1="288" x2="150" y2="340" stroke="#7c3aed" stroke-width="2" marker-end="url(#ax-7c3aed)"/>
+<text x="160" y="320" font-size="13" text-anchor="start" fill="#7c3aed" font-weight="400">បកប្រែក្រម</text>
+<text x="30" y="365" font-size="14" text-anchor="start" fill="#7c3aed" font-weight="700">អាស៊ីតអាមីណេ</text>
+<circle cx="290" cy="360" r="22" fill="#7c3aed" stroke="#7c3aed" stroke-width="1"/>
+<text x="290" y="365" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="700">Met</text>
+<line x1="312" y1="360" x2="388" y2="360" stroke="#1f2937" stroke-width="3" stroke-linecap="round"/>
+<circle cx="410" cy="360" r="22" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="410" y="365" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="700">Phe</text>
+<line x1="432" y1="360" x2="508" y2="360" stroke="#1f2937" stroke-width="3" stroke-linecap="round"/>
+<circle cx="530" cy="360" r="22" fill="#059669" stroke="#059669" stroke-width="1"/>
+<text x="530" y="365" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="700">Gly</text>
+<line x1="552" y1="360" x2="628" y2="360" stroke="#1f2937" stroke-width="3" stroke-linecap="round"/>
+<circle cx="650" cy="360" r="22" fill="#d97706" stroke="#d97706" stroke-width="1"/>
+<text x="650" y="365" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="700">Trp</text>
+<text x="770" y="366" font-size="15" text-anchor="middle" fill="#dc2626" font-weight="700">ស្តុប</text>
+<text x="490" y="422" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ប៉ិបទីត៖ Met – Phe – Gly – Trp (4 អាស៊ីតអាមីណេ, 3 ចំណងប៉ិបទីត)</text>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="1000" height="500" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ax-a16207" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a16207"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="1000" height="500" fill="#fbfaf5"/>
+<text x="500" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ការបកប្រែក្រម៖ ដំណាក់កាលពន្លូតខ្សែ</text>
+<ellipse cx="400" cy="274" rx="190" ry="118" fill="#fef3c7" stroke="#a16207" stroke-width="2"/>
+<ellipse cx="400" cy="400" rx="170" ry="32" fill="#fde68a" stroke="#a16207" stroke-width="2"/>
+<text x="594" y="250" font-size="13" text-anchor="start" fill="#a16207" font-weight="700">ធាតុរងធំ</text>
+<text x="224" y="424" font-size="13" text-anchor="end" fill="#a16207" font-weight="700">ធាតុរងតូច</text>
+<line x1="100" y1="384" x2="900" y2="384" stroke="#7c3aed" stroke-width="5" stroke-linecap="round"/>
+<text x="88" y="390" font-size="14" text-anchor="end" fill="#7c3aed" font-weight="700">5'</text>
+<text x="912" y="390" font-size="14" text-anchor="start" fill="#7c3aed" font-weight="700">3'</text>
+<rect x="167" y="357" width="26" height="26" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+<text x="180" y="375.04" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="700">A</text>
+<rect x="207" y="357" width="26" height="26" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="220" y="375.04" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="700">U</text>
+<rect x="247" y="357" width="26" height="26" rx="4" fill="#d1fae5" stroke="#059669" stroke-width="1.4"/>
+<text x="260" y="375.04" font-size="14" text-anchor="middle" fill="#059669" font-weight="700">G</text>
+<rect x="287" y="357" width="26" height="26" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="300" y="375.04" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="700">U</text>
+<rect x="327" y="357" width="26" height="26" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="340" y="375.04" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="700">U</text>
+<rect x="367" y="357" width="26" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="380" y="375.04" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700">C</text>
+<rect x="407" y="357" width="26" height="26" rx="4" fill="#d1fae5" stroke="#059669" stroke-width="1.4"/>
+<text x="420" y="375.04" font-size="14" text-anchor="middle" fill="#059669" font-weight="700">G</text>
+<rect x="447" y="357" width="26" height="26" rx="4" fill="#d1fae5" stroke="#059669" stroke-width="1.4"/>
+<text x="460" y="375.04" font-size="14" text-anchor="middle" fill="#059669" font-weight="700">G</text>
+<rect x="487" y="357" width="26" height="26" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+<text x="500" y="375.04" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="700">A</text>
+<rect x="527" y="357" width="26" height="26" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="540" y="375.04" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="700">U</text>
+<rect x="567" y="357" width="26" height="26" rx="4" fill="#d1fae5" stroke="#059669" stroke-width="1.4"/>
+<text x="580" y="375.04" font-size="14" text-anchor="middle" fill="#059669" font-weight="700">G</text>
+<rect x="607" y="357" width="26" height="26" rx="4" fill="#d1fae5" stroke="#059669" stroke-width="1.4"/>
+<text x="620" y="375.04" font-size="14" text-anchor="middle" fill="#059669" font-weight="700">G</text>
+<rect x="647" y="357" width="26" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="660" y="375.04" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700">C</text>
+<rect x="687" y="357" width="26" height="26" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+<text x="700" y="375.04" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="700">A</text>
+<rect x="727" y="357" width="26" height="26" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="740" y="375.04" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="700">U</text>
+<line x1="340" y1="198" x2="340" y2="174" stroke="#a21caf" stroke-width="3" stroke-linecap="round"/>
+<rect x="287" y="198" width="106" height="110" rx="16" fill="#fdf4ff" stroke="#a21caf" stroke-width="2"/>
+<text x="340" y="258" font-size="13" text-anchor="middle" fill="#a21caf" font-weight="700">ARNt</text>
+<rect x="287" y="311" width="26" height="26" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+<text x="300" y="329.04" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="700">A</text>
+<rect x="327" y="311" width="26" height="26" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+<text x="340" y="329.04" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="700">A</text>
+<rect x="367" y="311" width="26" height="26" rx="4" fill="#d1fae5" stroke="#059669" stroke-width="1.4"/>
+<text x="380" y="329.04" font-size="14" text-anchor="middle" fill="#059669" font-weight="700">G</text>
+<line x1="297.5" y1="337" x2="297.5" y2="357" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 2"/>
+<line x1="302.5" y1="337" x2="302.5" y2="357" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 2"/>
+<line x1="337.5" y1="337" x2="337.5" y2="357" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 2"/>
+<line x1="342.5" y1="337" x2="342.5" y2="357" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 2"/>
+<line x1="375" y1="337" x2="375" y2="357" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 2"/>
+<line x1="380" y1="337" x2="380" y2="357" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 2"/>
+<line x1="385" y1="337" x2="385" y2="357" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 2"/>
+<circle cx="340" cy="158" r="17" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="340" y="163" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="700">Phe</text>
+<line x1="460" y1="198" x2="460" y2="174" stroke="#a21caf" stroke-width="3" stroke-linecap="round"/>
+<rect x="407" y="198" width="106" height="110" rx="16" fill="#fdf4ff" stroke="#a21caf" stroke-width="2"/>
+<text x="460" y="258" font-size="13" text-anchor="middle" fill="#a21caf" font-weight="700">ARNt</text>
+<rect x="407" y="311" width="26" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="420" y="329.04" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700">C</text>
+<rect x="447" y="311" width="26" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="460" y="329.04" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700">C</text>
+<rect x="487" y="311" width="26" height="26" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="500" y="329.04" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="700">U</text>
+<line x1="415" y1="337" x2="415" y2="357" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 2"/>
+<line x1="420" y1="337" x2="420" y2="357" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 2"/>
+<line x1="425" y1="337" x2="425" y2="357" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 2"/>
+<line x1="455" y1="337" x2="455" y2="357" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 2"/>
+<line x1="460" y1="337" x2="460" y2="357" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 2"/>
+<line x1="465" y1="337" x2="465" y2="357" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 2"/>
+<line x1="497.5" y1="337" x2="497.5" y2="357" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 2"/>
+<line x1="502.5" y1="337" x2="502.5" y2="357" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 2"/>
+<circle cx="460" cy="158" r="17" fill="#059669" stroke="#059669" stroke-width="1"/>
+<text x="460" y="163" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="700">Gly</text>
+<text x="340" y="220" font-size="22" text-anchor="middle" fill="#a16207" font-weight="700">P</text>
+<text x="460" y="220" font-size="22" text-anchor="middle" fill="#a16207" font-weight="700">A</text>
+<text x="340" y="456" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">កន្លែង P</text>
+<text x="460" y="456" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">កន្លែង A</text>
+<circle cx="298" cy="134" r="15" fill="#7c3aed" stroke="#7c3aed" stroke-width="1"/>
+<text x="298" y="139" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="700">Met</text>
+<line x1="310" y1="142" x2="326" y2="150" stroke="#1f2937" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M358,152 Q400,120 442,152" fill="none" stroke="#dc2626" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 3"/>
+<text x="400" y="118" font-size="13" text-anchor="middle" fill="#dc2626" font-weight="700">ចំណងប៉ិបទីតថ្មី</text>
+<line x1="690" y1="120" x2="500" y2="170" stroke="#64748b" stroke-width="2" marker-end="url(#ax-64748b)"/>
+<text x="696" y="116" font-size="13" text-anchor="start" fill="#64748b" font-weight="400">ARNt-Gly ចូលកន្លែង A</text>
+<line x1="270" y1="240" x2="180" y2="170" stroke="#64748b" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#ax-64748b)"/>
+<text x="176" y="162" font-size="13" text-anchor="end" fill="#64748b" font-weight="400">ARNt ទទេចាកចេញ</text>
+<line x1="560" y1="450" x2="640" y2="450" stroke="#a16207" stroke-width="2.4" marker-end="url(#ax-a16207)"/>
+<text x="650" y="456" font-size="13" text-anchor="start" fill="#a16207" font-weight="700">រីបូសូមរំកិលមួយកូដុង</text>
+<text x="500" y="490" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="700">កូដុង AUG UUC GGA … → Met – Phe – Gly …</text>
+</svg>

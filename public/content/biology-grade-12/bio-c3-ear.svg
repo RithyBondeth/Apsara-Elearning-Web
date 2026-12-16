@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ax-ca8a04" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="1000" height="560" fill="#fbfaf5"/>
+<text x="500" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ទម្រង់ត្រចៀក</text>
+<line x1="44" y1="70" x2="336" y2="70" stroke="#b45309" stroke-width="3" stroke-linecap="round"/>
+<text x="190" y="60" font-size="15" text-anchor="middle" fill="#b45309" font-weight="700">ត្រចៀកក្រៅ</text>
+<line x1="344" y1="70" x2="466" y2="70" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<text x="405" y="60" font-size="15" text-anchor="middle" fill="#2563eb" font-weight="700">ត្រចៀកកណ្ដាល</text>
+<line x1="474" y1="70" x2="716" y2="70" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<text x="595" y="60" font-size="15" text-anchor="middle" fill="#dc2626" font-weight="700">ត្រចៀកក្នុង</text>
+<rect x="300" y="110" width="460" height="330" rx="30" fill="#f5f5f4" stroke="none" stroke-width="1.5"/>
+<path d="M110,140 C40,160 30,300 80,380 C100,410 130,400 128,370 C120,330 100,300 118,290 L118,250 C118,200 130,170 110,140 Z" fill="#fde7d4" stroke="#b45309" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="116" y="250" width="220" height="40" rx="0" fill="#fff7ed" stroke="none" stroke-width="1.5"/>
+<line x1="116" y1="250" x2="336" y2="250" stroke="#b45309" stroke-width="2" stroke-linecap="round"/>
+<line x1="116" y1="290" x2="336" y2="290" stroke="#b45309" stroke-width="2" stroke-linecap="round"/>
+<line x1="150" y1="262" x2="300" y2="262" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ax-2563eb)"/>
+<line x1="150" y1="278" x2="300" y2="278" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ax-2563eb)"/>
+<text x="225" y="240" font-size="13" text-anchor="middle" fill="#2563eb" font-weight="700">រលកសូរ</text>
+<ellipse cx="405" cy="260" rx="66" ry="78" fill="#eff6ff" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="6 4"/>
+<line x1="338" y1="226" x2="344" y2="314" stroke="#7c3aed" stroke-width="5" stroke-linecap="round"/>
+<path d="M342,260 L372,226 L404,234 L440,264 L458,264" fill="none" stroke="#78716c" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="372" cy="226" r="7" fill="#d6d3d1" stroke="#78716c" stroke-width="1.6"/>
+<circle cx="404" cy="234" r="7" fill="#d6d3d1" stroke="#78716c" stroke-width="1.6"/>
+<circle cx="440" cy="264" r="7" fill="#d6d3d1" stroke="#78716c" stroke-width="1.6"/>
+<ellipse cx="466" cy="264" rx="5" ry="16" fill="#fde68a" stroke="#a16207" stroke-width="1.6"/>
+<path d="M420,330 C430,390 460,430 520,480" fill="none" stroke="#f9a8d4" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420,330 C430,390 460,430 520,480" fill="none" stroke="#fdf2f8" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="512" cy="260" rx="40" ry="30" fill="#fecaca" stroke="#dc2626" stroke-width="1.8"/>
+<path d="M481,220.9 A38,38 0 1 1 519,220.9" fill="none" stroke="#dc2626" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M481,220.9 A38,38 0 1 1 519,220.9" fill="none" stroke="#fee2e2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M524.3,212 A32,32 0 1 1 552,228" fill="none" stroke="#dc2626" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M524.3,212 A32,32 0 1 1 552,228" fill="none" stroke="#fee2e2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="532" cy="218" rx="48" ry="16" fill="none" stroke="#dc2626" stroke-width="9"/>
+<ellipse cx="532" cy="218" rx="48" ry="16" fill="none" stroke="#fee2e2" stroke-width="5"/>
+<path d="M540,280 L542,320" fill="none" stroke="#dc2626" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M542,320 L543.9,308.1 L548.2,297 L554.7,287.1 L563,278.9 L572.7,272.7 L583.3,268.6 L594.4,267 L605.5,267.6 L616.1,270.5 L625.7,275.5 L633.9,282.3 L640.5,290.6 L645.1,299.9 L647.6,309.9 L648,320 L646.3,329.8 L642.6,339 L637.2,347 L630.3,353.7 L622.3,358.7 L613.6,361.8 L604.5,363.1 L595.5,362.4 L587,359.9 L579.3,355.8 L572.8,350.2 L567.6,343.5 L564.1,336 L562.2,328 L562,320 L563.5,312.2 L566.5,305.1 L570.9,298.8 L576.4,293.7 L582.7,290 L589.5,287.7 L596.5,286.8 L603.4,287.5 L609.9,289.6 L615.7,292.9 L620.5,297.2 L624.3,302.4 L626.8,308.1 L628,314 L628,320 L626.7,325.7 L624.4,330.8 L621,335.3 L617,338.8 L612.3,341.4 L607.4,342.8 L602.4,343.2 L597.6,342.5 L593.2,340.9 L589.3,338.5 L586.2,335.4 L583.8,331.8 L582.3,327.9 L581.7,323.9 L582,320 L583,316.4 L584.8,313.2 L587.1,310.6 L589.7,308.6 L592.7,307.3 L595.7,306.7 L598.6,306.7 L601.3,307.4 L603.7,308.6 L605.7,310.2 L607.1,312.1 L608.1,314.1 L608.5,316.2 L608.5,318.2 L608,320" fill="none" stroke="#dc2626" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M542,320 L543.9,308.1 L548.2,297 L554.7,287.1 L563,278.9 L572.7,272.7 L583.3,268.6 L594.4,267 L605.5,267.6 L616.1,270.5 L625.7,275.5 L633.9,282.3 L640.5,290.6 L645.1,299.9 L647.6,309.9 L648,320 L646.3,329.8 L642.6,339 L637.2,347 L630.3,353.7 L622.3,358.7 L613.6,361.8 L604.5,363.1 L595.5,362.4 L587,359.9 L579.3,355.8 L572.8,350.2 L567.6,343.5 L564.1,336 L562.2,328 L562,320 L563.5,312.2 L566.5,305.1 L570.9,298.8 L576.4,293.7 L582.7,290 L589.5,287.7 L596.5,286.8 L603.4,287.5 L609.9,289.6 L615.7,292.9 L620.5,297.2 L624.3,302.4 L626.8,308.1 L628,314 L628,320 L626.7,325.7 L624.4,330.8 L621,335.3 L617,338.8 L612.3,341.4 L607.4,342.8 L602.4,343.2 L597.6,342.5 L593.2,340.9 L589.3,338.5 L586.2,335.4 L583.8,331.8 L582.3,327.9 L581.7,323.9 L582,320 L583,316.4 L584.8,313.2 L587.1,310.6 L589.7,308.6 L592.7,307.3 L595.7,306.7 L598.6,306.7 L601.3,307.4 L603.7,308.6 L605.7,310.2 L607.1,312.1 L608.1,314.1 L608.5,316.2 L608.5,318.2 L608,320" fill="none" stroke="#fee2e2" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M600,320 C650,300 700,260 780,240" fill="none" stroke="#ca8a04" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M600,320 C650,300 700,260 780,240" fill="none" stroke="#fde68a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="790" y1="238" x2="840" y2="226" stroke="#ca8a04" stroke-width="3" marker-end="url(#ax-ca8a04)"/>
+<text x="848" y="230" font-size="14" text-anchor="start" fill="#a16207" font-weight="700">ខួរក្បាល</text>
+<circle cx="60" cy="300" r="2.6" fill="#64748b"/>
+<polyline points="60,300 46,470 60,470" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="66" y="475.04" font-size="14" text-anchor="start" fill="#b45309" font-weight="700">ស្លឹកត្រចៀក</text>
+<circle cx="230" cy="290" r="2.6" fill="#64748b"/>
+<polyline points="230,290 216,400 230,400" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="236" y="405.04" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">ប្រឡាយត្រចៀក (ក្អែលត្រចៀក)</text>
+<circle cx="342" cy="306" r="2.6" fill="#64748b"/>
+<polyline points="342,306 314,460 300,460" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="294" y="465.04" font-size="14" text-anchor="end" fill="#7c3aed" font-weight="700">ក្រដាសត្រចៀក</text>
+<circle cx="372" cy="226" r="2.6" fill="#64748b"/>
+<polyline points="372,226 264,120 250,120" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="244" y="125.04" font-size="14" text-anchor="end" fill="#57534e" font-weight="700">ឆ្អឹងតូចៗបី</text>
+<circle cx="466" cy="276" r="2.6" fill="#64748b"/>
+<polyline points="466,276 586,410 600,410" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="606" y="415.04" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">បង្អួចរាងពងក្រពើ</text>
+<circle cx="520" cy="470" r="2.6" fill="#64748b"/>
+<polyline points="520,470 586,490 600,490" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="606" y="495.04" font-size="14" text-anchor="start" fill="#be185d" font-weight="700">ប្រហោងអឺស្តាស (ទៅបំពង់ក)</text>
+<circle cx="552" cy="164" r="2.6" fill="#64748b"/>
+<polyline points="552,164 626,110 640,110" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="646" y="115.04" font-size="14" text-anchor="start" fill="#dc2626" font-weight="700">បំពង់ពាក់កណ្ដាលរង្វង់ — លំនឹង</text>
+<circle cx="650" cy="330" r="2.6" fill="#64748b"/>
+<polyline points="650,330 766,350 780,350" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="786" y="355.04" font-size="14" text-anchor="start" fill="#dc2626" font-weight="700">បំពង់រាងគូទខ្យង — ស្ដាប់</text>
+<circle cx="720" cy="258" r="2.6" fill="#64748b"/>
+<polyline points="720,258 766,290 780,290" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="786" y="295.04" font-size="14" text-anchor="start" fill="#a16207" font-weight="400">សរសៃប្រសាទសោតវិញ្ញាណ</text>
+</svg>

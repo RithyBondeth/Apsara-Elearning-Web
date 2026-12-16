@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 580" width="840" height="580" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-0891b2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="840" height="580" fill="#fbfaf5"/>
+<text x="420" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">កម្លាំងបីដែលនាំទឹកឡើងក្នុងរុក្ខជាតិ</text>
+<rect x="20" y="440" width="420" height="120" rx="0" fill="#f5e6cc" stroke="none" stroke-width="1.5"/>
+<path d="M230,440 Q202,494 160,530" fill="none" stroke="#a16207" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M230,440 Q218,506 200,550" fill="none" stroke="#a16207" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M230,440 Q230,509 230,555" fill="none" stroke="#a16207" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M230,440 Q244,503 265,545" fill="none" stroke="#a16207" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M230,440 Q262,488 310,520" fill="none" stroke="#a16207" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="214" y="120" width="32" height="322" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<rect x="224" y="128" width="12" height="312" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<circle cx="230" cy="138" r="4.2" fill="#2563eb" stroke="#2563eb" stroke-width="0.5"/>
+<circle cx="230" cy="151" r="4.2" fill="#2563eb" stroke="#2563eb" stroke-width="0.5"/>
+<circle cx="230" cy="164" r="4.2" fill="#2563eb" stroke="#2563eb" stroke-width="0.5"/>
+<circle cx="230" cy="177" r="4.2" fill="#2563eb" stroke="#2563eb" stroke-width="0.5"/>
+<circle cx="230" cy="190" r="4.2" fill="#2563eb" stroke="#2563eb" stroke-width="0.5"/>
+<circle cx="230" cy="203" r="4.2" fill="#2563eb" stroke="#2563eb" stroke-width="0.5"/>
+<circle cx="230" cy="216" r="4.2" fill="#2563eb" stroke="#2563eb" stroke-width="0.5"/>
+<circle cx="230" cy="229" r="4.2" fill="#2563eb" stroke="#2563eb" stroke-width="0.5"/>
+<circle cx="230" cy="242" r="4.2" fill="#2563eb" stroke="#2563eb" stroke-width="0.5"/>
+<circle cx="230" cy="255" r="4.2" fill="#2563eb" stroke="#2563eb" stroke-width="0.5"/>
+<circle cx="230" cy="268" r="4.2" fill="#2563eb" stroke="#2563eb" stroke-width="0.5"/>
+<circle cx="230" cy="281" r="4.2" fill="#2563eb" stroke="#2563eb" stroke-width="0.5"/>
+<circle cx="230" cy="294" r="4.2" fill="#2563eb" stroke="#2563eb" stroke-width="0.5"/>
+<circle cx="230" cy="307" r="4.2" fill="#2563eb" stroke="#2563eb" stroke-width="0.5"/>
+<circle cx="230" cy="320" r="4.2" fill="#2563eb" stroke="#2563eb" stroke-width="0.5"/>
+<circle cx="230" cy="333" r="4.2" fill="#2563eb" stroke="#2563eb" stroke-width="0.5"/>
+<circle cx="230" cy="346" r="4.2" fill="#2563eb" stroke="#2563eb" stroke-width="0.5"/>
+<circle cx="230" cy="359" r="4.2" fill="#2563eb" stroke="#2563eb" stroke-width="0.5"/>
+<circle cx="230" cy="372" r="4.2" fill="#2563eb" stroke="#2563eb" stroke-width="0.5"/>
+<circle cx="230" cy="385" r="4.2" fill="#2563eb" stroke="#2563eb" stroke-width="0.5"/>
+<circle cx="230" cy="398" r="4.2" fill="#2563eb" stroke="#2563eb" stroke-width="0.5"/>
+<circle cx="230" cy="411" r="4.2" fill="#2563eb" stroke="#2563eb" stroke-width="0.5"/>
+<circle cx="230" cy="424" r="4.2" fill="#2563eb" stroke="#2563eb" stroke-width="0.5"/>
+<ellipse cx="148" cy="140" rx="66" ry="22" fill="#86efac" stroke="#15803d" stroke-width="1.6" transform="rotate(-20 148 140)"/>
+<line x1="208" y1="140" x2="230" y2="144" stroke="#15803d" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="312" cy="150" rx="66" ry="22" fill="#86efac" stroke="#15803d" stroke-width="1.6" transform="rotate(20 312 150)"/>
+<line x1="252" y1="150" x2="230" y2="154" stroke="#15803d" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="160" cy="230" rx="66" ry="22" fill="#86efac" stroke="#15803d" stroke-width="1.6" transform="rotate(-12 160 230)"/>
+<line x1="220" y1="230" x2="230" y2="234" stroke="#15803d" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="304" cy="250" rx="66" ry="22" fill="#86efac" stroke="#15803d" stroke-width="1.6" transform="rotate(14 304 250)"/>
+<line x1="244" y1="250" x2="230" y2="254" stroke="#15803d" stroke-width="2" stroke-linecap="round"/>
+<line x1="110" y1="112" x2="80" y2="72" stroke="#0891b2" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ax-0891b2)"/>
+<line x1="358" y1="120" x2="390" y2="80" stroke="#0891b2" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ax-0891b2)"/>
+<line x1="130" y1="206" x2="90" y2="176" stroke="#0891b2" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ax-0891b2)"/>
+<text x="80" y="64" font-size="12" text-anchor="middle" fill="#0891b2" font-weight="700">ចំហាយទឹក</text>
+<path d="M277.0,420.0 L277.0,189.6 L286.3,189.6 L270.0,160.0 L253.7,189.6 L263.0,189.6 L263.0,420.0 Z" fill="#bfdbfe" stroke="#2563eb" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="470" y="70" width="340" height="110" rx="10" fill="#ecfeff" stroke="#0891b2" stroke-width="1.6"/>
+<text x="486" y="98" font-size="15" text-anchor="start" fill="#0891b2" font-weight="700">② ការទាញនៃវិភាយចំហាយទឹក</text>
+<text x="486" y="124" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ទឹកហួតចេញពីស្លឹកតាមស្តូម៉ាត</text>
+<text x="486" y="146" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">កោសិកាស្លឹកទាញទឹកពីស៊ីឡែម</text>
+<rect x="470" y="230" width="340" height="110" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="486" y="258" font-size="15" text-anchor="start" fill="#2563eb" font-weight="700">③ ជួរទឹកមិនដាច់</text>
+<text x="486" y="284" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ម៉ូលេគុលទឹកស្អិតជាប់គ្នា</text>
+<text x="486" y="306" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">និងទាក់ទាញនឹងភ្នាសបំពង់ស៊ីឡែម</text>
+<rect x="470" y="400" width="340" height="110" rx="10" fill="#fef3c7" stroke="#a16207" stroke-width="1.6"/>
+<text x="486" y="428" font-size="15" text-anchor="start" fill="#a16207" font-weight="700">① សម្ពាធឫស</text>
+<text x="486" y="454" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ឫសរុញទឹកឡើងពីក្រោម</text>
+<text x="486" y="476" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">(ត្រូវការថាមពលពីដង្ហើមកោសិកា)</text>
+<line x1="300" y1="125" x2="470" y2="125" stroke="#e5e7eb" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="250" y1="285" x2="470" y2="285" stroke="#e5e7eb" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="250" y1="470" x2="470" y2="455" stroke="#e5e7eb" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 490" width="980" height="490" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ax-dc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="980" height="490" fill="#fbfaf5"/>
+<text x="490" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ការកើតចំណងប៉ិបទីត (សំយោគដោយបញ្ចេញទឹក)</text>
+<ellipse cx="418" cy="150" rx="112" ry="30" fill="#fff1f2" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="418" y="108" font-size="15" text-anchor="middle" fill="#dc2626" font-weight="700">ចេញជា H₂O</text>
+<text x="80" y="157" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="600">H₂N</text>
+<line x1="106" y1="150" x2="144" y2="150" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<text x="170" y="157" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="600">C</text>
+<line x1="170" y1="135" x2="170" y2="110" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<text x="170" y="102" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="600">H</text>
+<line x1="170" y1="165" x2="170" y2="190" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<circle cx="170" cy="210" r="20" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text x="170" y="216" font-size="16" text-anchor="middle" fill="#059669" font-weight="700">R₁</text>
+<line x1="185" y1="150" x2="235" y2="150" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<text x="250" y="157" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="600">C</text>
+<line x1="253.5" y1="135" x2="253.5" y2="110" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<line x1="246.5" y1="135" x2="246.5" y2="110" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<text x="250" y="102" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="600">O</text>
+<line x1="265" y1="150" x2="315" y2="150" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<text x="330" y="157" font-size="20" text-anchor="middle" fill="#dc2626" font-weight="600">O</text>
+<line x1="345" y1="150" x2="370" y2="150" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<text x="385" y="157" font-size="20" text-anchor="middle" fill="#dc2626" font-weight="600">H</text>
+<text x="445" y="158" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="700">+</text>
+<text x="500" y="157" font-size="20" text-anchor="middle" fill="#dc2626" font-weight="600">H</text>
+<line x1="515" y1="150" x2="545" y2="150" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<text x="560" y="157" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="600">N</text>
+<line x1="560" y1="165" x2="560" y2="195" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<text x="560" y="217" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="600">H</text>
+<line x1="575" y1="150" x2="625" y2="150" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<text x="640" y="157" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="600">C</text>
+<line x1="640" y1="135" x2="640" y2="110" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<text x="640" y="102" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="600">H</text>
+<line x1="640" y1="165" x2="640" y2="190" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<circle cx="640" cy="210" r="20" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text x="640" y="216" font-size="16" text-anchor="middle" fill="#059669" font-weight="700">R₂</text>
+<line x1="655" y1="150" x2="705" y2="150" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<text x="720" y="157" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="600">C</text>
+<line x1="723.5" y1="135" x2="723.5" y2="110" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<line x1="716.5" y1="135" x2="716.5" y2="110" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<text x="720" y="102" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="600">O</text>
+<line x1="735" y1="150" x2="776" y2="150" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<text x="805" y="157" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="600">OH</text>
+<text x="170" y="262" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">អាស៊ីតអាមីណេ ១</text>
+<text x="640" y="262" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">អាស៊ីតអាមីណេ ២</text>
+<line x1="440" y1="240" x2="440" y2="296" stroke="#1f2937" stroke-width="2.4" marker-end="url(#ax-1f2937)"/>
+<line x1="510" y1="296" x2="510" y2="240" stroke="#dc2626" stroke-width="2.4" marker-end="url(#ax-dc2626)"/>
+<text x="428" y="266" font-size="14" text-anchor="end" fill="#1f2937" font-weight="700">សំយោគ</text>
+<text x="428" y="286" font-size="12" text-anchor="end" fill="#64748b" font-weight="400">(បញ្ចេញទឹក)</text>
+<text x="522" y="266" font-size="14" text-anchor="start" fill="#dc2626" font-weight="700">អ៊ីដ្រូលីស</text>
+<text x="522" y="286" font-size="12" text-anchor="start" fill="#64748b" font-weight="400">(បន្ថែមទឹក)</text>
+<rect x="212" y="300" width="140" height="152" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="80" y="382" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="600">H₂N</text>
+<line x1="106" y1="375" x2="134" y2="375" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<text x="160" y="382" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="600">C</text>
+<line x1="160" y1="360" x2="160" y2="335" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<text x="160" y="327" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="600">H</text>
+<line x1="160" y1="390" x2="160" y2="410" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<circle cx="160" cy="430" r="20" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text x="160" y="436" font-size="16" text-anchor="middle" fill="#059669" font-weight="700">R₁</text>
+<line x1="175" y1="375" x2="225" y2="375" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<text x="240" y="382" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="600">C</text>
+<line x1="243.5" y1="360" x2="243.5" y2="335" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<line x1="236.5" y1="360" x2="236.5" y2="335" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<text x="240" y="327" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="600">O</text>
+<line x1="255" y1="375" x2="305" y2="375" stroke="#7c3aed" stroke-width="2" stroke-linecap="round"/>
+<text x="320" y="382" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="600">N</text>
+<line x1="320" y1="390" x2="320" y2="415" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<text x="320" y="437" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="600">H</text>
+<line x1="335" y1="375" x2="385" y2="375" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<text x="400" y="382" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="600">C</text>
+<line x1="400" y1="360" x2="400" y2="335" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<text x="400" y="327" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="600">H</text>
+<line x1="400" y1="390" x2="400" y2="410" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<circle cx="400" cy="430" r="20" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text x="400" y="436" font-size="16" text-anchor="middle" fill="#059669" font-weight="700">R₂</text>
+<line x1="415" y1="375" x2="465" y2="375" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<text x="480" y="382" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="600">C</text>
+<line x1="483.5" y1="360" x2="483.5" y2="335" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<line x1="476.5" y1="360" x2="476.5" y2="335" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<text x="480" y="327" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="600">O</text>
+<line x1="495" y1="375" x2="531" y2="375" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<text x="560" y="382" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="600">OH</text>
+<text x="700" y="383" font-size="22" text-anchor="middle" fill="#dc2626" font-weight="700">+  H₂O</text>
+<text x="282" y="476" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">ចំណងប៉ិបទីត –CO–NH–</text>
+<text x="660" y="440" font-size="15" text-anchor="middle" fill="#64748b" font-weight="700">ឌីប៉ិបទីត</text>
+</svg>

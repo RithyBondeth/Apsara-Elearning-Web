@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 480" width="980" height="480" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="980" height="480" fill="#fbfaf5"/>
+<text x="490" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ស្វ័យដំឡើងទ្វេ ៣ ដង៖ 1 → 2 → 4 → 8</text>
+<rect x="426" y="81" width="68" height="7" rx="0" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="426" y="92" width="68" height="7" rx="0" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="20" y="95" font-size="16" text-anchor="start" fill="#7c3aed" font-weight="700">1</text>
+<rect x="226" y="171" width="68" height="7" rx="0" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="226" y="182" width="68" height="7" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<rect x="626" y="171" width="68" height="7" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<rect x="626" y="182" width="68" height="7" rx="0" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="20" y="185" font-size="16" text-anchor="start" fill="#7c3aed" font-weight="700">2</text>
+<rect x="126" y="261" width="68" height="7" rx="0" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="126" y="272" width="68" height="7" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<rect x="326" y="261" width="68" height="7" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<rect x="326" y="272" width="68" height="7" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<rect x="526" y="261" width="68" height="7" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<rect x="526" y="272" width="68" height="7" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<rect x="726" y="261" width="68" height="7" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<rect x="726" y="272" width="68" height="7" rx="0" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="20" y="275" font-size="16" text-anchor="start" fill="#7c3aed" font-weight="700">4</text>
+<rect x="76" y="351" width="68" height="7" rx="0" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="76" y="362" width="68" height="7" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<rect x="176" y="351" width="68" height="7" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<rect x="176" y="362" width="68" height="7" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<rect x="276" y="351" width="68" height="7" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<rect x="276" y="362" width="68" height="7" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<rect x="376" y="351" width="68" height="7" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<rect x="376" y="362" width="68" height="7" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<rect x="476" y="351" width="68" height="7" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<rect x="476" y="362" width="68" height="7" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<rect x="576" y="351" width="68" height="7" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<rect x="576" y="362" width="68" height="7" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<rect x="676" y="351" width="68" height="7" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<rect x="676" y="362" width="68" height="7" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<rect x="776" y="351" width="68" height="7" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<rect x="776" y="362" width="68" height="7" rx="0" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="20" y="365" font-size="16" text-anchor="start" fill="#7c3aed" font-weight="700">8</text>
+<line x1="460" y1="102" x2="260" y2="168" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="460" y1="102" x2="660" y2="168" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="260" y1="192" x2="160" y2="258" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="260" y1="192" x2="360" y2="258" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="660" y1="192" x2="560" y2="258" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="660" y1="192" x2="760" y2="258" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="160" y1="282" x2="110" y2="348" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="160" y1="282" x2="210" y2="348" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="360" y1="282" x2="310" y2="348" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="360" y1="282" x2="410" y2="348" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="560" y1="282" x2="510" y2="348" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="560" y1="282" x2="610" y2="348" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="760" y1="282" x2="710" y2="348" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="760" y1="282" x2="810" y2="348" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round"/>
+<text x="965" y="95" font-size="13" text-anchor="end" fill="#64748b" font-weight="400">ដើម</text>
+<text x="965" y="185" font-size="13" text-anchor="end" fill="#64748b" font-weight="400">ដងទី១</text>
+<text x="965" y="275" font-size="13" text-anchor="end" fill="#64748b" font-weight="400">ដងទី២</text>
+<text x="965" y="365" font-size="13" text-anchor="end" fill="#64748b" font-weight="400">ដងទី៣</text>
+<rect x="80" y="404" width="820" height="56" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1.2"/>
+<text x="490" y="428" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ក្រោយ x ដង៖ ADN កូន 2ˣ; មានច្រវាក់ចាស់ក្នុង 2 ម៉ូលេគុល; ម៉ូលេគុលថ្មីទាំងស្រុង 2ˣ − 2</text>
+<text x="490" y="450" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">x = 3៖ 8 ម៉ូលេគុល = 2 មានច្រវាក់ចាស់ + 6 ថ្មីទាំងស្រុង</text>
+</svg>
