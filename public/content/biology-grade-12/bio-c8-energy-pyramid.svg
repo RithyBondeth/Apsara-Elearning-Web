@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-ea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ax-dc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="1000" height="440" fill="#fbfaf5"/>
+<text x="500" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ពីរ៉ាមីតថាមពល (ច្បាប់ ១០%)</text>
+<path d="M170.0,400.0 L770.0,400.0 L697.3,322.0 L242.7,322.0 Z" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="470" y="359" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ស្រូវ (អ្នកផលិត)</text>
+<text x="470" y="377" font-size="13" text-anchor="middle" fill="#15803d" font-weight="700">50 000 kJ</text>
+<line x1="202.67" y1="344" x2="245.01" y2="300" stroke="#ea580c" stroke-width="2.4" marker-end="url(#ax-ea580c)"/>
+<text x="196.67" y="327" font-size="13" text-anchor="end" fill="#ea580c" font-weight="700">× 10%</text>
+<line x1="741.66" y1="361" x2="813.66" y2="361" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ax-dc2626)"/>
+<text x="813.66" y="366" font-size="12" text-anchor="start" fill="#dc2626" font-weight="400">កំដៅ ≈ 90%</text>
+<path d="M242.7,322.0 L697.3,322.0 L624.7,244.0 L315.3,244.0 Z" fill="#fef9c3" stroke="#a16207" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="470" y="281" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">កណ្ដូប (លំដាប់ទី១)</text>
+<text x="470" y="299" font-size="13" text-anchor="middle" fill="#a16207" font-weight="700">5 000 kJ</text>
+<line x1="275.34" y1="266" x2="317.68" y2="222" stroke="#ea580c" stroke-width="2.4" marker-end="url(#ax-ea580c)"/>
+<text x="269.34" y="249" font-size="13" text-anchor="end" fill="#ea580c" font-weight="700">× 10%</text>
+<line x1="668.99" y1="283" x2="740.99" y2="283" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ax-dc2626)"/>
+<text x="740.99" y="288" font-size="12" text-anchor="start" fill="#dc2626" font-weight="400">កំដៅ ≈ 90%</text>
+<path d="M315.3,244.0 L624.7,244.0 L552.0,166.0 L388.0,166.0 Z" fill="#ffedd5" stroke="#c2410c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="470" y="203" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">កង្កែប (លំដាប់ទី២)</text>
+<text x="470" y="221" font-size="13" text-anchor="middle" fill="#c2410c" font-weight="700">500 kJ</text>
+<line x1="348.01" y1="188" x2="390.35" y2="144" stroke="#ea580c" stroke-width="2.4" marker-end="url(#ax-ea580c)"/>
+<text x="342.01" y="171" font-size="13" text-anchor="end" fill="#ea580c" font-weight="700">× 10%</text>
+<line x1="596.32" y1="205" x2="668.32" y2="205" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ax-dc2626)"/>
+<text x="668.32" y="210" font-size="12" text-anchor="start" fill="#dc2626" font-weight="400">កំដៅ ≈ 90%</text>
+<path d="M388.0,166.0 L552.0,166.0 L479.3,88.0 L460.7,88.0 Z" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="470" y="133" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ពស់</text>
+<text x="470" y="151" font-size="13" text-anchor="middle" fill="#b91c1c" font-weight="700">50 kJ</text>
+<text x="504" y="102" font-size="12" text-anchor="start" fill="#64748b" font-weight="400">(លំដាប់ទី៣)</text>
+<line x1="523.65" y1="127" x2="595.65" y2="127" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ax-dc2626)"/>
+<text x="595.65" y="132" font-size="12" text-anchor="start" fill="#dc2626" font-weight="400">កំដៅ ≈ 90%</text>
+</svg>
