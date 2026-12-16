@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 420" width="840" height="420" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ax-2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="840" height="420" fill="#fbfaf5"/>
+<text x="420" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ស្តូម៉ាតបើក និងស្តូម៉ាតបិទ</text>
+<rect x="25" y="60" width="380" height="290" rx="12" fill="#f8fafc" stroke="#e5e7eb" stroke-width="1.5"/>
+<ellipse cx="85" cy="130" rx="52" ry="50" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
+<ellipse cx="75" cy="260" rx="48" ry="56" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
+<ellipse cx="345" cy="136" rx="52" ry="52" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
+<ellipse cx="351" cy="266" rx="50" ry="52" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
+<path d="M211,116 Q133,200 211,284 Q181,200 211,116 Z" fill="#bbf7d0" stroke="#15803d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M211,284 Q181,200 211,116" fill="none" stroke="#15803d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="175" cy="160" rx="4" ry="6" fill="#15803d" stroke="none" stroke-width="1.4"/>
+<ellipse cx="175" cy="190" rx="4" ry="6" fill="#15803d" stroke="none" stroke-width="1.4"/>
+<ellipse cx="175" cy="220" rx="4" ry="6" fill="#15803d" stroke="none" stroke-width="1.4"/>
+<ellipse cx="175" cy="248" rx="4" ry="6" fill="#15803d" stroke="none" stroke-width="1.4"/>
+<line x1="65" y1="180" x2="145" y2="180" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#ax-7c3aed)"/>
+<text x="105" y="170" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="700">K⁺</text>
+<line x1="65" y1="230" x2="145" y2="230" stroke="#2563eb" stroke-width="2.2" marker-end="url(#ax-2563eb)"/>
+<text x="105" y="222" font-size="13" text-anchor="middle" fill="#2563eb" font-weight="700">H₂O</text>
+<path d="M219,116 Q297,200 219,284 Q249,200 219,116 Z" fill="#bbf7d0" stroke="#15803d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M219,284 Q249,200 219,116" fill="none" stroke="#15803d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="255" cy="160" rx="4" ry="6" fill="#15803d" stroke="none" stroke-width="1.4"/>
+<ellipse cx="255" cy="190" rx="4" ry="6" fill="#15803d" stroke="none" stroke-width="1.4"/>
+<ellipse cx="255" cy="220" rx="4" ry="6" fill="#15803d" stroke="none" stroke-width="1.4"/>
+<ellipse cx="255" cy="248" rx="4" ry="6" fill="#15803d" stroke="none" stroke-width="1.4"/>
+<line x1="365" y1="180" x2="285" y2="180" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#ax-7c3aed)"/>
+<text x="325" y="170" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="700">K⁺</text>
+<line x1="365" y1="230" x2="285" y2="230" stroke="#2563eb" stroke-width="2.2" marker-end="url(#ax-2563eb)"/>
+<text x="325" y="222" font-size="13" text-anchor="middle" fill="#2563eb" font-weight="700">H₂O</text>
+<text x="215" y="376" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">ក. ស្តូម៉ាតបើក</text>
+<text x="215" y="400" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">K⁺ និងទឹកចូល → កោសិកាល្បាតពោង កោង</text>
+<rect x="435" y="60" width="380" height="290" rx="12" fill="#f8fafc" stroke="#e5e7eb" stroke-width="1.5"/>
+<ellipse cx="495" cy="130" rx="52" ry="50" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
+<ellipse cx="485" cy="260" rx="48" ry="56" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
+<ellipse cx="755" cy="136" rx="52" ry="52" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
+<ellipse cx="761" cy="266" rx="50" ry="52" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
+<path d="M621,116 Q543,200 621,284 Q617,200 621,116 Z" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M621,284 Q617,200 621,116" fill="none" stroke="#15803d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="595" cy="160" rx="4" ry="6" fill="#15803d" stroke="none" stroke-width="1.4"/>
+<ellipse cx="595" cy="190" rx="4" ry="6" fill="#15803d" stroke="none" stroke-width="1.4"/>
+<ellipse cx="595" cy="220" rx="4" ry="6" fill="#15803d" stroke="none" stroke-width="1.4"/>
+<ellipse cx="595" cy="248" rx="4" ry="6" fill="#15803d" stroke="none" stroke-width="1.4"/>
+<line x1="555" y1="180" x2="475" y2="180" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#ax-7c3aed)"/>
+<text x="515" y="170" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="700">K⁺</text>
+<line x1="555" y1="230" x2="475" y2="230" stroke="#2563eb" stroke-width="2.2" marker-end="url(#ax-2563eb)"/>
+<text x="515" y="222" font-size="13" text-anchor="middle" fill="#2563eb" font-weight="700">H₂O</text>
+<path d="M629,116 Q707,200 629,284 Q633,200 629,116 Z" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M629,284 Q633,200 629,116" fill="none" stroke="#15803d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="655" cy="160" rx="4" ry="6" fill="#15803d" stroke="none" stroke-width="1.4"/>
+<ellipse cx="655" cy="190" rx="4" ry="6" fill="#15803d" stroke="none" stroke-width="1.4"/>
+<ellipse cx="655" cy="220" rx="4" ry="6" fill="#15803d" stroke="none" stroke-width="1.4"/>
+<ellipse cx="655" cy="248" rx="4" ry="6" fill="#15803d" stroke="none" stroke-width="1.4"/>
+<line x1="695" y1="180" x2="775" y2="180" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#ax-7c3aed)"/>
+<text x="735" y="170" font-size="14" text-anchor="middle" fill="#7c3aed" font-weight="700">K⁺</text>
+<line x1="695" y1="230" x2="775" y2="230" stroke="#2563eb" stroke-width="2.2" marker-end="url(#ax-2563eb)"/>
+<text x="735" y="222" font-size="13" text-anchor="middle" fill="#2563eb" font-weight="700">H₂O</text>
+<text x="625" y="376" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">ខ. ស្តូម៉ាតបិទ</text>
+<text x="625" y="400" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">K⁺ និងទឹកចេញ → កោសិកាល្បាតស្រពោន ត្រង់</text>
+<circle cx="221" cy="200" r="2.6" fill="#64748b"/>
+<polyline points="221,200 286,80 300,80" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="306" y="84.32" font-size="12" text-anchor="start" fill="#1f2937" font-weight="400">អូស្យូល (រន្ធ)</text>
+<circle cx="179" cy="170" r="2.6" fill="#64748b"/>
+<polyline points="179,170 124,80 110,80" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="104" y="84.32" font-size="12" text-anchor="end" fill="#15803d" font-weight="400">កោសិកាល្បាត</text>
+</svg>
