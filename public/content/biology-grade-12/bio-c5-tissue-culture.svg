@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 370" width="1000" height="370" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="1000" height="370" fill="#fbfaf5"/>
+<text x="500" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ការបង្កើតក្លូនរុក្ខជាតិដោយបណ្ដុះជាលិកា</text>
+<line x1="80" y1="246" x2="80" y2="156" stroke="#15803d" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="58" cy="190" rx="24" ry="10" fill="#86efac" stroke="#15803d" stroke-width="1.4" transform="rotate(-25 58 190)"/>
+<ellipse cx="102" cy="176" rx="24" ry="10" fill="#86efac" stroke="#15803d" stroke-width="1.4" transform="rotate(25 102 176)"/>
+<ellipse cx="80" cy="152" rx="12" ry="16" fill="#bbf7d0" stroke="#15803d" stroke-width="1.4"/>
+<circle cx="80" cy="152" r="22" fill="none" stroke="#dc2626" stroke-width="2"/>
+<text x="80" y="280" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ដើមមេ</text>
+<text x="80" y="300" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">កាត់យកពន្លក</text>
+<line x1="130" y1="200" x2="180" y2="200" stroke="#64748b" stroke-width="2" marker-end="url(#ax-64748b)"/>
+<path d="M226,150 L226,180 L196,246 L284,246 L254,180 L254,150 Z" fill="#ffffff" stroke="#94a3b8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M206,224 L274,224 L283,244 L197,244 Z" fill="#fef9c3" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="224" y="142" width="32" height="10" rx="2" fill="#e5e7eb" stroke="#94a3b8" stroke-width="1.2"/>
+<ellipse cx="240" cy="220" rx="8" ry="6" fill="#bbf7d0" stroke="#15803d" stroke-width="1.4"/>
+<text x="240" y="280" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">មជ្ឈដ្ឋានបណ្ដុះ</text>
+<text x="240" y="300" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">ស្ករ រ៉ែ អរម៉ូន</text>
+<line x1="300" y1="200" x2="350" y2="200" stroke="#64748b" stroke-width="2" marker-end="url(#ax-64748b)"/>
+<path d="M396,150 L396,180 L366,246 L454,246 L424,180 L424,150 Z" fill="#ffffff" stroke="#94a3b8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M376,224 L444,224 L453,244 L367,244 Z" fill="#fef9c3" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="394" y="142" width="32" height="10" rx="2" fill="#e5e7eb" stroke="#94a3b8" stroke-width="1.2"/>
+<circle cx="414.8" cy="214" r="6" fill="#d9f99d" stroke="#65a30d" stroke-width="1"/>
+<circle cx="419.2" cy="220.7" r="6" fill="#d9f99d" stroke="#65a30d" stroke-width="1"/>
+<circle cx="412" cy="217.6" r="6" fill="#d9f99d" stroke="#65a30d" stroke-width="1"/>
+<circle cx="407.6" cy="209.2" r="6" fill="#d9f99d" stroke="#65a30d" stroke-width="1"/>
+<circle cx="398.7" cy="207.8" r="6" fill="#d9f99d" stroke="#65a30d" stroke-width="1"/>
+<circle cx="398.8" cy="215.5" r="6" fill="#d9f99d" stroke="#65a30d" stroke-width="1"/>
+<circle cx="407.6" cy="221" r="6" fill="#d9f99d" stroke="#65a30d" stroke-width="1"/>
+<circle cx="412.2" cy="216.2" r="6" fill="#d9f99d" stroke="#65a30d" stroke-width="1"/>
+<circle cx="419.3" cy="208.2" r="6" fill="#d9f99d" stroke="#65a30d" stroke-width="1"/>
+<text x="410" y="280" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ដុំកោសិកា</text>
+<text x="410" y="300" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">កោសិកាចែកដោយមីតូស</text>
+<line x1="470" y1="200" x2="520" y2="200" stroke="#64748b" stroke-width="2" marker-end="url(#ax-64748b)"/>
+<path d="M546,80 L546,110 L516,176 L604,176 L574,110 L574,80 Z" fill="#ffffff" stroke="#94a3b8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M526,154 L594,154 L603,174 L517,174 Z" fill="#fef9c3" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="544" y="72" width="32" height="10" rx="2" fill="#e5e7eb" stroke="#94a3b8" stroke-width="1.2"/>
+<circle cx="560" cy="146" r="6" fill="#d9f99d" stroke="#65a30d" stroke-width="1"/>
+<line x1="560" y1="150" x2="560" y2="129.6" stroke="#15803d" stroke-width="2.4" stroke-linecap="round"/>
+<ellipse cx="554" cy="136.8" rx="6" ry="3" fill="#86efac" stroke="#15803d" stroke-width="1.2" transform="rotate(-30 554 136.8)"/>
+<ellipse cx="566" cy="132" rx="6" ry="3" fill="#86efac" stroke="#15803d" stroke-width="1.2" transform="rotate(30 566 132)"/>
+<path d="M546,200 L546,230 L516,296 L604,296 L574,230 L574,200 Z" fill="#ffffff" stroke="#94a3b8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M526,274 L594,274 L603,294 L517,294 Z" fill="#fef9c3" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="544" y="192" width="32" height="10" rx="2" fill="#e5e7eb" stroke="#94a3b8" stroke-width="1.2"/>
+<circle cx="560" cy="266" r="6" fill="#d9f99d" stroke="#65a30d" stroke-width="1"/>
+<line x1="560" y1="270" x2="560" y2="249.6" stroke="#15803d" stroke-width="2.4" stroke-linecap="round"/>
+<ellipse cx="554" cy="256.8" rx="6" ry="3" fill="#86efac" stroke="#15803d" stroke-width="1.2" transform="rotate(-30 554 256.8)"/>
+<ellipse cx="566" cy="252" rx="6" ry="3" fill="#86efac" stroke="#15803d" stroke-width="1.2" transform="rotate(30 566 252)"/>
+<path d="M638,140 L638,170 L608,236 L696,236 L666,170 L666,140 Z" fill="#ffffff" stroke="#94a3b8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M618,214 L686,214 L695,234 L609,234 Z" fill="#fef9c3" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="636" y="132" width="32" height="10" rx="2" fill="#e5e7eb" stroke="#94a3b8" stroke-width="1.2"/>
+<circle cx="652" cy="206" r="6" fill="#d9f99d" stroke="#65a30d" stroke-width="1"/>
+<line x1="652" y1="210" x2="652" y2="189.6" stroke="#15803d" stroke-width="2.4" stroke-linecap="round"/>
+<ellipse cx="646" cy="196.8" rx="6" ry="3" fill="#86efac" stroke="#15803d" stroke-width="1.2" transform="rotate(-30 646 196.8)"/>
+<ellipse cx="658" cy="192" rx="6" ry="3" fill="#86efac" stroke="#15803d" stroke-width="1.2" transform="rotate(30 658 192)"/>
+<text x="610" y="322" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">កាត់ចែក ហើយបណ្ដុះបន្ត</text>
+<line x1="710" y1="200" x2="760" y2="200" stroke="#64748b" stroke-width="2" marker-end="url(#ax-64748b)"/>
+<path d="M775.6,184.0 L804.4,184.0 L800.8,203.8 L779.2,203.8 Z" fill="#fed7aa" stroke="#c2410c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="790" y1="184" x2="790" y2="153.4" stroke="#15803d" stroke-width="2.4" stroke-linecap="round"/>
+<ellipse cx="781" cy="164.2" rx="9" ry="4.5" fill="#86efac" stroke="#15803d" stroke-width="1.2" transform="rotate(-30 781 164.2)"/>
+<ellipse cx="799" cy="157" rx="9" ry="4.5" fill="#86efac" stroke="#15803d" stroke-width="1.2" transform="rotate(30 799 157)"/>
+<path d="M775.6,250.0 L804.4,250.0 L800.8,269.8 L779.2,269.8 Z" fill="#fed7aa" stroke="#c2410c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="790" y1="250" x2="790" y2="219.4" stroke="#15803d" stroke-width="2.4" stroke-linecap="round"/>
+<ellipse cx="781" cy="230.2" rx="9" ry="4.5" fill="#86efac" stroke="#15803d" stroke-width="1.2" transform="rotate(-30 781 230.2)"/>
+<ellipse cx="799" cy="223" rx="9" ry="4.5" fill="#86efac" stroke="#15803d" stroke-width="1.2" transform="rotate(30 799 223)"/>
+<path d="M827.6,184.0 L856.4,184.0 L852.8,203.8 L831.2,203.8 Z" fill="#fed7aa" stroke="#c2410c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="842" y1="184" x2="842" y2="153.4" stroke="#15803d" stroke-width="2.4" stroke-linecap="round"/>
+<ellipse cx="833" cy="164.2" rx="9" ry="4.5" fill="#86efac" stroke="#15803d" stroke-width="1.2" transform="rotate(-30 833 164.2)"/>
+<ellipse cx="851" cy="157" rx="9" ry="4.5" fill="#86efac" stroke="#15803d" stroke-width="1.2" transform="rotate(30 851 157)"/>
+<path d="M827.6,250.0 L856.4,250.0 L852.8,269.8 L831.2,269.8 Z" fill="#fed7aa" stroke="#c2410c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="842" y1="250" x2="842" y2="219.4" stroke="#15803d" stroke-width="2.4" stroke-linecap="round"/>
+<ellipse cx="833" cy="230.2" rx="9" ry="4.5" fill="#86efac" stroke="#15803d" stroke-width="1.2" transform="rotate(-30 833 230.2)"/>
+<ellipse cx="851" cy="223" rx="9" ry="4.5" fill="#86efac" stroke="#15803d" stroke-width="1.2" transform="rotate(30 851 223)"/>
+<path d="M879.6,184.0 L908.4,184.0 L904.8,203.8 L883.2,203.8 Z" fill="#fed7aa" stroke="#c2410c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="894" y1="184" x2="894" y2="153.4" stroke="#15803d" stroke-width="2.4" stroke-linecap="round"/>
+<ellipse cx="885" cy="164.2" rx="9" ry="4.5" fill="#86efac" stroke="#15803d" stroke-width="1.2" transform="rotate(-30 885 164.2)"/>
+<ellipse cx="903" cy="157" rx="9" ry="4.5" fill="#86efac" stroke="#15803d" stroke-width="1.2" transform="rotate(30 903 157)"/>
+<path d="M879.6,250.0 L908.4,250.0 L904.8,269.8 L883.2,269.8 Z" fill="#fed7aa" stroke="#c2410c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="894" y1="250" x2="894" y2="219.4" stroke="#15803d" stroke-width="2.4" stroke-linecap="round"/>
+<ellipse cx="885" cy="230.2" rx="9" ry="4.5" fill="#86efac" stroke="#15803d" stroke-width="1.2" transform="rotate(-30 885 230.2)"/>
+<ellipse cx="903" cy="223" rx="9" ry="4.5" fill="#86efac" stroke="#15803d" stroke-width="1.2" transform="rotate(30 903 223)"/>
+<path d="M931.6,184.0 L960.4,184.0 L956.8,203.8 L935.2,203.8 Z" fill="#fed7aa" stroke="#c2410c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="946" y1="184" x2="946" y2="153.4" stroke="#15803d" stroke-width="2.4" stroke-linecap="round"/>
+<ellipse cx="937" cy="164.2" rx="9" ry="4.5" fill="#86efac" stroke="#15803d" stroke-width="1.2" transform="rotate(-30 937 164.2)"/>
+<ellipse cx="955" cy="157" rx="9" ry="4.5" fill="#86efac" stroke="#15803d" stroke-width="1.2" transform="rotate(30 955 157)"/>
+<path d="M931.6,250.0 L960.4,250.0 L956.8,269.8 L935.2,269.8 Z" fill="#fed7aa" stroke="#c2410c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="946" y1="250" x2="946" y2="219.4" stroke="#15803d" stroke-width="2.4" stroke-linecap="round"/>
+<ellipse cx="937" cy="230.2" rx="9" ry="4.5" fill="#86efac" stroke="#15803d" stroke-width="1.2" transform="rotate(-30 937 230.2)"/>
+<ellipse cx="955" cy="223" rx="9" ry="4.5" fill="#86efac" stroke="#15803d" stroke-width="1.2" transform="rotate(30 955 223)"/>
+<text x="868" y="300" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">រុក្ខជាតិតូចរាប់ពាន់</text>
+<text x="868" y="320" font-size="12" text-anchor="middle" fill="#15803d" font-weight="700">សែនដូចដើមមេ = ក្លូន</text>
+</svg>
