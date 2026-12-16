@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="1000" height="440" fill="#fbfaf5"/>
+<text x="500" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ថាមពលក្នុងអាហាររបស់កណ្ដូប ទៅណាខ្លះ?</text>
+<line x1="101.2" y1="140" x2="79.2" y2="162" stroke="#4d7c0f" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M114.4,140 L96.8,118 L83.6,159.8" fill="none" stroke="#4d7c0f" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="110" cy="140" rx="35.2" ry="11" fill="#a3e635" stroke="#4d7c0f" stroke-width="1.2"/>
+<circle cx="143" cy="135.6" r="9.9" fill="#a3e635" stroke="#4d7c0f" stroke-width="1.2"/>
+<line x1="147.4" y1="129" x2="167.2" y2="109.2" stroke="#4d7c0f" stroke-width="1" stroke-linecap="round"/>
+<text x="110" y="200" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">កណ្ដូបស៊ីស្លឹក</text>
+<text x="110" y="220" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">= 100%</text>
+<rect x="180" y="70" width="30" height="260" rx="0" fill="#fde68a" stroke="#a16207" stroke-width="1.4"/>
+<path d="M210,70 C425,70 425,60 640,60 L640,216 C425,216 425,226 210,226 Z" fill="#fecaca" stroke="#dc2626" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="654" y="136" font-size="16" text-anchor="start" fill="#dc2626" font-weight="700">≈ 60%</text>
+<text x="654" y="156" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ដង្ហើមកោសិកា → កំដៅ ចលនា</text>
+<path d="M210,226 C425,226 425,244 640,244 L640,322 C425,322 425,304 210,304 Z" fill="#e7d3b8" stroke="#92400e" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="654" y="281" font-size="16" text-anchor="start" fill="#92400e" font-weight="700">≈ 30%</text>
+<text x="654" y="301" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">លាមក → អ្នកបំបែក</text>
+<path d="M210,304 C425,304 425,350 640,350 L640,376 C425,376 425,330 210,330 Z" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="654" y="361" font-size="16" text-anchor="start" fill="#16a34a" font-weight="700">≈ 10%</text>
+<text x="654" y="381" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">សាច់ថ្មី → ទៅកម្រិតបន្ទាប់</text>
+<text x="500" y="426" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">តម្លៃប្រហាក់ប្រហែល៖ មានតែប្រហែល ១០% ប៉ុណ្ណោះ ដែលសត្វស៊ីកណ្ដូបអាចទទួលបាន</text>
+</svg>

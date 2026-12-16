@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-ea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="1000" height="260" fill="#fbfaf5"/>
+<text x="500" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ខ្សែអាហារវាលស្រែ</text>
+<rect x="33" y="70" width="150" height="130" rx="14" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
+<path d="M108,145 Q103.2,118 96,91" fill="none" stroke="#16a34a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M108,145 Q108,118 108,91" fill="none" stroke="#16a34a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M108,145 Q112.8,118 120,91" fill="none" stroke="#16a34a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="120" cy="94" rx="3.3" ry="5.4" fill="#facc15" stroke="#a16207" stroke-width="0.8" transform="rotate(30 120 94)"/>
+<ellipse cx="122.3" cy="101.5" rx="3.3" ry="5.4" fill="#facc15" stroke="#a16207" stroke-width="0.8" transform="rotate(30 122.3 101.5)"/>
+<ellipse cx="124.5" cy="109" rx="3.3" ry="5.4" fill="#facc15" stroke="#a16207" stroke-width="0.8" transform="rotate(30 124.5 109)"/>
+<ellipse cx="126.8" cy="116.5" rx="3.3" ry="5.4" fill="#facc15" stroke="#a16207" stroke-width="0.8" transform="rotate(30 126.8 116.5)"/>
+<text x="108" y="170" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">ស្រូវ</text>
+<text x="108" y="190" font-size="12" text-anchor="middle" fill="#15803d" font-weight="700">អ្នកផលិត</text>
+<line x1="189" y1="135" x2="223" y2="135" stroke="#ea580c" stroke-width="3" marker-end="url(#ax-ea580c)"/>
+<rect x="229" y="70" width="150" height="130" rx="14" fill="#fef9c3" stroke="#a16207" stroke-width="1.6"/>
+<line x1="298" y1="118" x2="283" y2="133" stroke="#4d7c0f" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M307,118 L295,103 L286,131.5" fill="none" stroke="#4d7c0f" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="304" cy="118" rx="24" ry="7.5" fill="#a3e635" stroke="#4d7c0f" stroke-width="1.2"/>
+<circle cx="326.5" cy="115" r="6.8" fill="#a3e635" stroke="#4d7c0f" stroke-width="1.2"/>
+<line x1="329.5" y1="110.5" x2="343" y2="97" stroke="#4d7c0f" stroke-width="1" stroke-linecap="round"/>
+<text x="304" y="170" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">កណ្ដូប</text>
+<text x="304" y="190" font-size="12" text-anchor="middle" fill="#a16207" font-weight="700">លំដាប់ទី១</text>
+<line x1="385" y1="135" x2="419" y2="135" stroke="#ea580c" stroke-width="3" marker-end="url(#ax-ea580c)"/>
+<rect x="425" y="70" width="150" height="130" rx="14" fill="#ffedd5" stroke="#c2410c" stroke-width="1.6"/>
+<ellipse cx="485" cy="127" rx="10.5" ry="6" fill="#4ade80" stroke="#166534" stroke-width="1" transform="rotate(30 485 127)"/>
+<ellipse cx="515" cy="127" rx="10.5" ry="6" fill="#4ade80" stroke="#166534" stroke-width="1" transform="rotate(-30 515 127)"/>
+<ellipse cx="500" cy="118" rx="16.5" ry="13.5" fill="#4ade80" stroke="#166534" stroke-width="1.2"/>
+<circle cx="492.5" cy="107.5" r="3.9" fill="#fff" stroke="#166534" stroke-width="1"/>
+<circle cx="507.5" cy="107.5" r="3.9" fill="#fff" stroke="#166534" stroke-width="1"/>
+<text x="500" y="170" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">កង្កែប</text>
+<text x="500" y="190" font-size="12" text-anchor="middle" fill="#c2410c" font-weight="700">លំដាប់ទី២</text>
+<line x1="581" y1="135" x2="615" y2="135" stroke="#ea580c" stroke-width="3" marker-end="url(#ax-ea580c)"/>
+<rect x="621" y="70" width="150" height="130" rx="14" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6"/>
+<path d="M657,127 q12,-21 24,0 t24,0 t24,0" fill="none" stroke="#65a30d" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="735" cy="121" rx="9" ry="6" fill="#65a30d" stroke="#3f6212" stroke-width="1"/>
+<circle cx="738" cy="119.5" r="1.5" fill="#1f2937" stroke="#1f2937" stroke-width="0.5"/>
+<text x="696" y="170" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">ពស់</text>
+<text x="696" y="190" font-size="12" text-anchor="middle" fill="#b91c1c" font-weight="700">លំដាប់ទី៣</text>
+<line x1="777" y1="135" x2="811" y2="135" stroke="#ea580c" stroke-width="3" marker-end="url(#ax-ea580c)"/>
+<rect x="817" y="70" width="150" height="130" rx="14" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6"/>
+<path d="M850,109 Q874,94 892,121 Q910,94 934,109 Q910,115 892,130 Q874,115 850,109 Z" fill="#92400e" stroke="#451a03" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="892" cy="113.5" r="6" fill="#fff" stroke="#451a03" stroke-width="1"/>
+<path d="M892.0,116.5 L896.5,121.0 L892.0,122.5 Z" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="892" y="170" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="700">ឥន្ទ្រី</text>
+<text x="892" y="190" font-size="12" text-anchor="middle" fill="#6d28d9" font-weight="700">លំដាប់ទី៤</text>
+<text x="500" y="238" font-size="13" text-anchor="middle" fill="#64748b" font-weight="400">ព្រួញ = «ត្រូវបានស៊ីដោយ» (ទិសដែលថាមពលហូរ)</text>
+</svg>

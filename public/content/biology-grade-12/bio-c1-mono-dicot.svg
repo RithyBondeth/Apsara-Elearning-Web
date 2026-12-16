@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 640" width="840" height="640" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="840" height="640" fill="#fbfaf5"/>
+<text x="420" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ម៉ូណូកូទីលេដូន និងឌីកូទីលេដូន៖ ភាពខុសគ្នាទាំងប្រាំ</text>
+<rect x="210" y="48" width="309" height="36" rx="8" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<text x="367.5" y="72" font-size="16" text-anchor="middle" fill="#0369a1" font-weight="700">ម៉ូណូកូទីលេដូន</text>
+<rect x="525" y="48" width="309" height="36" rx="8" fill="#fef3c7" stroke="none" stroke-width="1.5"/>
+<text x="682.5" y="72" font-size="16" text-anchor="middle" fill="#b45309" font-weight="700">ឌីកូទីលេដូន</text>
+<text x="28" y="151" font-size="15" text-anchor="start" fill="#1f2937" font-weight="700">កូទីលេដុង</text>
+<text x="370" y="151" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">មួយ</text>
+<text x="685" y="151" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">ពីរ</text>
+<line x1="20" y1="200" x2="820" y2="200" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="28" y="259" font-size="15" text-anchor="start" fill="#1f2937" font-weight="700">សរសៃស្លឹក</text>
+<text x="370" y="259" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">ស្រប</text>
+<text x="685" y="259" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">បែកមែក (សំណាញ់)</text>
+<line x1="20" y1="308" x2="820" y2="308" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="28" y="367" font-size="15" text-anchor="start" fill="#1f2937" font-weight="700">បាច់សរសៃនាំក្នុងដើម</text>
+<text x="370" y="367" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">រាយប៉ាយពេញដើម</text>
+<text x="685" y="367" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">តម្រៀបជារង្វង់</text>
+<line x1="20" y1="416" x2="820" y2="416" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="28" y="475" font-size="15" text-anchor="start" fill="#1f2937" font-weight="700">ផ្នែកនៃផ្កា</text>
+<text x="370" y="475" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">ពហុគុណនៃ ៣</text>
+<text x="685" y="475" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">ពហុគុណនៃ ៤ ឬ ៥</text>
+<line x1="20" y1="524" x2="820" y2="524" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="28" y="583" font-size="15" text-anchor="start" fill="#1f2937" font-weight="700">ឫស</text>
+<text x="370" y="583" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">ឫសស្លែ</text>
+<text x="685" y="583" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">ឫសកែវ</text>
+<ellipse cx="290" cy="146" rx="46" ry="30" fill="#fef9c3" stroke="#a16207" stroke-width="1.6"/>
+<ellipse cx="304" cy="146" rx="22" ry="20" fill="#86efac" stroke="#15803d" stroke-width="1.4"/>
+<ellipse cx="605" cy="146" rx="46" ry="30" fill="#fef9c3" stroke="#a16207" stroke-width="1.6"/>
+<ellipse cx="605" cy="135" rx="38" ry="12" fill="#86efac" stroke="#15803d" stroke-width="1.4"/>
+<ellipse cx="605" cy="157" rx="38" ry="12" fill="#86efac" stroke="#15803d" stroke-width="1.4"/>
+<path d="M220,264 Q290,220 360,248 Q290,280 220,264 Z" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M224,263 Q290,240 356,249" fill="none" stroke="#15803d" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M224,263 Q290,245 356,249" fill="none" stroke="#15803d" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M224,263 Q290,250 356,249" fill="none" stroke="#15803d" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M224,263 Q290,255 356,249" fill="none" stroke="#15803d" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M543,254 Q605,210 667,254 Q605,298 543,254 Z" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="543" y1="254" x2="665" y2="254" stroke="#15803d" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="565" y1="254" x2="579" y2="239.49510926118626" stroke="#15803d" stroke-width="1" stroke-linecap="round"/>
+<line x1="565" y1="254" x2="579" y2="268.50489073881374" stroke="#15803d" stroke-width="1" stroke-linecap="round"/>
+<line x1="587" y1="254" x2="601" y2="236.4732570239334" stroke="#15803d" stroke-width="1" stroke-linecap="round"/>
+<line x1="587" y1="254" x2="601" y2="271.5267429760666" stroke="#15803d" stroke-width="1" stroke-linecap="round"/>
+<line x1="609" y1="254" x2="623" y2="237.8834547346514" stroke="#15803d" stroke-width="1" stroke-linecap="round"/>
+<line x1="609" y1="254" x2="623" y2="270.1165452653486" stroke="#15803d" stroke-width="1" stroke-linecap="round"/>
+<line x1="631" y1="254" x2="645" y2="243.72570239334027" stroke="#15803d" stroke-width="1" stroke-linecap="round"/>
+<line x1="631" y1="254" x2="645" y2="264.27429760665973" stroke="#15803d" stroke-width="1" stroke-linecap="round"/>
+<circle cx="290" cy="362" r="42" fill="#f0fdf4" stroke="#15803d" stroke-width="1.6"/>
+<circle cx="605" cy="362" r="42" fill="#f0fdf4" stroke="#15803d" stroke-width="1.6"/>
+<ellipse cx="274.28" cy="375.93" rx="4" ry="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<ellipse cx="302.98" cy="353.62" rx="4" ry="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<ellipse cx="289.93" cy="345.25" rx="4" ry="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<ellipse cx="263.92" cy="341.7" rx="4" ry="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<ellipse cx="289.89" cy="370.65" rx="4" ry="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<ellipse cx="312.62" cy="336.71" rx="4" ry="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<ellipse cx="318.82" cy="353.35" rx="4" ry="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<ellipse cx="305.09" cy="368.34" rx="4" ry="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<ellipse cx="271.24" cy="356.53" rx="4" ry="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<ellipse cx="301.08" cy="385.65" rx="4" ry="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<ellipse cx="318.25" cy="375.97" rx="4" ry="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<ellipse cx="260.25" cy="364.21" rx="4" ry="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<ellipse cx="277.31" cy="337.02" rx="4" ry="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<ellipse cx="281.02" cy="388.18" rx="4" ry="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<ellipse cx="633" cy="362" rx="4.5" ry="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1" transform="rotate(90 633 362)"/>
+<ellipse cx="627.65" cy="378.46" rx="4.5" ry="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1" transform="rotate(126 627.65 378.46)"/>
+<ellipse cx="613.65" cy="388.63" rx="4.5" ry="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1" transform="rotate(162 613.65 388.63)"/>
+<ellipse cx="596.35" cy="388.63" rx="4.5" ry="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1" transform="rotate(198 596.35 388.63)"/>
+<ellipse cx="582.35" cy="378.46" rx="4.5" ry="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1" transform="rotate(234 582.35 378.46)"/>
+<ellipse cx="577" cy="362" rx="4.5" ry="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1" transform="rotate(270 577 362)"/>
+<ellipse cx="582.35" cy="345.54" rx="4.5" ry="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1" transform="rotate(306 582.35 345.54)"/>
+<ellipse cx="596.35" cy="335.37" rx="4.5" ry="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1" transform="rotate(342 596.35 335.37)"/>
+<ellipse cx="613.65" cy="335.37" rx="4.5" ry="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1" transform="rotate(378 613.65 335.37)"/>
+<ellipse cx="627.65" cy="345.54" rx="4.5" ry="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1" transform="rotate(414 627.65 345.54)"/>
+<ellipse cx="290" cy="448" rx="22" ry="12" fill="#fce7f3" stroke="#db2777" stroke-width="1.4" transform="rotate(-90 290 448)"/>
+<ellipse cx="309.05" cy="481" rx="22" ry="12" fill="#fce7f3" stroke="#db2777" stroke-width="1.4" transform="rotate(30 309.05 481)"/>
+<ellipse cx="270.95" cy="481" rx="22" ry="12" fill="#fce7f3" stroke="#db2777" stroke-width="1.4" transform="rotate(150 270.95 481)"/>
+<circle cx="290" cy="470" r="8" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.4"/>
+<ellipse cx="605" cy="448" rx="22" ry="12" fill="#fce7f3" stroke="#db2777" stroke-width="1.4" transform="rotate(-90 605 448)"/>
+<ellipse cx="625.92" cy="463.2" rx="22" ry="12" fill="#fce7f3" stroke="#db2777" stroke-width="1.4" transform="rotate(-18 625.92 463.2)"/>
+<ellipse cx="617.93" cy="487.8" rx="22" ry="12" fill="#fce7f3" stroke="#db2777" stroke-width="1.4" transform="rotate(54 617.93 487.8)"/>
+<ellipse cx="592.07" cy="487.8" rx="22" ry="12" fill="#fce7f3" stroke="#db2777" stroke-width="1.4" transform="rotate(126 592.07 487.8)"/>
+<ellipse cx="584.08" cy="463.2" rx="22" ry="12" fill="#fce7f3" stroke="#db2777" stroke-width="1.4" transform="rotate(198 584.08 463.2)"/>
+<circle cx="605" cy="470" r="8" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.4"/>
+<line x1="290" y1="530" x2="290" y2="542" stroke="#15803d" stroke-width="4" stroke-linecap="round"/>
+<path d="M290,542 Q266,578 246,616" fill="none" stroke="#a16207" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M290,542 Q272,578 257,616" fill="none" stroke="#a16207" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M290,542 Q278,578 268,616" fill="none" stroke="#a16207" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M290,542 Q284,578 279,616" fill="none" stroke="#a16207" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M290,542 Q290,578 290,616" fill="none" stroke="#a16207" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M290,542 Q296,578 301,616" fill="none" stroke="#a16207" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M290,542 Q302,578 312,616" fill="none" stroke="#a16207" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M290,542 Q308,578 323,616" fill="none" stroke="#a16207" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M290,542 Q314,578 334,616" fill="none" stroke="#a16207" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="605" y1="530" x2="605" y2="542" stroke="#15803d" stroke-width="4" stroke-linecap="round"/>
+<path d="M598,542 L605,622 L612,542 Z" fill="#fde68a" stroke="#a16207" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M605,562 Q589,566 575,576" fill="none" stroke="#a16207" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M605,572 Q621,576 635,586" fill="none" stroke="#a16207" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M605,586 Q589,590 575,600" fill="none" stroke="#a16207" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M605,596 Q621,600 635,610" fill="none" stroke="#a16207" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M605,608 Q589,612 575,622" fill="none" stroke="#a16207" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

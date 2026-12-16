@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" width="1000" height="480" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-ea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ax-16a34a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="ax-dc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="1000" height="480" fill="#fbfaf5"/>
+<text x="500" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">អ្នកផលិត អ្នកស៊ី អ្នកបំបែក៖ ថាមពលហូរ រូបធាតុវិល</text>
+<line x1="128" y1="150" x2="138" y2="150" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="122.9" y1="169" x2="131.6" y2="174" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="109" y1="182.9" x2="114" y2="191.6" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="90" y1="188" x2="90" y2="198" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="71" y1="182.9" x2="66" y2="191.6" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="57.1" y1="169" x2="48.4" y2="174" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="52" y1="150" x2="42" y2="150" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="57.1" y1="131" x2="48.4" y2="126" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="71" y1="117.1" x2="66" y2="108.4" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="90" y1="112" x2="90" y2="102" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="109" y1="117.1" x2="114" y2="108.4" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="122.9" y1="131" x2="131.6" y2="126" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="90" cy="150" r="32" fill="#fde047" stroke="#ca8a04" stroke-width="1.6"/>
+<text x="90" y="214" font-size="13" text-anchor="middle" fill="#a16207" font-weight="700">ព្រះអាទិត្យ</text>
+<rect x="215" y="115" width="230" height="70" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
+<text x="330" y="147" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">អ្នកផលិត</text>
+<text x="330" y="165" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">រុក្ខជាតិ សារាយ</text>
+<rect x="605" y="115" width="230" height="70" rx="10" fill="#ffedd5" stroke="#c2410c" stroke-width="1.6"/>
+<text x="720" y="147" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">អ្នកស៊ី</text>
+<text x="720" y="165" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">តិណាសី មំសាសី សព្វាសី</text>
+<rect x="605" y="305" width="230" height="70" rx="10" fill="#f5f5f4" stroke="#78716c" stroke-width="1.6"/>
+<text x="720" y="337" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">អ្នកបំបែក</text>
+<text x="720" y="355" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">ផ្សិត បាក់តេរី</text>
+<rect x="205" y="305" width="250" height="70" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="330" y="337" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">CO₂ ទឹក អំបិលរ៉ែ</text>
+<text x="330" y="355" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">ក្នុងខ្យល់ ទឹក ដី</text>
+<line x1="132" y1="150" x2="212" y2="150" stroke="#ea580c" stroke-width="3.4" marker-end="url(#ax-ea580c)"/>
+<text x="172" y="140" font-size="12" text-anchor="middle" fill="#ea580c" font-weight="700">ពន្លឺ</text>
+<line x1="448" y1="135" x2="602" y2="135" stroke="#ea580c" stroke-width="3.4" marker-end="url(#ax-ea580c)"/>
+<text x="525" y="124" font-size="12" text-anchor="middle" fill="#ea580c" font-weight="700">ថាមពលគីមី (អាហារ)</text>
+<line x1="745" y1="188" x2="745" y2="302" stroke="#ea580c" stroke-width="3.4" marker-end="url(#ax-ea580c)"/>
+<line x1="448" y1="165" x2="602" y2="165" stroke="#16a34a" stroke-width="2.4" marker-end="url(#ax-16a34a)"/>
+<text x="525" y="184" font-size="12" text-anchor="middle" fill="#16a34a" font-weight="700">ការស៊ី</text>
+<line x1="705" y1="188" x2="705" y2="302" stroke="#16a34a" stroke-width="2.4" marker-end="url(#ax-16a34a)"/>
+<text x="698" y="250" font-size="12" text-anchor="end" fill="#16a34a" font-weight="700">សាកសព លាមក</text>
+<line x1="602" y1="340" x2="458" y2="340" stroke="#16a34a" stroke-width="2.4" marker-end="url(#ax-16a34a)"/>
+<text x="530" y="330" font-size="12" text-anchor="middle" fill="#16a34a" font-weight="700">បំបែក</text>
+<line x1="330" y1="302" x2="330" y2="188" stroke="#16a34a" stroke-width="2.4" marker-end="url(#ax-16a34a)"/>
+<text x="322" y="250" font-size="12" text-anchor="end" fill="#16a34a" font-weight="700">ស្រូបយក</text>
+<line x1="440" y1="182" x2="610" y2="312" stroke="#16a34a" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#ax-16a34a)"/>
+<text x="560" y="262" font-size="12" text-anchor="middle" fill="#16a34a" font-weight="400">ស្លឹកជ្រុះ</text>
+<line x1="330" y1="112" x2="330" y2="70" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ax-dc2626)"/>
+<text x="330" y="62" font-size="12" text-anchor="middle" fill="#dc2626" font-weight="400">កំដៅ</text>
+<line x1="720" y1="112" x2="720" y2="70" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ax-dc2626)"/>
+<text x="720" y="62" font-size="12" text-anchor="middle" fill="#dc2626" font-weight="400">កំដៅ</text>
+<line x1="838" y1="340" x2="930" y2="340" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ax-dc2626)"/>
+<text x="930" y="358" font-size="12" text-anchor="start" fill="#dc2626" font-weight="400">កំដៅ</text>
+<line x1="140" y1="450" x2="174" y2="450" stroke="#ea580c" stroke-width="2.4" marker-end="url(#ax-ea580c)"/>
+<text x="182" y="455" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ថាមពល (ហូរមួយទិស)</text>
+<line x1="390" y1="450" x2="424" y2="450" stroke="#16a34a" stroke-width="2.4" marker-end="url(#ax-16a34a)"/>
+<text x="432" y="455" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">រូបធាតុ (វដ្ត)</text>
+<line x1="640" y1="450" x2="674" y2="450" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="5 4" marker-end="url(#ax-dc2626)"/>
+<text x="682" y="455" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ថាមពលចេញជាកំដៅ</text>
+</svg>

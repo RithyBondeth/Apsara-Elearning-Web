@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 480" width="840" height="480" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="840" height="480" fill="#fbfaf5"/>
+<text x="420" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">កាត់ទទឹងដើមឈើ៖ ការលូតលាស់ផ្នែកទទឹង</text>
+<circle cx="250" cy="258" r="200" fill="#a16207" stroke="#78350f" stroke-width="2"/>
+<circle cx="250" cy="258" r="186" fill="#d6b98c" stroke="#92400e" stroke-width="1"/>
+<circle cx="250" cy="258" r="176" fill="#fed7aa" stroke="#ea580c" stroke-width="1.2"/>
+<circle cx="250" cy="258" r="160" fill="#bbf7d0" stroke="#15803d" stroke-width="2.4"/>
+<circle cx="250" cy="258" r="154" fill="#fef9c3" stroke="#a16207" stroke-width="1"/>
+<circle cx="250" cy="258" r="149" fill="#fefce8" stroke="none" stroke-width="0"/>
+<circle cx="250" cy="258" r="128" fill="#fef9c3" stroke="#a16207" stroke-width="1"/>
+<circle cx="250" cy="258" r="123" fill="#fefce8" stroke="none" stroke-width="0"/>
+<circle cx="250" cy="258" r="104" fill="#fde68a" stroke="#a16207" stroke-width="1"/>
+<circle cx="250" cy="258" r="99" fill="#fef3c7" stroke="none" stroke-width="0"/>
+<circle cx="250" cy="258" r="82" fill="#fde68a" stroke="#a16207" stroke-width="1"/>
+<circle cx="250" cy="258" r="77" fill="#fef3c7" stroke="none" stroke-width="0"/>
+<circle cx="250" cy="258" r="62" fill="#fde68a" stroke="#a16207" stroke-width="1"/>
+<circle cx="250" cy="258" r="57" fill="#fef3c7" stroke="none" stroke-width="0"/>
+<circle cx="250" cy="258" r="44" fill="#fde68a" stroke="#a16207" stroke-width="1"/>
+<circle cx="250" cy="258" r="39" fill="#fef3c7" stroke="none" stroke-width="0"/>
+<circle cx="250" cy="258" r="22" fill="#f5f5f4" stroke="#64748b" stroke-width="1"/>
+<line x1="274" y1="258" x2="424" y2="258" stroke="#d6d3d1" stroke-width="1" stroke-linecap="round"/>
+<line x1="270.8" y1="270" x2="400.7" y2="345" stroke="#d6d3d1" stroke-width="1" stroke-linecap="round"/>
+<line x1="262" y1="278.8" x2="337" y2="408.7" stroke="#d6d3d1" stroke-width="1" stroke-linecap="round"/>
+<line x1="250" y1="282" x2="250" y2="432" stroke="#d6d3d1" stroke-width="1" stroke-linecap="round"/>
+<line x1="238" y1="278.8" x2="163" y2="408.7" stroke="#d6d3d1" stroke-width="1" stroke-linecap="round"/>
+<line x1="229.2" y1="270" x2="99.3" y2="345" stroke="#d6d3d1" stroke-width="1" stroke-linecap="round"/>
+<line x1="226" y1="258" x2="76" y2="258" stroke="#d6d3d1" stroke-width="1" stroke-linecap="round"/>
+<line x1="229.2" y1="246" x2="99.3" y2="171" stroke="#d6d3d1" stroke-width="1" stroke-linecap="round"/>
+<line x1="238" y1="237.2" x2="163" y2="107.3" stroke="#d6d3d1" stroke-width="1" stroke-linecap="round"/>
+<line x1="250" y1="234" x2="250" y2="84" stroke="#d6d3d1" stroke-width="1" stroke-linecap="round"/>
+<line x1="262" y1="237.2" x2="337" y2="107.3" stroke="#d6d3d1" stroke-width="1" stroke-linecap="round"/>
+<line x1="270.8" y1="246" x2="400.7" y2="171" stroke="#d6d3d1" stroke-width="1" stroke-linecap="round"/>
+<circle cx="397.8" cy="133.9" r="2.6" fill="#64748b"/>
+<polyline points="397.8,133.9 546,70 560,70" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="566" y="75.04" font-size="14" text-anchor="start" fill="#78350f" font-weight="700">ល្បែស (សំបក)</text>
+<circle cx="407.7" cy="159.4" r="2.6" fill="#64748b"/>
+<polyline points="407.7,159.4 546,112 560,112" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="566" y="117.04" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">ស្រទាប់មេក្រៅ</text>
+<circle cx="405.8" cy="195.1" r="2.6" fill="#64748b"/>
+<polyline points="405.8,195.1 546,154 560,154" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="566" y="159.04" font-size="14" text-anchor="start" fill="#ea580c" font-weight="700">ផ្លូអែមទី២</text>
+<circle cx="406.5" cy="224.7" r="2.6" fill="#64748b"/>
+<polyline points="406.5,224.7 546,196 560,196" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="566" y="201.04" font-size="14" text-anchor="start" fill="#15803d" font-weight="700">ស្រទាប់មេក្នុង</text>
+<circle cx="390.9" cy="253.1" r="2.6" fill="#64748b"/>
+<polyline points="390.9,253.1 546,242 560,242" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="566" y="247.04" font-size="14" text-anchor="start" fill="#a16207" font-weight="400">ឈើស្រាយ (ស៊ីឡែមទី២ ថ្មី នៅដឹកទឹក)</text>
+<circle cx="320.9" cy="270.5" r="2.6" fill="#64748b"/>
+<polyline points="320.9,270.5 546,288 560,288" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="566" y="293.04" font-size="14" text-anchor="start" fill="#92400e" font-weight="400">ឈើខ្លឹម (ស៊ីឡែមចាស់ លែងដឹកទឹក)</text>
+<circle cx="258" cy="262" r="2.6" fill="#64748b"/>
+<polyline points="258,262 546,334 560,334" fill="none" stroke="#64748b" stroke-width="1.2"/>
+<text x="566" y="339.04" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">បណ្ដូល</text>
+<rect x="550" y="370" width="270" height="84" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+<text x="562" y="396" font-size="13" text-anchor="start" fill="#a16207" font-weight="400">ស្រទាប់មេក្នុង៖ ស៊ីឡែមទី២ → ខាងក្នុង</text>
+<text x="562" y="420" font-size="13" text-anchor="start" fill="#ea580c" font-weight="400">ស្រទាប់មេក្នុង៖ ផ្លូអែមទី២ → ខាងក្រៅ</text>
+<text x="562" y="444" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ស្រទាប់វង់មួយ ≈ មួយឆ្នាំ (រូបនេះ៖ ៦ វង់)</text>
+</svg>

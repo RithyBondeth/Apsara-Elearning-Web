@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" width="1000" height="480" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ax-64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="1000" height="480" fill="#fbfaf5"/>
+<rect x="0" y="0" width="1000" height="480" rx="0" fill="#f0f9ff" stroke="none" stroke-width="1.5"/>
+<text x="500" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">វដ្តទឹក</text>
+<path d="M0,330 L160,180 L270,300 L560,330 L640,345 L1000,345 L1000,480 L0,480 Z" fill="#d9f99d" stroke="#65a30d" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0,400 L1000,420 L1000,480 L0,480 Z" fill="#e7e5e4" stroke="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="452" font-size="13" text-anchor="start" fill="#2563eb" font-weight="700">ទឹកក្រោមដី</text>
+<path d="M640,345 Q700,410 860,405 Q960,400 1000,380 L1000,345 Z" fill="#93c5fd" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="870" y="375" font-size="14" text-anchor="middle" fill="#1e3a8a" font-weight="700">បឹង / សមុទ្រ</text>
+<rect x="452" y="270" width="12" height="56" rx="0" fill="#92400e" stroke="none" stroke-width="1.5"/>
+<circle cx="458" cy="250" r="40" fill="#22c55e" stroke="#15803d" stroke-width="1.4"/>
+<line x1="936" y1="95" x2="946" y2="95" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="931.2" y1="113" x2="939.8" y2="118" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="918" y1="126.2" x2="923" y2="134.8" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="900" y1="131" x2="900" y2="141" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="882" y1="126.2" x2="877" y2="134.8" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="868.8" y1="113" x2="860.2" y2="118" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="864" y1="95" x2="854" y2="95" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="868.8" y1="77" x2="860.2" y2="72" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="882" y1="63.8" x2="877" y2="55.2" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="900" y1="59" x2="900" y2="49" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="918" y1="63.8" x2="923" y2="55.2" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="931.2" y1="77" x2="939.8" y2="72" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="900" cy="95" r="30" fill="#fde047" stroke="#ca8a04" stroke-width="1.6"/>
+<circle cx="297" cy="106.6" r="22" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2"/>
+<circle cx="363" cy="106.6" r="22" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2"/>
+<circle cx="330" cy="100" r="33" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="297" y="104.4" width="66" height="24.2" rx="0" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+<circle cx="533" cy="90.4" r="18" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2"/>
+<circle cx="587" cy="90.4" r="18" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2"/>
+<circle cx="560" cy="85" r="27" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="533" y="88.6" width="54" height="19.8" rx="0" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+<path d="M820,350 Q850,240 640,130" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-dasharray="6 4" marker-end="url(#ax-2563eb)"/>
+<text x="870" y="250" font-size="14" text-anchor="start" fill="#2563eb" font-weight="700">ការហួត</text>
+<line x1="470" y1="205" x2="520" y2="128" stroke="#2563eb" stroke-width="2.4" stroke-dasharray="6 4" marker-end="url(#ax-2563eb)"/>
+<text x="505" y="190" font-size="13" text-anchor="start" fill="#2563eb" font-weight="700">បញ្ចេញចំហាយទឹក</text>
+<text x="505" y="208" font-size="13" text-anchor="start" fill="#2563eb" font-weight="700">តាមស្លឹក</text>
+<line x1="500" y1="80" x2="400" y2="85" stroke="#64748b" stroke-width="2" marker-end="url(#ax-64748b)"/>
+<text x="450" y="66" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">ខ្យល់នាំពពក</text>
+<text x="612" y="72" font-size="13" text-anchor="start" fill="#64748b" font-weight="700">ការកកស្លាយ → ពពក</text>
+<line x1="275" y1="140" x2="262" y2="182" stroke="#2563eb" stroke-width="1.6" marker-end="url(#ax-2563eb)"/>
+<line x1="293" y1="140" x2="280" y2="182" stroke="#2563eb" stroke-width="1.6" marker-end="url(#ax-2563eb)"/>
+<line x1="311" y1="140" x2="298" y2="182" stroke="#2563eb" stroke-width="1.6" marker-end="url(#ax-2563eb)"/>
+<line x1="329" y1="140" x2="316" y2="182" stroke="#2563eb" stroke-width="1.6" marker-end="url(#ax-2563eb)"/>
+<line x1="347" y1="140" x2="334" y2="182" stroke="#2563eb" stroke-width="1.6" marker-end="url(#ax-2563eb)"/>
+<line x1="365" y1="140" x2="352" y2="182" stroke="#2563eb" stroke-width="1.6" marker-end="url(#ax-2563eb)"/>
+<text x="195" y="160" font-size="14" text-anchor="end" fill="#2563eb" font-weight="700">ភ្លៀង</text>
+<line x1="250" y1="300" x2="610" y2="345" stroke="#2563eb" stroke-width="2.4" marker-end="url(#ax-2563eb)"/>
+<text x="400" y="345" font-size="13" text-anchor="middle" fill="#2563eb" font-weight="700">ទឹកហូរលើដី</text>
+<line x1="330" y1="330" x2="330" y2="408" stroke="#2563eb" stroke-width="2.2" marker-end="url(#ax-2563eb)"/>
+<text x="340" y="378" font-size="13" text-anchor="start" fill="#2563eb" font-weight="700">ជ្រាបចូលដី</text>
+<line x1="480" y1="430" x2="790" y2="412" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#ax-2563eb)"/>
+</svg>

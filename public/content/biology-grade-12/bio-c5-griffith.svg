@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="1000" height="440" fill="#fbfaf5"/>
+<text x="500" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ការពិសោធន៍បំប្លែងបាក់តេរីរបស់គ្រីភីត</text>
+<rect x="22" y="56" width="225" height="352" rx="12" fill="#ffffff" stroke="#334155" stroke-width="1.2"/>
+<text x="134" y="82" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">ករណីទី១</text>
+<text x="134" y="106" font-size="14" text-anchor="middle" fill="#64748b" font-weight="600">S រស់</text>
+<rect x="82" y="128" width="104" height="52" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.4"/>
+<line x1="186" y1="154" x2="208" y2="154" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="112" cy="154" rx="15" ry="11" fill="#ecfdf5" stroke="#15803d" stroke-width="1.2" stroke-dasharray="3 2"/>
+<ellipse cx="112" cy="154" rx="9" ry="6" fill="#bbf7d0" stroke="#15803d" stroke-width="1.4"/>
+<ellipse cx="144" cy="146" rx="15" ry="11" fill="#ecfdf5" stroke="#15803d" stroke-width="1.2" stroke-dasharray="3 2"/>
+<ellipse cx="144" cy="146" rx="9" ry="6" fill="#bbf7d0" stroke="#15803d" stroke-width="1.4"/>
+<ellipse cx="164" cy="162" rx="15" ry="11" fill="#ecfdf5" stroke="#15803d" stroke-width="1.2" stroke-dasharray="3 2"/>
+<ellipse cx="164" cy="162" rx="9" ry="6" fill="#bbf7d0" stroke="#15803d" stroke-width="1.4"/>
+<line x1="134" y1="190" x2="134" y2="236" stroke="#64748b" stroke-width="2" marker-end="url(#ax-64748b)"/>
+<text x="144" y="218" font-size="13" text-anchor="start" fill="#64748b" font-weight="400">ចាក់</text>
+<path d="M90,284 C68,290 62,270 48,276" fill="none" stroke="#a8a29e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="128" cy="280" rx="40" ry="22" fill="#e5e7eb" stroke="#78716c" stroke-width="1.6"/>
+<circle cx="168" cy="274" r="14" fill="#e5e7eb" stroke="#78716c" stroke-width="1.6"/>
+<circle cx="164" cy="258" r="7" fill="#fce7f3" stroke="#78716c" stroke-width="1.4"/>
+<circle cx="182" cy="276" r="2.5" fill="#78716c" stroke="#78716c" stroke-width="1"/>
+<line x1="168" y1="268" x2="176" y2="276" stroke="#1f2937" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="176" y1="268" x2="168" y2="276" stroke="#1f2937" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="108" y1="300" x2="104" y2="312" stroke="#78716c" stroke-width="2" stroke-linecap="round"/>
+<line x1="146" y1="300" x2="150" y2="312" stroke="#78716c" stroke-width="2" stroke-linecap="round"/>
+<line x1="124" y1="326" x2="144" y2="346" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<line x1="124" y1="346" x2="144" y2="326" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<text x="134" y="372" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="700">កណ្ដុរស្លាប់</text>
+<rect x="267" y="56" width="225" height="352" rx="12" fill="#ffffff" stroke="#334155" stroke-width="1.2"/>
+<text x="379" y="82" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">ករណីទី២</text>
+<text x="379" y="106" font-size="14" text-anchor="middle" fill="#64748b" font-weight="600">R រស់</text>
+<rect x="327" y="128" width="104" height="52" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.4"/>
+<line x1="431" y1="154" x2="453" y2="154" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="357" cy="154" rx="9" ry="6" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<ellipse cx="389" cy="146" rx="9" ry="6" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<ellipse cx="409" cy="162" rx="9" ry="6" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<line x1="379" y1="190" x2="379" y2="236" stroke="#64748b" stroke-width="2" marker-end="url(#ax-64748b)"/>
+<text x="389" y="218" font-size="13" text-anchor="start" fill="#64748b" font-weight="400">ចាក់</text>
+<path d="M335,284 C313,290 307,270 293,276" fill="none" stroke="#a8a29e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="373" cy="280" rx="40" ry="22" fill="#f5f5f4" stroke="#78716c" stroke-width="1.6"/>
+<circle cx="413" cy="274" r="14" fill="#f5f5f4" stroke="#78716c" stroke-width="1.6"/>
+<circle cx="409" cy="258" r="7" fill="#fce7f3" stroke="#78716c" stroke-width="1.4"/>
+<circle cx="427" cy="276" r="2.5" fill="#78716c" stroke="#78716c" stroke-width="1"/>
+<circle cx="417" cy="270" r="2" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<line x1="353" y1="300" x2="351" y2="308" stroke="#78716c" stroke-width="2" stroke-linecap="round"/>
+<line x1="391" y1="300" x2="393" y2="308" stroke="#78716c" stroke-width="2" stroke-linecap="round"/>
+<path d="M369,336 L375.6666666666667,343 L389,328" fill="none" stroke="#15803d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="379" y="372" font-size="14" text-anchor="middle" fill="#15803d" font-weight="700">កណ្ដុររស់</text>
+<rect x="512" y="56" width="225" height="352" rx="12" fill="#ffffff" stroke="#334155" stroke-width="1.2"/>
+<text x="624" y="82" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">ករណីទី៣</text>
+<text x="624" y="106" font-size="14" text-anchor="middle" fill="#64748b" font-weight="600">S ស្លាប់ដោយកម្ដៅ</text>
+<rect x="572" y="128" width="104" height="52" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.4"/>
+<line x1="676" y1="154" x2="698" y2="154" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="602" cy="154" rx="15" ry="11" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="3 2"/>
+<ellipse cx="602" cy="154" rx="9" ry="6" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.4" stroke-dasharray="2 2"/>
+<ellipse cx="634" cy="146" rx="15" ry="11" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="3 2"/>
+<ellipse cx="634" cy="146" rx="9" ry="6" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.4" stroke-dasharray="2 2"/>
+<ellipse cx="654" cy="162" rx="15" ry="11" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="3 2"/>
+<ellipse cx="654" cy="162" rx="9" ry="6" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.4" stroke-dasharray="2 2"/>
+<line x1="624" y1="190" x2="624" y2="236" stroke="#64748b" stroke-width="2" marker-end="url(#ax-64748b)"/>
+<text x="634" y="218" font-size="13" text-anchor="start" fill="#64748b" font-weight="400">ចាក់</text>
+<path d="M580,284 C558,290 552,270 538,276" fill="none" stroke="#a8a29e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="618" cy="280" rx="40" ry="22" fill="#f5f5f4" stroke="#78716c" stroke-width="1.6"/>
+<circle cx="658" cy="274" r="14" fill="#f5f5f4" stroke="#78716c" stroke-width="1.6"/>
+<circle cx="654" cy="258" r="7" fill="#fce7f3" stroke="#78716c" stroke-width="1.4"/>
+<circle cx="672" cy="276" r="2.5" fill="#78716c" stroke="#78716c" stroke-width="1"/>
+<circle cx="662" cy="270" r="2" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<line x1="598" y1="300" x2="596" y2="308" stroke="#78716c" stroke-width="2" stroke-linecap="round"/>
+<line x1="636" y1="300" x2="638" y2="308" stroke="#78716c" stroke-width="2" stroke-linecap="round"/>
+<path d="M614,336 L620.6666666666666,343 L634,328" fill="none" stroke="#15803d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="624" y="372" font-size="14" text-anchor="middle" fill="#15803d" font-weight="700">កណ្ដុររស់</text>
+<rect x="757" y="56" width="225" height="352" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+<text x="869" y="82" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">ករណីទី៤</text>
+<text x="869" y="106" font-size="14" text-anchor="middle" fill="#64748b" font-weight="600">S ស្លាប់ដោយកម្ដៅ + R រស់</text>
+<rect x="817" y="128" width="104" height="52" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.4"/>
+<line x1="921" y1="154" x2="943" y2="154" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="839" cy="146" rx="15" ry="11" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="3 2"/>
+<ellipse cx="839" cy="146" rx="9" ry="6" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.4" stroke-dasharray="2 2"/>
+<ellipse cx="863" cy="162" rx="9" ry="6" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<ellipse cx="887" cy="146" rx="15" ry="11" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="3 2"/>
+<ellipse cx="887" cy="146" rx="9" ry="6" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.4" stroke-dasharray="2 2"/>
+<ellipse cx="903" cy="164" rx="9" ry="6" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<line x1="869" y1="190" x2="869" y2="236" stroke="#64748b" stroke-width="2" marker-end="url(#ax-64748b)"/>
+<text x="879" y="218" font-size="13" text-anchor="start" fill="#64748b" font-weight="400">ចាក់</text>
+<path d="M825,284 C803,290 797,270 783,276" fill="none" stroke="#a8a29e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="863" cy="280" rx="40" ry="22" fill="#e5e7eb" stroke="#78716c" stroke-width="1.6"/>
+<circle cx="903" cy="274" r="14" fill="#e5e7eb" stroke="#78716c" stroke-width="1.6"/>
+<circle cx="899" cy="258" r="7" fill="#fce7f3" stroke="#78716c" stroke-width="1.4"/>
+<circle cx="917" cy="276" r="2.5" fill="#78716c" stroke="#78716c" stroke-width="1"/>
+<line x1="903" y1="268" x2="911" y2="276" stroke="#1f2937" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="911" y1="268" x2="903" y2="276" stroke="#1f2937" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="843" y1="300" x2="839" y2="312" stroke="#78716c" stroke-width="2" stroke-linecap="round"/>
+<line x1="881" y1="300" x2="885" y2="312" stroke="#78716c" stroke-width="2" stroke-linecap="round"/>
+<line x1="859" y1="326" x2="879" y2="346" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<line x1="859" y1="346" x2="879" y2="326" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<text x="869" y="372" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="700">កណ្ដុរស្លាប់ — រកឃើញ S រស់</text>
+<text x="869" y="394" font-size="13" text-anchor="middle" fill="#ea580c" font-weight="700">R ត្រូវបានបំប្លែងជា S</text>
+<ellipse cx="40" cy="420" rx="15" ry="11" fill="#ecfdf5" stroke="#15803d" stroke-width="1.2" stroke-dasharray="3 2"/>
+<ellipse cx="40" cy="420" rx="9" ry="6" fill="#bbf7d0" stroke="#15803d" stroke-width="1.4"/>
+<text x="58" y="425" font-size="12" text-anchor="start" fill="#64748b" font-weight="400">S = មានស្រោម (បង្កជំងឺ)</text>
+<ellipse cx="260" cy="420" rx="9" ry="6" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<text x="276" y="425" font-size="12" text-anchor="start" fill="#64748b" font-weight="400">R = គ្មានស្រោម (មិនបង្កជំងឺ)</text>
+<ellipse cx="500" cy="420" rx="15" ry="11" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="3 2"/>
+<ellipse cx="500" cy="420" rx="9" ry="6" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.4" stroke-dasharray="2 2"/>
+<text x="518" y="425" font-size="12" text-anchor="start" fill="#64748b" font-weight="400">ស្លាប់ដោយកម្ដៅ</text>
+</svg>

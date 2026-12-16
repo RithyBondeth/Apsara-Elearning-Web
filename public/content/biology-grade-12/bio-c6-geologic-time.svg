@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 610" width="1000" height="610" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="1000" height="610" fill="#fbfaf5"/>
+<text x="500" y="30" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ធរណីកាល (លានឆ្នាំមុន — ប្រហាក់ប្រហែល)</text>
+<rect x="50" y="56" width="900" height="34" rx="0" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1"/>
+<text x="130" y="79" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ស័ក</text>
+<text x="280" y="79" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">សម័យកាល</text>
+<text x="400" y="79" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ចាប់ផ្ដើម</text>
+<text x="700" y="79" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ព្រឹត្តិការណ៍សំខាន់</text>
+<rect x="50" y="90" width="160" height="72" rx="0" fill="#fde68a" stroke="#b45309" stroke-width="1.2"/>
+<text x="130" y="132" font-size="15" text-anchor="middle" fill="#b45309" font-weight="700">សេណូសូអ៊ិច</text>
+<rect x="210" y="90" width="740" height="36" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<text x="280" y="114" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">ក្វាទែនែ</text>
+<text x="400" y="114" font-size="14" text-anchor="middle" fill="#b45309" font-weight="700">2,6</text>
+<text x="462" y="114" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">មនុស្សបច្ចុប្បន្ន</text>
+<rect x="210" y="126" width="740" height="36" rx="0" fill="#fff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="280" y="150" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">ទែស្យែ</text>
+<text x="400" y="150" font-size="14" text-anchor="middle" fill="#b45309" font-weight="700">66</text>
+<text x="462" y="150" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ថនិកសត្វ និងរុក្ខជាតិមានផ្ការីកចម្រើន</text>
+<rect x="50" y="162" width="160" height="108" rx="0" fill="#bbf7d0" stroke="#15803d" stroke-width="1.2"/>
+<text x="130" y="222" font-size="15" text-anchor="middle" fill="#15803d" font-weight="700">មេសូសូអ៊ិច</text>
+<rect x="210" y="162" width="740" height="36" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<text x="280" y="186" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">ក្រេតាសេ</text>
+<text x="400" y="186" font-size="14" text-anchor="middle" fill="#15803d" font-weight="700">145</text>
+<text x="462" y="186" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">រុក្ខជាតិមានផ្កាដំបូង; ដាយណូស័រផុតពូជ</text>
+<rect x="210" y="198" width="740" height="36" rx="0" fill="#fff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="280" y="222" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">ស៊ូរ៉ាស៊ិច</text>
+<text x="400" y="222" font-size="14" text-anchor="middle" fill="#15803d" font-weight="700">201</text>
+<text x="462" y="222" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ដាយណូស័រគ្រប់គ្រង; បក្សីដំបូង</text>
+<rect x="210" y="234" width="740" height="36" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<text x="280" y="258" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">ទ្រីយ៉ាស</text>
+<text x="400" y="258" font-size="14" text-anchor="middle" fill="#15803d" font-weight="700">252</text>
+<text x="462" y="258" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ដាយណូស័រ និងថនិកសត្វដំបូង</text>
+<rect x="50" y="270" width="160" height="216" rx="0" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.2"/>
+<text x="130" y="384" font-size="15" text-anchor="middle" fill="#1d4ed8" font-weight="700">ប៉ាលេអូសូអ៊ិច</text>
+<rect x="210" y="270" width="740" height="36" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<text x="280" y="294" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">ពែម្យាង</text>
+<text x="400" y="294" font-size="14" text-anchor="middle" fill="#1d4ed8" font-weight="700">299</text>
+<text x="462" y="294" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ល្មូនរីករាលដាល; ការផុតពូជធំ</text>
+<rect x="210" y="306" width="740" height="36" rx="0" fill="#fff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="280" y="330" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">កាបូនីភែ</text>
+<text x="400" y="330" font-size="14" text-anchor="middle" fill="#1d4ed8" font-weight="700">359</text>
+<text x="462" y="330" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ព្រៃធំៗ (ធ្យូងថ្ម); ល្មូនដំបូង</text>
+<rect x="210" y="342" width="740" height="36" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<text x="280" y="366" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">ដេវ៉ូញ្យាង</text>
+<text x="400" y="366" font-size="14" text-anchor="middle" fill="#1d4ed8" font-weight="700">419</text>
+<text x="462" y="366" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">យុគត្រី; ថលជលិកដំបូង</text>
+<rect x="210" y="378" width="740" height="36" rx="0" fill="#fff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="280" y="402" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">ស៊ីលុយរ្យាង</text>
+<text x="400" y="402" font-size="14" text-anchor="middle" fill="#1d4ed8" font-weight="700">444</text>
+<text x="462" y="402" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">រុក្ខជាតិដំបូងលើគោក</text>
+<rect x="210" y="414" width="740" height="36" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<text x="280" y="438" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">អរដូវីស្យាង</text>
+<text x="400" y="438" font-size="14" text-anchor="middle" fill="#1d4ed8" font-weight="700">485</text>
+<text x="462" y="438" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">ត្រីគ្មានថ្គាមដំបូង</text>
+<rect x="210" y="450" width="740" height="36" rx="0" fill="#fff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="280" y="474" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">កំប្រ៊ីយាង</text>
+<text x="400" y="474" font-size="14" text-anchor="middle" fill="#1d4ed8" font-weight="700">541</text>
+<text x="462" y="474" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">សត្វឥតឆ្អឹងកងច្រើន; ត្រីឡូប៊ីត</text>
+<rect x="50" y="486" width="160" height="36" rx="0" fill="#e5e7eb" stroke="#475569" stroke-width="1.2"/>
+<text x="130" y="510" font-size="15" text-anchor="middle" fill="#475569" font-weight="700">បុរេកំប្រ៊ីយាង</text>
+<rect x="210" y="486" width="740" height="36" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<text x="280" y="510" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">—</text>
+<text x="400" y="510" font-size="14" text-anchor="middle" fill="#475569" font-weight="700">4 600</text>
+<text x="462" y="510" font-size="13" text-anchor="start" fill="#1f2937" font-weight="400">បាក់តេរីដំបូង (≈ 3 500); ភាវៈរស់កោសិកាតែមួយ</text>
+<rect x="50" y="546" width="794.1521739130435" height="26" rx="0" fill="#e5e7eb" stroke="#475569" stroke-width="1"/>
+<text x="447.08" y="564" font-size="13" text-anchor="middle" fill="#475569" font-weight="700">បុរេកំប្រ៊ីយាង ≈ 88%</text>
+<rect x="844.2" y="546" width="56.5" height="26" rx="0" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1"/>
+<rect x="900.7" y="546" width="36.4" height="26" rx="0" fill="#bbf7d0" stroke="#15803d" stroke-width="1"/>
+<rect x="937.1" y="546" width="12.9" height="26" rx="0" fill="#fde68a" stroke="#b45309" stroke-width="1"/>
+<text x="897.08" y="592" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">ស័កទាំងបី ≈ 12%</text>
+<text x="50" y="592" font-size="12" text-anchor="start" fill="#64748b" font-weight="400">ផែនដីកើត (4 600)</text>
+<text x="950" y="540" font-size="12" text-anchor="end" fill="#64748b" font-weight="400">បច្ចុប្បន្ន</text>
+</svg>
