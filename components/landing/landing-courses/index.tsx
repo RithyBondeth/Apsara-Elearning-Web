@@ -4,7 +4,7 @@ import { useCallback, useEffect, useState } from "react"
 import Link from "next/link"
 import {
   ArrowRight, Atom, BookOpen, Brain, Calculator, ChevronRight, Code2,
-  FlaskConical, Globe, Landmark, Languages, Leaf, Terminal,
+  FlaskConical, Globe, Landmark, Languages, Leaf, Mountain, Terminal,
 } from "lucide-react"
 import { useTranslations } from "next-intl"
 import { AnimateIn } from "@/components/utils/animations/animate-in"
@@ -25,6 +25,7 @@ const ICON_MAP: Record<string, React.ElementType> = {
   calculator: Calculator, "book-open": BookOpen, languages: Languages,
   atom: Atom, "flask-conical": FlaskConical, leaf: Leaf, landmark: Landmark,
   globe: Globe, code: Code2, terminal: Terminal, brain: Brain,
+  mountain: Mountain,
 }
 
 const COLOR_KEYS: TColorKey[] = ["violet", "cyan", "amber"]

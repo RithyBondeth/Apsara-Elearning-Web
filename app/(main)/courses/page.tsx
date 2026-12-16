@@ -5,7 +5,7 @@ import Link from "next/link"
 import {
   ArrowRight, Atom, Binary, BookOpen, Brain, Calculator, CheckCircle2,
   Cloud, Code2, Cpu, FlaskConical, Gamepad2, Globe, GraduationCap,
-  Landmark, Languages, Leaf, Lock, RotateCcw, School, ShieldCheck,
+  Landmark, Languages, Leaf, Lock, Mountain, RotateCcw, School, ShieldCheck,
   Smartphone, Sparkles, Terminal, TriangleAlert,
 } from "lucide-react"
 import { useTranslations } from "next-intl"
@@ -41,7 +41,7 @@ const ICON_MAP: Record<string, React.ElementType> = {
   atom: Atom, "flask-conical": FlaskConical, leaf: Leaf, landmark: Landmark,
   globe: Globe, code: Code2, terminal: Terminal, smartphone: Smartphone,
   brain: Brain, binary: Binary, "gamepad-2": Gamepad2, cloud: Cloud,
-  "shield-check": ShieldCheck, cpu: Cpu,
+  "shield-check": ShieldCheck, cpu: Cpu, mountain: Mountain,
 }
 
 /** Deterministic visual variety for items the API doesn't assign a color to. */
