@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="800" height="500" fill="#fbfaf5"/>
+<text x="400" y="34" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">វដ្តជីវិតតារានិង</text>
+<rect x="20" y="60" width="150" height="400" rx="10" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+<circle cx="95" cy="160" r="42" fill="#c4b5fd" stroke="#7c3aed" stroke-width="1"/>
+<text x="95" y="222" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="700">ណេប៊ុយឡា</text>
+<text x="95" y="239" font-size="11.5" text-anchor="middle" fill="#64748b" font-weight="400">ពពកឧស្ម័ន និងធូលី</text>
+<circle cx="95" cy="330" r="22" fill="#fdba74" stroke="#ea580c" stroke-width="1"/>
+<text x="95" y="372" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="700">តារាថ្មី</text>
+<text x="95" y="389" font-size="11.5" text-anchor="middle" fill="#64748b" font-weight="400">(protostar)</text>
+<line x1="95" y1="248" x2="95" y2="302" stroke="#1f2937" stroke-width="2" marker-end="url(#ax-1f2937)"/>
+<line x1="118" y1="320" x2="200" y2="181" stroke="#1f2937" stroke-width="2" marker-end="url(#ax-1f2937)"/>
+<line x1="118" y1="340" x2="200" y2="361" stroke="#1f2937" stroke-width="2" marker-end="url(#ax-1f2937)"/>
+<text x="470" y="105" font-size="14" text-anchor="middle" fill="#b45309" font-weight="700">តារាម៉ាសតូច ឬមធ្យម (ដូចព្រះអាទិត្យ)</text>
+<circle cx="240" cy="175" r="24" fill="#fde047" stroke="#475569" stroke-width="1"/>
+<text x="240" y="219" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="700">តារាលំដាប់មេ</text>
+<text x="240" y="236" font-size="11.5" text-anchor="middle" fill="#64748b" font-weight="400">រស់រាប់ពាន់លានឆ្នាំ</text>
+<line x1="268" y1="175" x2="340" y2="175" stroke="#1f2937" stroke-width="2" marker-end="url(#ax-1f2937)"/>
+<circle cx="400" cy="175" r="46" fill="#f87171" stroke="#b91c1c" stroke-width="1"/>
+<text x="400" y="241" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="700">យក្សក្រហម</text>
+<line x1="450" y1="175" x2="528" y2="175" stroke="#1f2937" stroke-width="2" marker-end="url(#ax-1f2937)"/>
+<circle cx="575" cy="175" r="34" fill="#e0e7ff" stroke="#6366f1" stroke-width="1"/>
+<text x="575" y="229" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="700">ណេប៊ុយឡាភព</text>
+<text x="575" y="246" font-size="11.5" text-anchor="middle" fill="#64748b" font-weight="400">+ តារាក្រិសពណ៌ស</text>
+<circle cx="575" cy="175" r="7" fill="#ffffff" stroke="#64748b" stroke-width="1"/>
+<line x1="613" y1="175" x2="690" y2="175" stroke="#1f2937" stroke-width="2" marker-end="url(#ax-1f2937)"/>
+<circle cx="725" cy="175" r="8" fill="#1f2937" stroke="#475569" stroke-width="1"/>
+<text x="725" y="203" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="700">តារាក្រិសខ្មៅ</text>
+<text x="725" y="220" font-size="11.5" text-anchor="middle" fill="#64748b" font-weight="400">ត្រជាក់អស់</text>
+<text x="470" y="285" font-size="14" text-anchor="middle" fill="#1d4ed8" font-weight="700">តារាម៉ាសធំ (ច្រើនជាងព្រះអាទិត្យរាប់ដង)</text>
+<circle cx="240" cy="365" r="32" fill="#bfdbfe" stroke="#2563eb" stroke-width="1"/>
+<text x="240" y="417" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="700">តារាលំដាប់មេ</text>
+<text x="240" y="434" font-size="11.5" text-anchor="middle" fill="#64748b" font-weight="400">រស់ត្រឹមរាប់លានឆ្នាំ</text>
+<line x1="276" y1="365" x2="334" y2="365" stroke="#1f2937" stroke-width="2" marker-end="url(#ax-1f2937)"/>
+<circle cx="400" cy="365" r="58" fill="#fca5a5" stroke="#b91c1c" stroke-width="1"/>
+<text x="400" y="443" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="700">ស្ដេចយក្សក្រហម</text>
+<line x1="462" y1="365" x2="520" y2="365" stroke="#1f2937" stroke-width="2" marker-end="url(#ax-1f2937)"/>
+<circle cx="560" cy="365" r="36" fill="#fef08a" stroke="#ca8a04" stroke-width="2"/>
+<text x="560" y="421" font-size="13.5" text-anchor="middle" fill="#1f2937" font-weight="700">ស៊ុបពែណូវ៉ា</text>
+<text x="560" y="438" font-size="11.5" text-anchor="middle" fill="#64748b" font-weight="400">ការផ្ទុះ</text>
+<line x1="598" y1="355" x2="680" y2="313" stroke="#1f2937" stroke-width="2" marker-end="url(#ax-1f2937)"/>
+<line x1="598" y1="375" x2="680" y2="395" stroke="#1f2937" stroke-width="2" marker-end="url(#ax-1f2937)"/>
+<circle cx="705" cy="303" r="9" fill="#a5b4fc" stroke="#4338ca" stroke-width="1"/>
+<text x="722" y="307" font-size="13.5" text-anchor="start" fill="#1f2937" font-weight="700">តារាណឺត្រុង</text>
+<circle cx="705" cy="405" r="13" fill="#000000" stroke="#f59e0b" stroke-width="2"/>
+<text x="724" y="410" font-size="13.5" text-anchor="start" fill="#1f2937" font-weight="700">ប្រហោងខ្មៅ</text>
+<text x="400" y="490" font-size="12.5" text-anchor="middle" fill="#64748b" font-weight="400">ម៉ាសរបស់តារាកំណត់ថាវារស់យូរប៉ុណ្ណា និងបញ្ចប់ជីវិតតាមផ្លូវណា</text>
+</svg>
