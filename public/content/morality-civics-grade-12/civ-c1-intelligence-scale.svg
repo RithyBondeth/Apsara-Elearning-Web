@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-1d4ed8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="300" fill="#fbfaf5"/>
+<text x="380" y="36" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">លទ្ធផលបញ្ញា = អាយុបញ្ញា ÷ អាយុពិត</text>
+<rect x="60" y="120" width="298.66666666666663" height="60" rx="0" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.4"/>
+<text x="209.33" y="156" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="700">ខ្សោយបញ្ញា</text>
+<rect x="358.66666666666663" y="120" width="128" height="60" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
+<text x="422.67" y="156" font-size="16" text-anchor="middle" fill="#b45309" font-weight="700">បញ្ញាអន់</text>
+<rect x="486.66666666666663" y="120" width="213.33333333333337" height="60" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1.4"/>
+<text x="593.33" y="156" font-size="16" text-anchor="middle" fill="#15803d" font-weight="700">ឈ្លាសវៃ</text>
+<line x1="60" y1="180" x2="60" y2="192" stroke="#1f2937" stroke-width="1.5" stroke-linecap="round"/>
+<text x="60" y="212" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">0</text>
+<line x1="358.66666666666663" y1="180" x2="358.66666666666663" y2="192" stroke="#1f2937" stroke-width="1.5" stroke-linecap="round"/>
+<text x="358.67" y="212" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">0.7</text>
+<line x1="486.66666666666663" y1="180" x2="486.66666666666663" y2="192" stroke="#1f2937" stroke-width="1.5" stroke-linecap="round"/>
+<text x="486.67" y="212" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">1</text>
+<line x1="700" y1="180" x2="700" y2="192" stroke="#1f2937" stroke-width="1.5" stroke-linecap="round"/>
+<text x="700" y="212" font-size="15" text-anchor="middle" fill="#1f2937" font-weight="700">1.5</text>
+<line x1="486.67" y1="88" x2="486.67" y2="118" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#ax-1d4ed8)"/>
+<text x="486.67" y="78" font-size="15" text-anchor="middle" fill="#1d4ed8" font-weight="700">ស្មើ 1 = ធម្មតា</text>
+<text x="380" y="262" font-size="14" text-anchor="middle" fill="#64748b" font-weight="400">ឧទាហរណ៍៖ អាយុបញ្ញា 12 ឆ្នាំ ÷ អាយុពិត 10 ឆ្នាំ = 1.2 (ឈ្លាសវៃ)</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="800" height="340" fill="#fbfaf5"/>
+<text x="400" y="36" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ទម្រង់ទាំង 3 នៃយុត្តិធម៌</text>
+<rect x="20" y="60" width="240" height="260" rx="12" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="140" y="92" font-size="18" text-anchor="middle" fill="#1d4ed8" font-weight="700">ការប្ដូរ</text>
+<line x1="140" y1="115" x2="140" y2="225" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
+<line x1="110" y1="226" x2="170" y2="226" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
+<line x1="75" y1="125" x2="205" y2="125" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="140" cy="120" r="6" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<line x1="75" y1="125" x2="39" y2="165" stroke="#1d4ed8" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="75" y1="125" x2="111" y2="165" stroke="#1d4ed8" stroke-width="1.3" stroke-linecap="round"/>
+<rect x="33" y="165" width="84" height="32" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.3"/>
+<text x="75" y="187" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ឱ្យ</text>
+<line x1="205" y1="125" x2="169" y2="165" stroke="#1d4ed8" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="205" y1="125" x2="241" y2="165" stroke="#1d4ed8" stroke-width="1.3" stroke-linecap="round"/>
+<rect x="163" y="165" width="84" height="32" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.3"/>
+<text x="205" y="187" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ទទួល</text>
+<text x="140" y="262" font-size="14.5" text-anchor="middle" fill="#1f2937" font-weight="400">តម្លៃស្មើគ្នាទេ?</text>
+<text x="140" y="290" font-size="14.5" text-anchor="middle" fill="#1f2937" font-weight="400">ឧ. ទិញ និងលក់</text>
+<rect x="280" y="60" width="240" height="260" rx="12" fill="#ffffff" stroke="#15803d" stroke-width="1.5"/>
+<text x="400" y="92" font-size="18" text-anchor="middle" fill="#15803d" font-weight="700">ការបែងចែក</text>
+<line x1="400" y1="115" x2="400" y2="225" stroke="#15803d" stroke-width="4" stroke-linecap="round"/>
+<line x1="370" y1="226" x2="430" y2="226" stroke="#15803d" stroke-width="4" stroke-linecap="round"/>
+<line x1="335" y1="125" x2="465" y2="125" stroke="#15803d" stroke-width="3" stroke-linecap="round"/>
+<circle cx="400" cy="120" r="6" fill="#15803d" stroke="#15803d" stroke-width="1"/>
+<line x1="335" y1="125" x2="299" y2="165" stroke="#15803d" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="335" y1="125" x2="371" y2="165" stroke="#15803d" stroke-width="1.3" stroke-linecap="round"/>
+<rect x="293" y="165" width="84" height="32" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.3"/>
+<text x="335" y="187" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ចំណែក</text>
+<line x1="465" y1="125" x2="429" y2="165" stroke="#15803d" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="465" y1="125" x2="501" y2="165" stroke="#15803d" stroke-width="1.3" stroke-linecap="round"/>
+<rect x="423" y="165" width="84" height="32" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.3"/>
+<text x="465" y="187" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ខិតខំ</text>
+<text x="400" y="262" font-size="14.5" text-anchor="middle" fill="#1f2937" font-weight="400">ចែកសមរម្យទេ?</text>
+<text x="400" y="290" font-size="14.5" text-anchor="middle" fill="#1f2937" font-weight="400">ឧ. អាហារូបករណ៍</text>
+<rect x="540" y="60" width="240" height="260" rx="12" fill="#ffffff" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="660" y="92" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="700">ការបង្ក្រាប</text>
+<line x1="660" y1="115" x2="660" y2="225" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/>
+<line x1="630" y1="226" x2="690" y2="226" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/>
+<line x1="595" y1="125" x2="725" y2="125" stroke="#b91c1c" stroke-width="3" stroke-linecap="round"/>
+<circle cx="660" cy="120" r="6" fill="#b91c1c" stroke="#b91c1c" stroke-width="1"/>
+<line x1="595" y1="125" x2="559" y2="165" stroke="#b91c1c" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="595" y1="125" x2="631" y2="165" stroke="#b91c1c" stroke-width="1.3" stroke-linecap="round"/>
+<rect x="553" y="165" width="84" height="32" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.3"/>
+<text x="595" y="187" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">ទោស</text>
+<line x1="725" y1="125" x2="689" y2="165" stroke="#b91c1c" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="725" y1="125" x2="761" y2="165" stroke="#b91c1c" stroke-width="1.3" stroke-linecap="round"/>
+<rect x="683" y="165" width="84" height="32" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.3"/>
+<text x="725" y="187" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">កំហុស</text>
+<text x="660" y="262" font-size="14.5" text-anchor="middle" fill="#1f2937" font-weight="400">ទោសសមនឹងកំហុសទេ?</text>
+<text x="660" y="290" font-size="14.5" text-anchor="middle" fill="#1f2937" font-weight="400">ឧ. ការពិន័យ</text>
+</svg>
