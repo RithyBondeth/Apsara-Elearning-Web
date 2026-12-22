@@ -110,7 +110,7 @@ const PREVIEW_FONTS =
  * and media, so `href="about.html"` and `src="images/school.jpg"` work in the
  * preview exactly as they would in the student's own website folder.
  */
-const PREVIEW_FOLDER = "/content/html-course/"
+export const PREVIEW_FOLDER = "/content/html-course/"
 
 /**
  * What an address bar would show once a link or form has moved the preview to
@@ -143,10 +143,17 @@ export function readPreviewAddress(url: string | undefined): string | null {
  * their sign-in. It comes first, and a page can only ever tighten it.
  *
  * `css` is the style.css of an editor that has one; see attachStylesheet.
+ * An editor with a script.js adds a stricter policy, and a script that runs first.
  */
-export function buildPreviewDocument(source: string, theme: "light" | "dark", origin: string, css?: string): string {
+export function buildPreviewDocument(
+  source: string,
+  theme: "light" | "dark",
+  origin: string,
+  css?: string,
+  { policy, start = "" }: { policy?: string; start?: string } = {}
+): string {
   const folder = `${origin}${PREVIEW_FOLDER}`
-  const base = `<meta http-equiv="Content-Security-Policy" content="form-action ${folder}"><base href="${folder}"><style>${PREVIEW_FONT_FACES}:where(html){color-scheme:${theme};font-family:${PREVIEW_FONTS}}</style>`
+  const base = `<meta http-equiv="Content-Security-Policy" content="${policy ?? `form-action ${folder}`}"><base href="${folder}"><style>${PREVIEW_FONT_FACES}:where(html){color-scheme:${theme};font-family:${PREVIEW_FONTS}}</style>${start}`
   const doctype = source.match(/^\s*<!doctype[^>]*>/i)?.[0] ?? ""
   const page = source.slice(doctype.length).replace(/(<a\b[^>]*?\shref\s*=\s*["']?)#/gi, "$1about:srcdoc#")
   return doctype + base + (css === undefined ? page : attachStylesheet(page, css))

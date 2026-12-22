@@ -257,6 +257,11 @@ html {
     html {
         @apply font-sans;
     }
+    /* Students must see the characters they have to type: <= and not one sign. */
+    code,
+    pre {
+        font-variant-ligatures: none;
+    }
     ::-webkit-scrollbar {
         width: 5px;
         height: 5px;
