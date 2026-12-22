@@ -1212,7 +1212,18 @@
     "inputHint": "Enter to send · Shift+Enter for new line",
     "notReadyTitle": "This lesson isn't ready yet",
     "notReadyDesc": "We're still writing the content for this lesson. The outline is final — check back soon.",
-    "tryPython": "Try Python instead"
+    "tryPython": "Try Python instead",
+    "playgroundTitle": "HTML practice editor",
+    "playgroundEditor": "HTML code",
+    "playgroundRun": "Run",
+    "playgroundReset": "Reset",
+    "playgroundCopy": "Copy code",
+    "playgroundCopied": "Copied",
+    "playgroundLight": "Switch the editor to light mode",
+    "playgroundDark": "Switch the editor to dark mode",
+    "playgroundResult": "Result",
+    "playgroundNoTitle": "No title",
+    "playgroundHint": "Press Ctrl+Enter or Cmd+Enter to run. Tab adds two spaces; press Escape, then Tab, to leave the editor."
   },
   "quiz": {
     "practiceQuiz": "Practice quiz",

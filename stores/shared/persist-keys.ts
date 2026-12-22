@@ -6,4 +6,5 @@
 export const STORE_PERSIST_KEYS = {
   language: "apsara-elearning-language",
   profile: "apsara-elearning-profile",
+  playground: "apsara-elearning-playground",
 } as const

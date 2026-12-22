@@ -7,6 +7,7 @@ import remarkMath from "remark-math"
 import rehypeKatex from "rehype-katex"
 import { AlertTriangle, BookMarked, FunctionSquare, Lightbulb, ListChecks } from "lucide-react"
 import { GraphPlot } from "@/components/learn/graph-plot"
+import { HtmlPlayground } from "@/components/learn/html-playground"
 import "katex/dist/katex.min.css"
 
 /**
@@ -124,7 +125,8 @@ function splitSections(md: string): Section[] {
 
 /**
  * Pulls the raw text and language class out of a `<pre>`'s child `<code>` hast
- * node, so a ```graph fence can be routed to <GraphPlot> instead of a code box.
+ * node, so a ```graph fence can be routed to <GraphPlot>, and ```html-live to the
+ * practice editor, instead of a code box.
  */
 function readCodeBlock(node: unknown): { lang: string | null; value: string } {
   const el = node as
@@ -145,6 +147,9 @@ const MARKDOWN_COMPONENTS: Components = {
   pre: ({ children, node }) => {
     const { lang, value } = readCodeBlock(node)
     if (lang === "graph") return <GraphPlot spec={value} />
+    // Keyed by its code: moving to the next lesson re-renders in place, and an
+    // unkeyed editor would keep showing the previous lesson's code.
+    if (lang === "html-live") return <HtmlPlayground key={value} code={value} />
     return <pre>{children}</pre>
   },
   img: ({ src, alt }) => (
