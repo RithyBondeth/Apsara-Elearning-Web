@@ -71,7 +71,7 @@ export function CertificateSheet({
         aspectRatio: "297 / 210",
         backgroundColor: "#EAE4D9",
         color: "#1C201E",
-        fontFamily: "var(--font-certificate), Georgia, serif",
+        fontFamily: '"Fraunces Extra", var(--font-certificate), Georgia, serif',
         // Sizes below are in cqw, so the document scales as one piece rather
         // than reflowing — a certificate has to keep its proportions on a phone.
         containerType: "inline-size",
@@ -110,7 +110,7 @@ export function CertificateSheet({
           <p
             className="text-right text-[clamp(0.6rem,2.5cqw,1.15rem)]"
             style={{
-              fontFamily: "var(--font-certificate-khmer), serif",
+              fontFamily: '"Noto Serif Khmer Extra", var(--font-certificate-khmer), serif',
               color: "#1C201E",
             }}
           >
@@ -147,7 +147,7 @@ export function CertificateSheet({
             <p
               className="mt-1 text-[clamp(0.55rem,2.9cqw,1.3rem)] leading-snug"
               style={{
-                fontFamily: "var(--font-certificate-khmer), serif",
+                fontFamily: '"Noto Serif Khmer Extra", var(--font-certificate-khmer), serif',
                 color: "#3C443F",
               }}
             >
@@ -198,7 +198,7 @@ export function CertificateSheet({
             <p
               className="text-[clamp(0.34rem,1.75cqw,0.88rem)]"
               style={{
-                fontFamily: "var(--font-certificate-khmer), serif",
+                fontFamily: '"Noto Serif Khmer Extra", var(--font-certificate-khmer), serif',
                 color: "#3C443F",
               }}
             >

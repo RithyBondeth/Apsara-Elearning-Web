@@ -77,9 +77,9 @@
 
 /* ── Tailwind theme tokens ──────────────────────────────────── */
 @theme inline {
-    --font-sans: var(--font-ubuntu), var(--font-khmer), ui-sans-serif, system-ui, sans-serif;
-    --font-heading: var(--font-ubuntu), var(--font-khmer), ui-sans-serif, system-ui, sans-serif;
-    --font-mono: var(--font-mono);
+    --font-sans: "Ubuntu Extra", var(--font-ubuntu), var(--font-khmer), ui-sans-serif, system-ui, sans-serif;
+    --font-heading: "Ubuntu Extra", var(--font-ubuntu), var(--font-khmer), ui-sans-serif, system-ui, sans-serif;
+    --font-mono: "JetBrains Mono Extra", var(--font-mono);
 
     /* Override violet → neutral gray */
     --color-violet-50: #f7f7f7;
@@ -252,7 +252,7 @@ html {
     }
     body {
         @apply bg-background text-foreground transition-colors duration-300;
-        font-family: var(--font-ubuntu), var(--font-khmer), ui-sans-serif, system-ui, sans-serif;
+        font-family: "Ubuntu Extra", var(--font-ubuntu), var(--font-khmer), ui-sans-serif, system-ui, sans-serif;
     }
     html {
         @apply font-sans;

@@ -13,13 +13,17 @@ import {
   Clock,
   GraduationCap,
   Lock,
+  RotateCcw,
   School,
   Sparkles,
+  TriangleAlert,
 } from "lucide-react"
 import { useTranslations } from "next-intl"
 import { AppShell } from "@/components/utils/app-shell"
 import { ClaimCertificate } from "@/components/certificate/claim-certificate"
 import { CourseRatings } from "@/components/course/course-ratings"
+import { Button } from "@/components/ui/button"
+import { Card } from "@/components/ui/card"
 import { AnimateIn } from "@/components/utils/animations/animate-in"
 import { Skeleton } from "@/components/ui/skeleton"
 import { TypographyH2 } from "@/components/utils/typography/typography-h2"
@@ -64,14 +68,16 @@ const GRADE_BADGE =
 const ALL_GRADE_BADGE =
   "bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300"
 
-/* ── Page: fully API-backed; an unknown slug is a 404 ────────────────── */
+/* ── Page: fully API-backed; only an unknown slug is a 404 ─────────────── */
 
 export default function CourseDetailPage() {
   const { slug } = useParams<{ slug: string }>()
+  const t = useTranslations("courseDetail")
 
-  const [status, setStatus] = useState<"loading" | "found" | "not-found">(
-    "loading"
-  )
+  const [status, setStatus] = useState<
+    "loading" | "found" | "not-found" | "error"
+  >("loading")
+  const [attempt, setAttempt] = useState(0)
   const [apiCourse, setApiCourse] = useState<IApiCourse | null>(null)
   const [structure, setStructure] = useState<IApiModuleWithLessons[]>([])
   const [gradeLevels, setGradeLevels] = useState<IApiGradeLevel[]>([])
@@ -94,14 +100,17 @@ export default function CourseDetailPage() {
         setGradeLevels(courseGradeLevels)
         setStatus("found")
       })
-      .catch(() => {
-        if (!cancelled) setStatus("not-found")
+      .catch((err) => {
+        if (cancelled) return
+        setStatus(
+          err instanceof ApiError && err.status === 404 ? "not-found" : "error"
+        )
       })
 
     return () => {
       cancelled = true
     }
-  }, [slug])
+  }, [slug, attempt])
 
   if (status === "loading") {
     return (
@@ -122,6 +131,31 @@ export default function CourseDetailPage() {
         structure={structure}
         gradeLevels={gradeLevels}
       />
+    )
+  }
+
+  if (status === "error") {
+    return (
+      <AppShell>
+        <Card
+          role="alert"
+          className="mx-auto max-w-5xl rounded-2xl border-dashed p-10 text-center"
+        >
+          <div className="mx-auto mb-3 flex size-12 items-center justify-center rounded-2xl bg-destructive/10">
+            <TriangleAlert className="size-5 text-destructive" />
+          </div>
+          <p className="font-semibold text-foreground">{t("loadError")}</p>
+          <Button
+            variant="outline"
+            size="sm"
+            className="mx-auto mt-4"
+            onClick={() => setAttempt((n) => n + 1)}
+          >
+            <RotateCcw className="size-3.5" />
+            {t("retry")}
+          </Button>
+        </Card>
+      </AppShell>
     )
   }
 

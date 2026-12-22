@@ -1,26 +1,32 @@
 import { NextResponse, type NextRequest } from "next/server"
 
-import { ACCESS_COOKIE, REFRESH_COOKIE } from "@/lib/auth/cookie-names"
+import {
+  ACCESS_COOKIE,
+  ENDED_COOKIE,
+  REFRESH_COOKIE,
+} from "@/lib/auth/cookie-names"
 import {
   ACCESS_MAX_AGE,
   REFRESH_MAX_AGE,
   SESSION_COOKIE_BASE,
 } from "@/lib/auth/cookie-options"
+import { isEndedSession, refreshTokenId } from "@/lib/auth/ended-session"
 import { NEXT_PARAM } from "@/lib/auth/next-param"
-import { renewSession } from "@/lib/auth/renew-session"
+import { renewSession, type IRenewedSession } from "@/lib/auth/renew-session"
 import { isAccessTokenLive } from "@/lib/auth/token-expiry"
 
 /**
  * Routing-level session gating.
  *
- * This checks for the presence of the refresh cookie only — it does not verify
- * any signature. That is deliberate: the proxy decides *where to send someone*,
- * while real authorization is enforced by the gateway's JwtAuthGuard on every
- * request. Forging a cookie here buys you a redirect, not data.
- *
  * The refresh cookie (7d) is the session signal rather than the access cookie
- * (1d), so a user with an expired access token is still treated as signed in and
- * gets silently refreshed instead of bounced to /login.
+ * (1d), so a user with an expired access token still counts as signed in. That
+ * token is renewed here before the page renders, which also tells us when the
+ * session is really over — then the visitor is a guest, not a learner stuck
+ * between a page that rejects them and a login form they can't open.
+ *
+ * No signature is verified. That is deliberate: the proxy decides *where to send
+ * someone*, while real authorization is enforced by the gateway's JwtAuthGuard on
+ * every request. Forging a cookie here buys you a redirect, not data.
  */
 
 /**
@@ -63,7 +69,6 @@ const AUTH_ROUTES = [
 
 export async function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl
-  const hasSession = Boolean(request.cookies.get(REFRESH_COOKIE)?.value)
 
   /* Cookie-authenticated mutations must originate from this exact origin.
      SameSite=Lax is a strong baseline, but sibling subdomains are still
@@ -95,70 +100,123 @@ export async function proxy(request: NextRequest) {
     }
   }
 
-  if (PROTECTED.some((p) => pathname.startsWith(p)) && !hasSession) {
+  /* API routes renew for themselves, once the gateway says they need to. */
+  if (pathname.startsWith("/api/")) return NextResponse.next()
+
+  const session = await resolveSession(request)
+
+  if (PROTECTED.some((p) => pathname.startsWith(p)) && session.state === "guest") {
     const loginUrl = new URL("/login", request.url)
     /* Preserve the destination so login can return the user to it. */
     loginUrl.searchParams.set(NEXT_PARAM, pathname)
-    return NextResponse.redirect(loginUrl)
+    return withSessionCookies(NextResponse.redirect(loginUrl), session)
   }
 
-  if (AUTH_ROUTES.some((p) => pathname.startsWith(p)) && hasSession) {
-    return NextResponse.redirect(new URL("/dashboard", request.url))
-  }
-
+  /* Only a session known to work skips the login form. If it couldn't be
+     confirmed, the form is the learner's way out. */
   if (
-    PROTECTED.some((p) => pathname.startsWith(p)) &&
-    request.method === "GET"
+    AUTH_ROUTES.some((p) => pathname.startsWith(p)) &&
+    session.state === "active"
   ) {
-    const renewed = await renewBeforeRender(request)
-    if (renewed) return renewed
+    return withSessionCookies(
+      NextResponse.redirect(new URL("/dashboard", request.url)),
+      session
+    )
   }
 
-  return NextResponse.next()
+  if (!session.renewed && !session.endedToken && !session.clear) {
+    return NextResponse.next()
+  }
+
+  /* Rewriting the request's cookies makes this render's server components see
+     the same session: the new access token, or none at all. */
+  if (session.renewed) {
+    request.cookies.set(ACCESS_COOKIE, session.renewed.accessToken)
+    request.cookies.set(REFRESH_COOKIE, session.renewed.refreshToken)
+  } else {
+    request.cookies.delete([ACCESS_COOKIE, REFRESH_COOKIE])
+  }
+  return withSessionCookies(
+    NextResponse.next({ request: { headers: request.headers } }),
+    session
+  )
+}
+
+interface ISession {
+  /** "unconfirmed": has a refresh cookie, but renewal was skipped or failed. */
+  state: "guest" | "active" | "unconfirmed"
+  /** New tokens the browser must store. */
+  renewed?: IRenewedSession
+  /** A refresh token the gateway has just rejected. */
+  endedToken?: string
+  /** The browser still holds a session already marked as ended. */
+  clear?: boolean
 }
 
 /**
- * Renews an expired access token before a protected page renders.
+ * Works out the visitor's session, renewing an expired access token on the way.
  *
- * Server components can't write cookies, so a page that checks the session
- * server-side (the admin layout's `/user/me`) would see an expired token as
- * "not signed in" — an admin idle for longer than the access token's lifetime
- * was bounced to /dashboard. Middleware can write cookies: it rotates the pair
- * here and hands the new access token both to this request's render and to
- * the browser.
+ * This has to happen before the render: server components can't write cookies,
+ * so a page checking the session server-side (the admin layout's `/user/me`)
+ * would see an expired token as "not signed in". Doing it for public pages too
+ * means the burst of API calls a page makes already carries the new token.
  *
- * Prefetches are skipped so a page full of links doesn't fire a burst of
- * refreshes racing over one single-use refresh token; the real navigation
- * renews. If renewal fails (session over, or a concurrent request rotated
- * first) the request proceeds exactly as before.
+ * Prefetches are left unconfirmed so that merely showing a link never rotates
+ * the token; the real navigation does.
  */
-async function renewBeforeRender(
-  request: NextRequest
-): Promise<NextResponse | null> {
+async function resolveSession(request: NextRequest): Promise<ISession> {
   const refreshToken = request.cookies.get(REFRESH_COOKIE)?.value
-  if (!refreshToken) return null
-  if (isAccessTokenLive(request.cookies.get(ACCESS_COOKIE)?.value)) return null
+  if (!refreshToken) return { state: "guest" }
+  if (isAccessTokenLive(request.cookies.get(ACCESS_COOKIE)?.value)) {
+    return { state: "active" }
+  }
+
   const isPrefetch =
     request.headers.get("next-router-prefetch") === "1" ||
     request.headers.get("purpose") === "prefetch"
-  if (isPrefetch) return null
 
-  const renewed = await renewSession(refreshToken, request.headers)
-  if (!renewed) return null
+  if (isEndedSession(refreshToken, request.cookies.get(ENDED_COOKIE)?.value)) {
+    /* A prefetch can overlap a login, so it must not delete cookies. */
+    return isPrefetch ? { state: "guest" } : { state: "guest", clear: true }
+  }
 
-  /* Rewriting the request's cookies lets this render's server components read
-     the new access token; the response cookies persist it in the browser. */
-  request.cookies.set(ACCESS_COOKIE, renewed.accessToken)
-  request.cookies.set(REFRESH_COOKIE, renewed.refreshToken)
-  const response = NextResponse.next({ request: { headers: request.headers } })
-  response.cookies.set(ACCESS_COOKIE, renewed.accessToken, {
-    ...SESSION_COOKIE_BASE,
-    maxAge: ACCESS_MAX_AGE,
-  })
-  response.cookies.set(REFRESH_COOKIE, renewed.refreshToken, {
-    ...SESSION_COOKIE_BASE,
-    maxAge: REFRESH_MAX_AGE,
-  })
+  if (isPrefetch || request.method !== "GET") return { state: "unconfirmed" }
+
+  const renewal = await renewSession(refreshToken, request.headers)
+  if (renewal.status === "renewed") {
+    return { state: "active", renewed: renewal.tokens }
+  }
+  return renewal.status === "ended"
+    ? { state: "guest", endedToken: refreshToken }
+    : { state: "unconfirmed" }
+}
+
+function withSessionCookies(
+  response: NextResponse,
+  { renewed, endedToken, clear }: ISession
+): NextResponse {
+  if (renewed) {
+    response.cookies.set(ACCESS_COOKIE, renewed.accessToken, {
+      ...SESSION_COOKIE_BASE,
+      maxAge: ACCESS_MAX_AGE,
+    })
+    response.cookies.set(REFRESH_COOKIE, renewed.refreshToken, {
+      ...SESSION_COOKIE_BASE,
+      maxAge: REFRESH_MAX_AGE,
+    })
+  }
+  if (endedToken) {
+    response.cookies.set(ENDED_COOKIE, refreshTokenId(endedToken), {
+      ...SESSION_COOKIE_BASE,
+      maxAge: REFRESH_MAX_AGE,
+    })
+  }
+  if (clear) {
+    for (const name of [ACCESS_COOKIE, REFRESH_COOKIE, ENDED_COOKIE]) {
+      /* `__Host-` cookies are only deleted if Secure and Path match. */
+      response.cookies.set(name, "", { ...SESSION_COOKIE_BASE, maxAge: 0 })
+    }
+  }
   return response
 }
 

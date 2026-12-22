@@ -9,3 +9,5 @@ const prefix = process.env.NODE_ENV === "production" ? "__Host-" : ""
 
 export const ACCESS_COOKIE = `${prefix}apsara-elearning-access`
 export const REFRESH_COOKIE = `${prefix}apsara-elearning-refresh`
+/** Names the refresh token the gateway rejected; see `ended-session.ts`. */
+export const ENDED_COOKIE = `${prefix}apsara-elearning-ended`
