@@ -8,6 +8,7 @@ import rehypeKatex from "rehype-katex"
 import { AlertTriangle, BookMarked, FunctionSquare, Lightbulb, ListChecks } from "lucide-react"
 import { GraphPlot } from "@/components/learn/graph-plot"
 import { HtmlPlayground } from "@/components/learn/html-playground"
+import { splitLiveFiles } from "@/components/learn/html-playground/html-tokens"
 import "katex/dist/katex.min.css"
 
 /**
@@ -125,8 +126,8 @@ function splitSections(md: string): Section[] {
 
 /**
  * Pulls the raw text and language class out of a `<pre>`'s child `<code>` hast
- * node, so a ```graph fence can be routed to <GraphPlot>, and ```html-live to the
- * practice editor, instead of a code box.
+ * node, so a ```graph fence can be routed to <GraphPlot>, and ```html-live or
+ * ```css-live to the practice editor, instead of a code box.
  */
 function readCodeBlock(node: unknown): { lang: string | null; value: string } {
   const el = node as
@@ -150,6 +151,10 @@ const MARKDOWN_COMPONENTS: Components = {
     // Keyed by its code: moving to the next lesson re-renders in place, and an
     // unkeyed editor would keep showing the previous lesson's code.
     if (lang === "html-live") return <HtmlPlayground key={value} code={value} />
+    if (lang === "css-live") {
+      const { html, css } = splitLiveFiles(value)
+      return <HtmlPlayground key={value} code={html} css={css} />
+    }
     return <pre>{children}</pre>
   },
   img: ({ src, alt }) => (

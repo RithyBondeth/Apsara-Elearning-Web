@@ -48,15 +48,41 @@ export function tokenizeHtml(source: string): IToken[] {
 }
 
 /** The same tokens grouped by line, for rendering one numbered row per line. */
-export function tokenizeHtmlLines(source: string): IToken[][] {
+export function groupTokensByLine(tokens: IToken[]): IToken[][] {
   const lines: IToken[][] = [[]]
-  for (const { kind, text } of tokenizeHtml(source)) {
+  for (const { kind, text } of tokens) {
     text.split("\n").forEach((part, i) => {
       if (i > 0) lines.push([])
       if (part) lines[lines.length - 1].push({ kind, text: part })
     })
   }
   return lines
+}
+
+export const tokenizeHtmlLines = (source: string): IToken[][] => groupTokensByLine(tokenizeHtml(source))
+
+/** The line between the two files of a ```css-live lesson block. */
+const FILE_DIVIDER = /^=== style\.css ===$/m
+
+/** Splits a ```css-live block into its index.html and style.css. */
+export function splitLiveFiles(source: string): { html: string; css: string } {
+  const [html, css = ""] = source.split(FILE_DIVIDER)
+  return { html: html.trim(), css: css.trim() }
+}
+
+/**
+ * Puts style.css into the page. A full page (one with a <head>) gets it only
+ * where it links to it, so a missing or misspelt <link> fails here as it would
+ * in the student's own folder. A short example has no <head>, and always gets it.
+ */
+function attachStylesheet(html: string, css: string): string {
+  const style = `<style>${css.replace(/<\/(?=style)/gi, "<\\/")}</style>`
+  if (!/<head[\s>]/i.test(html)) return style + html
+  return html.replace(/<!--[\s\S]*?-->|<link\b[^>]*>/gi, (tag) =>
+    /\srel\s*=\s*["']?stylesheet\b/i.test(tag) && /\shref\s*=\s*["']?(?:\.\/)?style\.css["'\s>/]/i.test(tag) && !tag.startsWith("<!--")
+      ? style
+      : tag
+  )
 }
 
 /** What a browser tab would show: the page's <title>, or null without one. */
@@ -115,11 +141,13 @@ export function readPreviewAddress(url: string | undefined): string | null {
  * The policy lets a form go only to our sample pages. Without it, pasted code
  * could send what a student types to another site, or post to this one with
  * their sign-in. It comes first, and a page can only ever tighten it.
+ *
+ * `css` is the style.css of an editor that has one; see attachStylesheet.
  */
-export function buildPreviewDocument(source: string, theme: "light" | "dark", origin: string): string {
+export function buildPreviewDocument(source: string, theme: "light" | "dark", origin: string, css?: string): string {
   const folder = `${origin}${PREVIEW_FOLDER}`
   const base = `<meta http-equiv="Content-Security-Policy" content="form-action ${folder}"><base href="${folder}"><style>${PREVIEW_FONT_FACES}:where(html){color-scheme:${theme};font-family:${PREVIEW_FONTS}}</style>`
   const doctype = source.match(/^\s*<!doctype[^>]*>/i)?.[0] ?? ""
   const page = source.slice(doctype.length).replace(/(<a\b[^>]*?\shref\s*=\s*["']?)#/gi, "$1about:srcdoc#")
-  return doctype + base + page
+  return doctype + base + (css === undefined ? page : attachStylesheet(page, css))
 }
