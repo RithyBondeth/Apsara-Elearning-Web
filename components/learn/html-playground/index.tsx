@@ -1,14 +1,17 @@
 "use client"
 
-import { useEffect, useId, useMemo, useRef, useState, type KeyboardEvent } from "react"
+import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent } from "react"
 import { useTranslations } from "next-intl"
 import { useTheme } from "next-themes"
 import { Check, Copy, Monitor, Moon, Play, RotateCcw, Smartphone, Sun } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { useHydrated } from "@/hooks/utils/use-hydrated"
 import { usePlaygroundStore, type TPlaygroundTheme } from "@/stores/playground/playground-store"
+import { PlaygroundConsole } from "./console"
 import { tokenizeCssLines } from "./css-tokens"
 import { buildPreviewDocument, readPageTitle, readPreviewAddress, tokenizeHtmlLines, type TTokenKind } from "./html-tokens"
+import { buildJsPreviewDocument, JS_SANDBOX, MAX_ENTRIES, readPreviewMessage, type IConsoleEntry, type IDataFile, type TSavedItems } from "./js-preview"
+import { tokenizeJsLines } from "./js-tokens"
 
 /**
  * An HTML practice editor: the student edits the lesson's code and presses Run
@@ -17,8 +20,13 @@ import { buildPreviewDocument, readPageTitle, readPreviewAddress, tokenizeHtmlLi
  * A ```css-live fence passes `css` too. The editor then has two files,
  * index.html and style.css, and the result can be seen at phone or computer width.
  *
- * The preview is a sandboxed iframe that never runs scripts, and whose forms can only
- * reach our sample pages, so whatever is typed or pasted stays harmless. See PREVIEW_SANDBOX.
+ * A ```js-live fence passes `js`: it adds script.js and a console. When it has
+ * no page (`code` is undefined), only the script and the console are shown.
+ * `data` is a JSON file that its script can fetch.
+ *
+ * The preview is a sandboxed iframe whose forms can only reach our sample pages, so
+ * whatever is typed or pasted stays harmless. It runs scripts only for `js`, and
+ * then in a different sandbox: see PREVIEW_SANDBOX and JS_SANDBOX.
  *
  * It has its own light/dark switch, separate from the site's, because some
  * students read in one and code in the other.
@@ -50,7 +58,7 @@ const INDENT = "  "
 /* - allow-same-origin: browsers may refuse to load the sample pictures and
      media for a frame without an origin. It is safe ONLY because scripts are
      off. Never add allow-scripts next to it: a script could then reach this
-     site as the signed-in student. A JavaScript editor must drop this one.
+     site as the signed-in student. The JavaScript editor uses JS_SANDBOX.
    - allow-forms: needed for the browser's own "fill in this field" messages.
      Where a form may go is limited in buildPreviewDocument.
    - allow-popups…: `target="_blank"` links open as normal tabs. */
@@ -65,8 +73,12 @@ const PHONE_WIDTH = 375
    should therefore switch layout at 600px or less. */
 const COMPUTER_MIN_WIDTH = 600
 
-type TFile = "html" | "css"
+type TFile = "html" | "css" | "data" | "js"
 type TView = "phone" | "computer"
+
+const FILE_NAMES = { html: "index.html", css: "style.css", js: "script.js" }
+const EDITOR_LABELS = { html: "playgroundEditor", css: "playgroundCssEditor", data: "playgroundDataEditor", js: "playgroundJsEditor" } as const
+const TOKENIZERS = { html: tokenizeHtmlLines, css: tokenizeCssLines, data: tokenizeJsLines, js: tokenizeJsLines }
 
 /**
  * Grows the preview to show its whole page, so a picture or a video's buttons
@@ -74,12 +86,14 @@ type TView = "phone" | "computer"
  * comes back first, or the frame could never shrink again.
  *
  * A scaled frame still takes up its full size, so its stage is cut to match.
+ *
+ * A page with scripts cannot be looked into, and tells us its height instead.
  */
-function fitPreview(frame: HTMLIFrameElement, stage: HTMLElement | null, scale: number) {
+function fitPreview(frame: HTMLIFrameElement, stage: HTMLElement | null, scale: number, toldHeight?: number) {
   frame.style.height = ""
   // Null when a link has taken the frame to another website.
-  const page = frame.contentDocument?.documentElement
-  if (page) frame.style.height = `${Math.min(Math.max(page.scrollHeight, frame.clientHeight), PREVIEW_MAX_HEIGHT)}px`
+  const height = toldHeight ?? frame.contentDocument?.documentElement.scrollHeight
+  if (height !== undefined) frame.style.height = `${Math.min(Math.max(height, frame.clientHeight), PREVIEW_MAX_HEIGHT)}px`
   if (stage) stage.style.height = scale < 1 ? `${frame.offsetHeight * scale}px` : ""
 }
 
@@ -94,7 +108,14 @@ function sizePreview(view: TView, space: number) {
    code font's ligatures are off: beginners must see `</` as two characters. */
 const CODE_TEXT = "whitespace-pre-wrap break-words pl-12 pr-4 font-mono text-[14px] leading-[1.9] tracking-normal [font-variant-ligatures:none]"
 
-export function HtmlPlayground({ code: initialCode, css: initialCss }: { code: string; css?: string }) {
+interface IHtmlPlaygroundProps {
+  code?: string
+  css?: string
+  js?: string
+  data?: IDataFile
+}
+
+export function HtmlPlayground({ code: initialCode, css: initialCss, js: initialJs, data: initialData }: IHtmlPlaygroundProps) {
   const t = useTranslations("learn")
   const hintId = useId()
   const hydrated = useHydrated()
@@ -103,16 +124,24 @@ export function HtmlPlayground({ code: initialCode, css: initialCss }: { code: s
   const setTheme = usePlaygroundStore((s) => s.setTheme)
 
   const hasCss = initialCss !== undefined
-  const starter: Record<TFile, string> = { html: initialCode.replace(/\n$/, ""), css: initialCss ?? "" }
+  const hasJs = initialJs !== undefined
+  const hasPage = initialCode !== undefined
+  const dataName = initialData?.name
+  const starter: Record<TFile, string> = { html: (initialCode ?? "").replace(/\n$/, ""), css: initialCss ?? "", data: initialData?.text ?? "", js: initialJs ?? "" }
+  const fileNames = (["html", "css", "data", "js"] as const).filter((name) => ({ html: hasPage, css: hasCss, data: dataName, js: hasJs })[name])
   const [files, setFiles] = useState(starter)
-  const [file, setFile] = useState<TFile>(hasCss ? "css" : "html")
+  const [file, setFile] = useState<TFile>(fileNames[fileNames.length - 1] ?? "html")
   const code = files[file]
   const setCode = (next: string) => setFiles((f) => ({ ...f, [file]: next }))
   // `run` counts up so running unchanged code still reloads the page.
-  const [preview, setPreview] = useState({ files: starter, run: 0 })
+  const [preview, setPreview] = useState({ files: starter, run: 0, saved: {} as TSavedItems })
+  // What the script has saved since. The next run starts with it.
+  const [saved, setSaved] = useState<TSavedItems>({})
   const [address, setAddress] = useState<string | null>(null)
   const [copied, setCopied] = useState(false)
   const releaseTab = useRef(false)
+  const [entries, setEntries] = useState<IConsoleEntry[]>([])
+  const toldHeight = useRef<number | undefined>(undefined)
 
   const stageRef = useRef<HTMLDivElement>(null)
   const frameRef = useRef<HTMLIFrameElement>(null)
@@ -134,29 +163,64 @@ export function HtmlPlayground({ code: initialCode, css: initialCss }: { code: s
 
   // A new width wraps the page differently, which changes its height.
   useEffect(() => {
-    if (width && frameRef.current) fitPreview(frameRef.current, stageRef.current, scale)
+    if (width && frameRef.current) fitPreview(frameRef.current, stageRef.current, scale, toldHeight.current)
   }, [width, scale])
+
+  // A layout effect, so it listens before the frame can load. On a busy page a
+  // plain effect can run after the script has already logged, and miss it all.
+  useLayoutEffect(() => {
+    if (!hasJs) return
+    const onMessage = (event: MessageEvent) => {
+      const frame = frameRef.current
+      // Every editor on the page hears every frame; the source tells them apart.
+      if (!frame || event.source !== frame.contentWindow) return
+      const message = readPreviewMessage(event.data)
+      if (message?.type === "start") setEntries([])
+      // The preview stops itself after MAX_ENTRIES, plus a note and any errors.
+      if (message?.type === "console") setEntries((all) => [...all, ...message.entries].slice(0, MAX_ENTRIES + 50))
+      if (message?.type === "storage") setSaved(message.items)
+      if (message?.type === "height") {
+        toldHeight.current = message.height
+        fitPreview(frame, stageRef.current, scale, message.height)
+      }
+    }
+    window.addEventListener("message", onMessage)
+    return () => window.removeEventListener("message", onMessage)
+  }, [hasJs, scale])
 
   const siteTheme: TPlaygroundTheme = resolvedTheme === "light" ? "light" : "dark"
   const theme = hydrated ? storedTheme ?? siteTheme : "dark"
   const isDark = theme === "dark"
   const colors = TOKEN_COLORS[theme]
 
-  const lines = useMemo(() => (file === "css" ? tokenizeCssLines(code) : tokenizeHtmlLines(code)), [file, code])
+  const lines = useMemo(() => TOKENIZERS[file](code), [file, code])
   const origin = hydrated ? window.location.origin : ""
   const previewDocument = useMemo(
-    () => buildPreviewDocument(preview.files.html, theme, origin, hasCss ? preview.files.css : undefined),
-    [preview.files, theme, origin, hasCss]
+    () => {
+      const css = hasCss ? preview.files.css : undefined
+      if (!hasJs) return buildPreviewDocument(preview.files.html, theme, origin, css)
+      // Before hydration nobody would hear what the script logs.
+      if (!hydrated) return ""
+      return buildJsPreviewDocument(
+        { ...preview.files, css, data: dataName ? { name: dataName, text: preview.files.data } : undefined },
+        theme,
+        origin,
+        { loop: t("playgroundLoopStopped"), tooMany: t("playgroundTooManyLogs"), fetchBlocked: t("playgroundFetchBlocked") },
+        preview.saved
+      )
+    },
+    [preview.files, preview.saved, theme, origin, hasCss, hasJs, dataName, hydrated, t]
   )
 
-  const show = (next: Record<TFile, string>) => {
-    setPreview((p) => ({ files: next, run: p.run + 1 }))
+  const show = (next: Record<TFile, string>, nextSaved = saved) => {
+    setPreview((p) => ({ files: next, run: p.run + 1, saved: nextSaved }))
     setAddress(null)
   }
 
   const reset = () => {
     setFiles(starter)
-    show(starter)
+    setSaved({})
+    show(starter, {})
   }
 
   const copy = async () => {
@@ -199,8 +263,8 @@ export function HtmlPlayground({ code: initialCode, css: initialCss }: { code: s
     isDark ? "text-slate-300 hover:bg-slate-800 hover:text-white" : "text-slate-600 hover:bg-slate-200 hover:text-slate-900"
   )
   const bar = isDark ? "border-slate-700 bg-slate-900" : "border-slate-200 bg-slate-100"
-  const changed = [files, preview.files].some((f) => f.html !== starter.html || f.css !== starter.css)
-  const pageTitle = address ?? readPageTitle(preview.files.html) ?? (hasCss ? null : t("playgroundNoTitle"))
+  const changed = Object.keys(saved).length > 0 || [files, preview.files].some((f) => fileNames.some((name) => f[name] !== starter[name]))
+  const pageTitle = address ?? readPageTitle(preview.files.html) ?? (hasCss || hasJs ? null : t("playgroundNoTitle"))
   const choice = (pressed: boolean) =>
     cn(
       toolButton,
@@ -210,28 +274,32 @@ export function HtmlPlayground({ code: initialCode, css: initialCss }: { code: s
 
   return (
     <section
-      aria-label={t("playgroundTitle")}
+      aria-label={t(hasJs ? "playgroundJsTitle" : "playgroundTitle")}
       data-playground-theme={theme}
       className={cn("my-5 overflow-hidden rounded-2xl border shadow-sm", isDark ? "border-slate-700" : "border-slate-300")}
     >
       <div className={cn("flex flex-wrap items-center justify-end gap-1 border-b px-2 py-1.5", bar)}>
         {/* Phones need the room for the Khmer button labels. */}
-        {hasCss ? (
-          <div role="group" aria-label={t("playgroundFiles")} className="flex w-full gap-1 sm:mr-auto sm:w-auto">
-            {(["html", "css"] as const).map((name) => (
+        {fileNames.length > 1 ? (
+          <div role="group" aria-label={t("playgroundFiles")} className="flex w-full flex-wrap gap-1 sm:mr-auto sm:w-auto">
+            {fileNames.map((name) => (
               <button key={name} type="button" aria-pressed={file === name} onClick={() => setFile(name)} className={cn(choice(file === name), "font-mono")}>
-                {name === "html" ? "index.html" : "style.css"}
+                {name === "data" ? dataName : FILE_NAMES[name]}
               </button>
             ))}
           </div>
         ) : (
           <span className={cn("mr-auto hidden pl-2 font-mono text-xs font-semibold sm:inline", isDark ? "text-slate-300" : "text-slate-600")}>
-            HTML
+            {hasJs ? FILE_NAMES.js : "HTML"}
           </span>
         )}
         <button
           type="button"
-          onClick={() => setTheme(isDark ? "light" : "dark")}
+          onClick={() => {
+            // A new theme runs the script again, which should find what it saved.
+            setPreview((p) => ({ ...p, saved }))
+            setTheme(isDark ? "light" : "dark")
+          }}
           aria-label={themeLabel}
           title={themeLabel}
           className={toolButton}
@@ -286,7 +354,7 @@ export function HtmlPlayground({ code: initialCode, css: initialCss }: { code: s
             onChange={(e) => setCode(e.target.value)}
             onKeyDown={onKeyDown}
             onBlur={() => { releaseTab.current = false }}
-            aria-label={file === "css" ? t("playgroundCssEditor") : t("playgroundEditor")}
+            aria-label={t(EDITOR_LABELS[file])}
             aria-describedby={hintId}
             spellCheck={false}
             autoCapitalize="off"
@@ -303,7 +371,7 @@ export function HtmlPlayground({ code: initialCode, css: initialCss }: { code: s
       </div>
       <p id={hintId} className="sr-only">{t("playgroundHint")}</p>
 
-      <div className={cn("flex items-center gap-2 border-y px-4 py-2 text-xs", bar)}>
+      <div className={cn("flex items-center gap-2 border-y px-4 py-2 text-xs", bar, !hasPage && "hidden")}>
         <span className={cn("shrink-0 font-semibold", isDark ? "text-slate-300" : "text-slate-600")}>
           {t("playgroundResult")}
         </span>
@@ -326,14 +394,16 @@ export function HtmlPlayground({ code: initialCode, css: initialCss }: { code: s
           </div>
         )}
       </div>
-      <div ref={stageRef} className={cn("overflow-hidden", hasCss && (isDark ? "bg-slate-800" : "bg-slate-200"))}>
+      <div ref={stageRef} aria-hidden={!hasPage} className={cn("overflow-hidden", !hasPage && "h-0", hasCss && (isDark ? "bg-slate-800" : "bg-slate-200"))}>
         <iframe
           key={preview.run}
           ref={frameRef}
           title={t("playgroundResult")}
-          sandbox={PREVIEW_SANDBOX}
+          tabIndex={hasPage ? undefined : -1}
+          sandbox={hasJs ? JS_SANDBOX : PREVIEW_SANDBOX}
           srcDoc={previewDocument}
           onLoad={(event) => {
+            if (hasJs) return
             fitPreview(event.currentTarget, stageRef.current, scale)
             setAddress(readPreviewAddress(event.currentTarget.contentDocument?.URL))
           }}
@@ -341,6 +411,7 @@ export function HtmlPlayground({ code: initialCode, css: initialCss }: { code: s
           className={cn("mx-auto block h-56 w-full origin-top-left border-0", isDark ? "bg-[#121212]" : "bg-white")}
         />
       </div>
+      {hasJs && <PlaygroundConsole entries={entries} isDark={isDark} isLive={preview.run > 0} className={bar} />}
     </section>
   )
 }

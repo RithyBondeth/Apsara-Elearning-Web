@@ -9,6 +9,7 @@ import { AlertTriangle, BookMarked, FunctionSquare, Lightbulb, ListChecks } from
 import { GraphPlot } from "@/components/learn/graph-plot"
 import { HtmlPlayground } from "@/components/learn/html-playground"
 import { splitLiveFiles } from "@/components/learn/html-playground/html-tokens"
+import { splitJsFiles } from "@/components/learn/html-playground/js-preview"
 import "katex/dist/katex.min.css"
 
 /**
@@ -126,8 +127,8 @@ function splitSections(md: string): Section[] {
 
 /**
  * Pulls the raw text and language class out of a `<pre>`'s child `<code>` hast
- * node, so a ```graph fence can be routed to <GraphPlot>, and ```html-live or
- * ```css-live to the practice editor, instead of a code box.
+ * node, so a ```graph fence can be routed to <GraphPlot>, and ```html-live,
+ * ```css-live or ```js-live to the practice editor, instead of a code box.
  */
 function readCodeBlock(node: unknown): { lang: string | null; value: string } {
   const el = node as
@@ -154,6 +155,10 @@ const MARKDOWN_COMPONENTS: Components = {
     if (lang === "css-live") {
       const { html, css } = splitLiveFiles(value)
       return <HtmlPlayground key={value} code={html} css={css} />
+    }
+    if (lang === "js-live") {
+      const { html, css, data, js } = splitJsFiles(value)
+      return <HtmlPlayground key={value} code={html} css={css} data={data} js={js} />
     }
     return <pre>{children}</pre>
   },
