@@ -1212,7 +1212,18 @@
     "inputHint": "Enter ដើម្បីផ្ញើ · Shift+Enter ដើម្បីចុះបន្ទាត់",
     "notReadyTitle": "មេរៀននេះមិនទាន់រួចរាល់",
     "notReadyDesc": "យើងកំពុងសរសេរមាតិកាសម្រាប់មេរៀននេះ។ គ្រោងមេរៀនរួចរាល់ហើយ — សូមត្រឡប់មកវិញឆាប់ៗ។",
-    "tryPython": "សាកល្បង Python ជំនួស"
+    "tryPython": "សាកល្បង Python ជំនួស",
+    "playgroundTitle": "កន្លែងសរសេរកូដ HTML",
+    "playgroundEditor": "កូដ HTML",
+    "playgroundRun": "ដំណើរការ",
+    "playgroundReset": "កូដដើម",
+    "playgroundCopy": "ចម្លងកូដ",
+    "playgroundCopied": "បានចម្លង",
+    "playgroundLight": "ប្ដូរកន្លែងសរសេរកូដទៅផ្ទៃភ្លឺ",
+    "playgroundDark": "ប្ដូរកន្លែងសរសេរកូដទៅផ្ទៃងងឹត",
+    "playgroundResult": "លទ្ធផល",
+    "playgroundNoTitle": "គ្មានឈ្មោះទំព័រ",
+    "playgroundHint": "ចុច Ctrl+Enter ឬ Cmd+Enter ដើម្បីដំណើរការ។ Tab បន្ថែមដកឃ្លាពីរ។ ចុច Escape រួច Tab ដើម្បីចេញពីកន្លែងសរសេរកូដ។"
   },
   "quiz": {
     "practiceQuiz": "លំហាត់សាកល្បង",
