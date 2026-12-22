@@ -1,10 +1,11 @@
-import { fireEvent, render, screen } from "@testing-library/react"
+import { act, fireEvent, render, screen } from "@testing-library/react"
 import userEvent from "@testing-library/user-event"
 import { NextIntlClientProvider } from "next-intl"
 import { beforeEach, describe, expect, it, vi } from "vitest"
 
 import { HtmlPlayground } from "@/components/learn/html-playground"
-import { buildPreviewDocument, readPageTitle, readPreviewAddress, tokenizeHtml, tokenizeHtmlLines } from "@/components/learn/html-playground/html-tokens"
+import { tokenizeCss, tokenizeCssLines } from "@/components/learn/html-playground/css-tokens"
+import { buildPreviewDocument, readPageTitle, readPreviewAddress, splitLiveFiles, tokenizeHtml, tokenizeHtmlLines } from "@/components/learn/html-playground/html-tokens"
 import { LessonContent } from "@/components/learn/lesson-content"
 import messages from "@/language/en.json"
 import { usePlaygroundStore } from "@/stores/playground/playground-store"
@@ -107,6 +108,122 @@ describe("HtmlPlayground", () => {
     expect(loadPage(360)).toBe("360px")
     expect(loadPage(2000)).toBe("480px")
     expect(loadPage(null)).toBe("")
+  })
+})
+
+describe("HtmlPlayground with style.css", () => {
+  const cssEditor = () => screen.getByLabelText<HTMLTextAreaElement>("CSS code")
+  let resize: (width: number) => void
+
+  beforeEach(() => {
+    vi.stubGlobal("ResizeObserver", class {
+      constructor(callback: () => void) {
+        resize = (width) => {
+          vi.spyOn(HTMLElement.prototype, "clientWidth", "get").mockReturnValue(width)
+          act(callback)
+        }
+      }
+      observe() {}
+      disconnect() {}
+    })
+    return () => {
+      vi.restoreAllMocks()
+      vi.unstubAllGlobals()
+    }
+  })
+
+  it("opens a css-live fence on style.css and runs both files together", async () => {
+    wrap(<LessonContent content={"## A\n\n```css-live\n<h1>Hi</h1>\n=== style.css ===\nh1 { color: teal; }\n```"} />)
+    expect(cssEditor()).toHaveValue("h1 { color: teal; }")
+    fireEvent.change(cssEditor(), { target: { value: "h1 { color: red; }" } })
+    await userEvent.click(screen.getByRole("button", { name: "index.html" }))
+    expect(editor()).toHaveValue("<h1>Hi</h1>")
+    fireEvent.change(editor(), { target: { value: "<h1>Bye</h1>" } })
+    expect(frame().getAttribute("srcdoc")).toContain("teal")
+    await userEvent.click(screen.getByRole("button", { name: "Run" }))
+    expect(frame().getAttribute("srcdoc")).toContain("<style>h1 { color: red; }</style><h1>Bye</h1>")
+
+    await userEvent.click(screen.getByRole("button", { name: "Reset" }))
+    expect(editor()).toHaveValue("<h1>Hi</h1>")
+    await userEvent.click(screen.getByRole("button", { name: "style.css" }))
+    expect(cssEditor()).toHaveValue("h1 { color: teal; }")
+  })
+
+  it("switches between phone and computer width", async () => {
+    wrap(<HtmlPlayground code="<p>a</p>" css="" />)
+    resize(800)
+    expect(frame().style.width).toBe("800px")
+    await userEvent.click(screen.getByRole("button", { name: "Phone width" }))
+    expect(frame().style.width).toBe("375px")
+    expect(screen.getByTestId("playground-width")).toHaveTextContent("375px")
+  })
+
+  it("starts at phone width on a phone, and shrinks the computer view to fit", async () => {
+    wrap(<HtmlPlayground code="<p>a</p>" css="" />)
+    resize(360)
+    expect(frame().style.width).toBe("360px")
+    expect(frame().style.transform).toBe("")
+    await userEvent.click(screen.getByRole("button", { name: "Computer width" }))
+    expect(frame().style.width).toBe("600px")
+    expect(frame().style.transform).toBe("scale(0.6)")
+  })
+
+  it("leaves editors without a style.css as they were", () => {
+    wrap(<HtmlPlayground code="<p>a</p>" />)
+    expect(screen.queryByRole("button", { name: "style.css" })).toBeNull()
+    expect(screen.queryByRole("button", { name: "Phone width" })).toBeNull()
+  })
+})
+
+describe("style.css in the preview", () => {
+  const page = (html: string, css: string) => buildPreviewDocument(html, "light", "", css)
+  const full = (link: string) => `<!DOCTYPE html><html><head>${link}</head><body></body></html>`
+
+  it("needs a correct link in a full page, but not in a short example", () => {
+    expect(page("<p>a</p>", "p{}")).toContain("<style>p{}</style>")
+    expect(page(full('<link rel="stylesheet" href="style.css">'), "p{}")).toContain("<head><style>p{}</style></head>")
+    expect(page(full(""), "p{}")).not.toContain("p{}")
+    expect(page(full('<link rel="stylesheet" href="styles.css">'), "p{}")).not.toContain("p{}")
+    expect(page(full('<link href="style.css">'), "p{}")).not.toContain("p{}")
+    expect(page(full('<!-- <link rel="stylesheet" href="style.css"> -->'), "p{}")).not.toContain("p{}")
+  })
+
+  it("keeps the CSS inside its style tag, exactly as typed", () => {
+    expect(page("", "</style><h1>out</h1>")).not.toContain("</style><h1>out")
+    expect(page("", 'a::after{content:"$& $1"}')).toContain('content:"$& $1"')
+  })
+
+  it("splits a css-live block, with or without a stylesheet", () => {
+    expect(splitLiveFiles("<p>a</p>\n=== style.css ===\np {}\n")).toEqual({ html: "<p>a</p>", css: "p {}" })
+    expect(splitLiveFiles("<p>a</p>")).toEqual({ html: "<p>a</p>", css: "" })
+  })
+})
+
+describe("css tokens", () => {
+  const kinds = (source: string) =>
+    tokenizeCss(source).filter((t) => t.text.trim() && t.kind !== "punct").map((t) => `${t.kind}:${t.text}`)
+
+  it("never changes the text, even when the code is broken", () => {
+    for (const source of [
+      "/* សួស្ដី */\nh1 {\n  color: #1a2b3c;\n}\n",
+      "h1 { color: red\n  background: blue; }",
+      "a:hover, .x > p { width: calc(100% - 1.5rem) }",
+      '@media (min-width: 600px) { .a { content: "}" } }',
+      "} } p { /* never closed",
+      "p { font-family: 'open\n; url(images/a.jpg) } \\ !important",
+    ]) {
+      expect(tokenizeCss(source).map((t) => t.text).join("")).toBe(source)
+      expect(tokenizeCssLines(source).map((l) => l.map((t) => t.text).join("")).join("\n")).toBe(source)
+    }
+  })
+
+  it("labels selectors, properties and values, also inside @media", () => {
+    expect(kinds("a:hover { color: teal; margin: 8px; }")).toEqual(["tag:a", "tag::", "tag:hover", "attr:color", "text:teal", "attr:margin", "entity:8px"])
+    expect(kinds("@media print { h1 { color: red } }")).toEqual(["tag:@media", "tag:print", "tag:h1", "attr:color", "text:red"])
+  })
+
+  it("leaves the property after a forgotten semicolon uncoloured", () => {
+    expect(kinds("p { color: red\n background: blue; }")).toContain("text:background")
   })
 })
 
