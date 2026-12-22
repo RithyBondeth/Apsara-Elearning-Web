@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 370" width="810" height="370" font-family="'Noto Sans Khmer','Khmer Sangam MN','Khmer MN','Khmer UI','Leelawadee UI','Khmer OS',sans-serif">
+<defs><marker id="ax-1d4ed8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="ax-15803d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="ax-b45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ah-mute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ah-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="ah-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect width="810" height="370" fill="#fbfaf5"/>
+<text x="405" y="36" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">ប្រជាធិបតេយ្យ ៣ ទម្រង់</text>
+<rect x="11" y="54" width="256" height="298" rx="12" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.4"/>
+<text x="139" y="84" font-size="18" text-anchor="middle" fill="#1d4ed8" font-weight="700">ប្រធានាធិបតី</text>
+<text x="139" y="338" font-size="14.5" text-anchor="middle" fill="#64748b" font-weight="400">ឧ. សហរដ្ឋអាមេរិក</text>
+<rect x="49" y="272" width="180" height="42" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="139" y="299" font-size="14.5" text-anchor="middle" fill="#1d4ed8" font-weight="700">ប្រជាជនបោះឆ្នោត</text>
+<line x1="77" y1="268" x2="77" y2="232" stroke="#1d4ed8" stroke-width="2.6" marker-end="url(#ax-1d4ed8)"/>
+<line x1="201" y1="268" x2="201" y2="232" stroke="#1d4ed8" stroke-width="2.6" marker-end="url(#ax-1d4ed8)"/>
+<rect x="19" y="188" width="116" height="42" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="77" y="215" font-size="14.5" text-anchor="middle" fill="#1d4ed8" font-weight="700">ប្រធានាធិបតី</text>
+<rect x="151" y="188" width="100" height="42" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="201" y="215" font-size="14.5" text-anchor="middle" fill="#1d4ed8" font-weight="700">សភា</text>
+<rect x="277" y="54" width="256" height="298" rx="12" fill="#ffffff" stroke="#15803d" stroke-width="1.4"/>
+<text x="405" y="84" font-size="18" text-anchor="middle" fill="#15803d" font-weight="700">សភានិយម</text>
+<text x="405" y="338" font-size="14.5" text-anchor="middle" fill="#64748b" font-weight="400">ឧ. ចក្រភពអង់គ្លេស</text>
+<rect x="315" y="272" width="180" height="42" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="405" y="299" font-size="14.5" text-anchor="middle" fill="#15803d" font-weight="700">ប្រជាជនបោះឆ្នោត</text>
+<line x1="405" y1="268" x2="405" y2="232" stroke="#15803d" stroke-width="2.6" marker-end="url(#ax-15803d)"/>
+<line x1="405" y1="186" x2="405" y2="148" stroke="#15803d" stroke-width="2.6" marker-end="url(#ax-15803d)"/>
+<rect x="330" y="188" width="150" height="42" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="405" y="215" font-size="14.5" text-anchor="middle" fill="#15803d" font-weight="700">សភា</text>
+<rect x="330" y="104" width="150" height="42" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="405" y="131" font-size="14.5" text-anchor="middle" fill="#15803d" font-weight="700">នាយករដ្ឋមន្ត្រី</text>
+<rect x="543" y="54" width="256" height="298" rx="12" fill="#ffffff" stroke="#b45309" stroke-width="1.4"/>
+<text x="671" y="84" font-size="18" text-anchor="middle" fill="#b45309" font-weight="700">ចម្រុះ</text>
+<text x="671" y="338" font-size="14.5" text-anchor="middle" fill="#64748b" font-weight="400">ឧ. បារាំង</text>
+<rect x="581" y="272" width="180" height="42" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="671" y="299" font-size="14.5" text-anchor="middle" fill="#b45309" font-weight="700">ប្រជាជនបោះឆ្នោត</text>
+<line x1="609" y1="268" x2="609" y2="148" stroke="#b45309" stroke-width="2.6" marker-end="url(#ax-b45309)"/>
+<line x1="733" y1="268" x2="733" y2="232" stroke="#b45309" stroke-width="2.6" marker-end="url(#ax-b45309)"/>
+<rect x="551" y="104" width="116" height="42" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="609" y="131" font-size="14.5" text-anchor="middle" fill="#b45309" font-weight="700">ប្រធានាធិបតី</text>
+<rect x="683" y="188" width="100" height="42" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="733" y="215" font-size="14.5" text-anchor="middle" fill="#b45309" font-weight="700">សភា</text>
+<line x1="733" y1="186" x2="733" y2="148" stroke="#b45309" stroke-width="2.6" marker-end="url(#ax-b45309)"/>
+<rect x="676" y="104" width="118" height="42" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="735" y="131" font-size="14.5" text-anchor="middle" fill="#b45309" font-weight="700">នាយករដ្ឋមន្ត្រី</text>
+</svg>
