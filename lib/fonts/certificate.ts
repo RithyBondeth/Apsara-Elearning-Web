@@ -1,4 +1,5 @@
-import { Fraunces, Noto_Serif_Khmer } from "next/font/google"
+import localFont from "next/font/local"
+import "./certificate-extra.css"
 
 /**
  * Faces used only by the certificate document.
@@ -12,17 +13,24 @@ import { Fraunces, Noto_Serif_Khmer } from "next/font/google"
  * the learner's name and 9px caption text, and it has enough character to not
  * read as a word-processor template.
  */
-export const certificateDisplay = Fraunces({
-  subsets: ["latin"],
-  weight: ["400", "600", "700"],
+export const certificateDisplay = localFont({
+  src: [
+    { path: "./files/fraunces-latin.woff2", weight: "400", style: "normal" },
+    { path: "./files/fraunces-latin.woff2", weight: "600", style: "normal" },
+    { path: "./files/fraunces-latin.woff2", weight: "700", style: "normal" },
+  ],
+  adjustFontFallback: "Times New Roman",
   variable: "--font-certificate",
   display: "swap",
 })
 
 /** Khmer serif, so both scripts on the document share one voice. */
-export const certificateKhmer = Noto_Serif_Khmer({
-  subsets: ["khmer"],
-  weight: ["400", "600"],
+export const certificateKhmer = localFont({
+  src: [
+    { path: "./files/noto-serif-khmer-khmer.woff2", weight: "400", style: "normal" },
+    { path: "./files/noto-serif-khmer-khmer.woff2", weight: "600", style: "normal" },
+  ],
+  adjustFontFallback: "Times New Roman",
   variable: "--font-certificate-khmer",
   display: "swap",
 })

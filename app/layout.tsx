@@ -1,33 +1,13 @@
-import { JetBrains_Mono, Kantumruy_Pro, Ubuntu } from "next/font/google"
 import type { Metadata } from "next"
 import { cookies } from "next/headers"
 import "./globals.css"
 import { ThemeProvider } from "@/components/utils/themes/theme-provider"
 import { LanguageProviderClient } from "@/components/utils/languages/language-provider-client"
+import { jetbrainsMono, kantumruyPro, ubuntu } from "@/lib/fonts/app"
 import { cn } from "@/lib/utils"
 import { Toaster } from "@/components/ui/sonner"
 import { TooltipProvider } from "@/components/ui/tooltip"
 import { siteUrl } from "@/lib/site-url"
-
-const ubuntu = Ubuntu({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "700"],
-  variable: "--font-ubuntu",
-  display: "swap",
-})
-
-const kantumruyPro = Kantumruy_Pro({
-  subsets: ["khmer"],
-  weight: ["300", "400"],
-  variable: "--font-khmer",
-  display: "swap",
-})
-
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ["latin"],
-  variable: "--font-mono",
-  display: "swap",
-})
 
 export const metadata: Metadata = {
   /* Resolves relative metadata URLs (Open Graph, canonical) to the real site. */

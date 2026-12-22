@@ -1,13 +1,7 @@
 import Image from "next/image"
 import Link from "next/link"
-import { Ubuntu } from "next/font/google"
+import { ubuntu } from "@/lib/fonts/app"
 import { cn } from "@/lib/utils"
-
-const ubuntu = Ubuntu({
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  display: "swap",
-})
 
 interface BrandLogoProps {
   className?: string
