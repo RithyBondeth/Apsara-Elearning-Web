@@ -1,7 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server"
-import { getAccessToken } from "@/lib/auth/session"
-import { refreshSession } from "@/lib/auth/refresh"
-import { isAccessTokenLive } from "@/lib/auth/token-expiry"
+import { sendWithSession } from "@/lib/auth/send-with-session"
 import { proxyIdentityHeaders } from "@/lib/api/proxy-headers"
 
 /**
@@ -12,10 +10,8 @@ import { proxyIdentityHeaders } from "@/lib/api/proxy-headers"
  * so the server can read the cookie and set the Authorization header.
  *
  * A 401 on a missing or expired token triggers one silent refresh-and-retry
- * (see isAccessTokenLive for why a live token's 401 does not). Doing it
- * server-side keeps the whole rotation invisible to the client: no
- * interceptor, no retry bookkeeping, and no window where two tabs race to
- * refresh the same token.
+ * (see `send-with-session.ts`). Doing it server-side keeps the whole rotation
+ * invisible to the client: no interceptor and no retry bookkeeping.
  */
 const GATEWAY_URL = process.env.API_URL ?? process.env.NEXT_PUBLIC_API_URL
 
@@ -54,28 +50,9 @@ async function proxy(request: NextRequest, segments: string[]) {
       cache: "no-store",
     })
 
-  let token = await getAccessToken()
   let res: Response
-
   try {
-    res = await send(token)
-
-    /* A 401 on a still-live token is the endpoint's own answer (e.g. a
-       wrong password) — pass it through instead of refreshing and asking
-       again. Only a missing or expired token warrants a refresh. */
-    if (res.status === 401 && !isAccessTokenLive(token)) {
-      /* Do not delete cookies here: another concurrent request may already
-         have rotated the same single-use refresh token successfully. */
-      token = await refreshSession({ clearOnFailure: false })
-      /* No refresh token, or the gateway rejected it — the session is over. */
-      if (!token) {
-        return NextResponse.json(
-          { message: "Session expired" },
-          { status: 401 }
-        )
-      }
-      res = await send(token)
-    }
+    res = await sendWithSession(send)
   } catch {
     return NextResponse.json(
       { message: "Cannot reach the server. Please try again." },

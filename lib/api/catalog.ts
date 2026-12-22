@@ -1,4 +1,4 @@
-import { apiGet } from "./client"
+import { ApiError, apiGet } from "./client"
 import type {
   IApiCourse,
   IApiSubject,
@@ -30,6 +30,12 @@ export const searchCourses = (q: string, limit = 8) =>
   )
 export const getCourseBySlug = (slug: string) =>
   apiGet<IApiCourse>(`/course/slug/${slug}`)
+/** Null only when the course doesn't exist; any other failure still throws. */
+export const findCourseBySlug = (slug: string) =>
+  getCourseBySlug(slug).catch((err: unknown) => {
+    if (err instanceof ApiError && err.status === 404) return null
+    throw err
+  })
 export const getCourseById = (id: string) => apiGet<IApiCourse>(`/course/${id}`)
 
 

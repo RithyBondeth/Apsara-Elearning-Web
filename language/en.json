@@ -267,6 +267,8 @@
     "browse": "Browse"
   },
   "courseDetail": {
+    "loadError": "Couldn't load this course. Check your connection and try again.",
+    "retry": "Retry",
     "back": "All courses",
     "aboutTitle": "About this course",
     "outcomesTitle": "What you'll learn",

@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server"
 import { callGateway } from "@/lib/auth/gateway"
+import { retireSession } from "@/lib/auth/renew-session"
 import { clearSessionCookies, getRefreshToken } from "@/lib/auth/session"
 
 /**
@@ -11,7 +12,9 @@ export async function POST() {
   const refreshToken = await getRefreshToken()
 
   if (refreshToken) {
-    await callGateway("/auth/logout", { body: { refreshToken } })
+    await callGateway("/auth/logout", {
+      body: { refreshToken: await retireSession(refreshToken) },
+    })
   }
 
   await clearSessionCookies()
