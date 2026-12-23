@@ -8,7 +8,7 @@ import { guardLoops } from "./js-tokens"
  * - JS_SANDBOX has allow-scripts but NOT allow-same-origin. The frame then has
  *   an origin of its own, and cannot reach this page, the sign-in, cookies or
  *   storage. The two together would undo the sandbox.
- * - `policy` lets it load only our sample pictures, and call no server at all.
+ * - `previewPolicy` lets it load only our sample pictures, and call no server at all.
  *   (On localhost Chrome refuses those pictures to a frame without our origin;
  *   on the live site they load.)
  *
@@ -22,8 +22,10 @@ import { guardLoops } from "./js-tokens"
  */
 export const JS_SANDBOX = "allow-scripts allow-forms"
 
-const policy = (folder: string) =>
-  `default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src ${folder} data:; media-src ${folder}; font-src ${folder} data:; form-action ${folder}`
+export function previewPolicy(origin: string): string {
+  const folder = `${origin}${PREVIEW_FOLDER}`
+  return `default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src ${folder} data:; media-src ${folder}; font-src ${folder} data:; form-action ${folder}`
+}
 
 export type TConsoleLevel = "log" | "warn" | "error"
 export type TConsoleKind = "text" | "string" | "number" | "other"
@@ -92,7 +94,7 @@ const RUNTIME = String.raw`
   var describe = function (value, depth, seen) {
     if (typeof value === "string") return quote(value)
     if (typeof value === "bigint") return value + "n"
-    if (typeof value === "function") return (/^class\b/.test(Function.prototype.toString.call(value)) ? "class " : "ƒ ") + (value.name || "") + (/^class\b/.test(Function.prototype.toString.call(value)) ? "" : "()")
+    if (typeof value === "function") return (/^class\b/.test(Function.prototype.toString.call(value)) ? "class " : "ƒ ") + (value.name || "").replace(/^bound .*/, "") + (/^class\b/.test(Function.prototype.toString.call(value)) ? "" : "()")
     if (typeof value === "symbol" || value === null || typeof value !== "object") return Object.is(value, -0) ? "-0" : String(value)
     if (value instanceof Error) return value.name + ": " + value.message
     if (value instanceof Date) return String(value)
@@ -103,6 +105,8 @@ const RUNTIME = String.raw`
     if (value instanceof Promise) return "Promise"
     if (seen.indexOf(value) >= 0) return "[Circular]"
     var isList = Array.isArray(value) || value instanceof NodeList || value instanceof HTMLCollection
+    // A React element, such as the children of a component.
+    if (value.$$typeof && "props" in value) return "<" + (typeof value.type === "function" ? value.type.name : typeof value.type === "string" ? value.type : "") + ">"
     if (depth > 3) return isList ? "[…]" : "{…}"
     var inside = seen.concat([value])
     var each = function (item) { return describe(item, depth + 1, inside) }
@@ -153,26 +157,33 @@ const RUNTIME = String.raw`
     if (error && error === loopError) { message = texts.loop; place = loopPlace }
     add({ level: "error", parts: [{ kind: "text", text: message }], place: place }, true)
   }
+  // Where an error of a script that is not running now began, from its own list of calls.
+  var placeOf = function (error) {
+    var found = error instanceof Error && /(script\.js|index\.html|App\.jsx)\?(\d+):(\d+)/.exec(error.stack || "")
+    var script = found && scripts[found[2]]
+    return script ? script.file + ":" + (Number(found[3]) + script.start) : undefined
+  }
   window.addEventListener("error", function (event) {
     if (event.target !== window) {
       var file = event.target.getAttribute && (event.target.getAttribute("src") || event.target.getAttribute("href"))
       if (file) fail(null, "Failed to load: " + file)
       return
     }
-    var script = scripts.filter(function (one, i) { return (event.filename || "").endsWith(one.file + "?" + i) })[0] || running
+    var script = scripts.filter(function (one, i) { return (event.filename || "").endsWith(one.file + "?" + i) })[0]
+    // React calls the student's code, and it reports the errors itself.
+    if (!script && placeOf(event.error)) return fail(event.error, event.message, placeOf(event.error))
+    script = script || running
     // Chrome names the call in __run that started a script it could not read.
     var message = event.message.replace("Failed to execute 'appendChild' on 'Node': ", "")
     fail(event.error, message, script && event.lineno ? script.file + ":" + (event.lineno + script.start) : undefined)
   }, true)
   window.addEventListener("unhandledrejection", function (event) {
     var reason = event.reason
-    // This event has no line number, but the error's own list of calls does.
-    var found = reason instanceof Error && /(script\.js|index\.html)\?(\d+):(\d+)/.exec(reason.stack || "")
-    var script = found && scripts[found[2]]
     fail(
       reason,
       "Uncaught (in promise) " + (reason instanceof Error ? reason.name + ": " + reason.message : part(reason).text),
-      script ? script.file + ":" + (Number(found[3]) + script.start) : undefined
+      // This event has no line number.
+      placeOf(reason)
     )
   })
 
@@ -227,6 +238,8 @@ const RUNTIME = String.raw`
     else run()
   }
 
+  // For the React preview, which takes this away again before the student's code runs.
+  window.__tools = { send: send, fail: fail, placeOf: placeOf, describe: function (value) { return describe(value, 0, []) } }
   send({ type: "start" })
   var tell = function () {
     var root = document.documentElement
@@ -260,7 +273,7 @@ export function splitJsFiles(source: string): { html?: string; css?: string; dat
   }
 }
 
-interface IScript {
+export interface IScript {
   file: string
   /** Lines above it in its file. */
   start: number
@@ -268,7 +281,7 @@ interface IScript {
 }
 
 /** Text that is safe inside a <script> of ours. */
-const toScriptJson = (value: unknown) => JSON.stringify(value).replace(/</g, "\\u003c")
+export const toScriptJson = (value: unknown) => JSON.stringify(value).replace(/</g, "\\u003c")
 
 /**
  * Puts script.js into the page, with the same rule as style.css: a full page
@@ -278,8 +291,7 @@ const toScriptJson = (value: unknown) => JSON.stringify(value).replace(/</g, "\\
 function attachScripts(html: string, js: string): { page: string; scripts: IScript[] } {
   const scripts: IScript[] = []
   const add = (file: string, code: string, start: number, isDeferred: boolean) => {
-    const guarded = guardLoops(code, (line) => `__loop(${JSON.stringify(`${file}:${line + start}`)})`)
-    scripts.push({ file, start, code: guarded })
+    scripts.push({ file, start, code })
     return `<script>__run(${scripts.length - 1},${isDeferred})</script>`
   }
 
@@ -296,6 +308,16 @@ function attachScripts(html: string, js: string): { page: string; scripts: IScri
   return { page: /<head[\s>]/i.test(html) ? page : page + add("script.js", js, 0, false), scripts }
 }
 
+/** The script that runs first in the frame. */
+export function buildRuntime(scripts: IScript[], texts: IPreviewTexts, saved: TSavedItems, data?: IDataFile): string {
+  const guarded = scripts.map((script) => ({
+    ...script,
+    code: guardLoops(script.code, (line) => `__loop(${JSON.stringify(`${script.file}:${line + script.start}`)})`),
+  }))
+  const values = [guarded, { loop: texts.loop, tooMany: texts.tooMany, fetchBlocked: texts.fetchBlocked }, MAX_ENTRIES, MAX_LOOP_MS, saved, MAX_SAVED, data ?? null, FETCH_MS]
+  return `<script>${RUNTIME}(${values.map(toScriptJson).join(",")})</script>`
+}
+
 export function buildJsPreviewDocument(
   files: { html: string; css?: string; js: string; data?: IDataFile },
   theme: "light" | "dark",
@@ -304,10 +326,9 @@ export function buildJsPreviewDocument(
   saved: TSavedItems = {}
 ): string {
   const { page, scripts } = attachScripts(files.html, files.js)
-  const values = [scripts, texts, MAX_ENTRIES, MAX_LOOP_MS, saved, MAX_SAVED, files.data ?? null, FETCH_MS]
-  const runtime = `<script>${RUNTIME}(${values.map(toScriptJson).join(",")})</script>`
+  const runtime = `${buildRuntime(scripts, texts, saved, files.data)}<script>delete window.__tools</script>`
   return buildPreviewDocument(page, theme, origin, files.css, {
-    policy: policy(`${origin}${PREVIEW_FOLDER}`),
+    policy: previewPolicy(origin),
     start: runtime,
   })
 }

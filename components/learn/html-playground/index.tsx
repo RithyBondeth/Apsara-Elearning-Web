@@ -3,7 +3,7 @@
 import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent } from "react"
 import { useTranslations } from "next-intl"
 import { useTheme } from "next-themes"
-import { Check, Copy, Monitor, Moon, Play, RotateCcw, Smartphone, Sun } from "lucide-react"
+import { Check, Copy, Monitor, Moon, Play, RotateCcw, Smartphone, Sun, Tablet } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { useHydrated } from "@/hooks/utils/use-hydrated"
 import { usePlaygroundStore, type TPlaygroundTheme } from "@/stores/playground/playground-store"
@@ -11,7 +11,13 @@ import { PlaygroundConsole } from "./console"
 import { tokenizeCssLines } from "./css-tokens"
 import { buildPreviewDocument, readPageTitle, readPreviewAddress, tokenizeHtmlLines, type TTokenKind } from "./html-tokens"
 import { buildJsPreviewDocument, JS_SANDBOX, MAX_ENTRIES, readPreviewMessage, type IConsoleEntry, type IDataFile, type TSavedItems } from "./js-preview"
-import { tokenizeJsLines } from "./js-tokens"
+import { tokenizeJsLines, tokenizeJsxLines } from "./js-tokens"
+import { ComponentMap } from "./component-map"
+import { findHint } from "./react-hints"
+import { buildReactPreviewDocument, readMap, type IMapNode } from "./react-preview"
+import { TailwindClasses } from "./tailwind-classes"
+import { useReactApp } from "./use-react-app"
+import { useTailwind } from "./use-tailwind"
 
 /**
  * An HTML practice editor: the student edits the lesson's code and presses Run
@@ -23,6 +29,14 @@ import { tokenizeJsLines } from "./js-tokens"
  * A ```js-live fence passes `js`: it adds script.js and a console. When it has
  * no page (`code` is undefined), only the script and the console are shown.
  * `data` is a JSON file that its script can fetch.
+ *
+ * A ```tailwind-live fence sets `tailwind`: the page's classes become CSS, and a
+ * panel shows what each class stands for. It opens at phone width, as Tailwind
+ * styles start from the phone, and a computer page is shown scaled down.
+ *
+ * A ```react-live fence sets `react`, and `js` is its App.jsx. Below the result
+ * it shows a map of the components on the page. When its style.css imports
+ * "tailwindcss", as in a real project, it can use Tailwind's classes.
  *
  * The preview is a sandboxed iframe whose forms can only reach our sample pages, so
  * whatever is typed or pasted stays harmless. It runs scripts only for `js`, and
@@ -72,9 +86,12 @@ const PHONE_WIDTH = 375
    of the lesson column, or computers would open on the phone view. Lessons
    should therefore switch layout at 600px or less. */
 const COMPUTER_MIN_WIDTH = 600
+/* Tailwind's own sizes: `md:` starts at the tablet and `lg:` at the computer. */
+const TABLET_WIDTH = 768
+const TAILWIND_COMPUTER_WIDTH = 1024
 
 type TFile = "html" | "css" | "data" | "js"
-type TView = "phone" | "computer"
+type TView = "phone" | "tablet" | "computer"
 
 const FILE_NAMES = { html: "index.html", css: "style.css", js: "script.js" }
 const EDITOR_LABELS = { html: "playgroundEditor", css: "playgroundCssEditor", data: "playgroundDataEditor", js: "playgroundJsEditor" } as const
@@ -98,8 +115,8 @@ function fitPreview(frame: HTMLIFrameElement, stage: HTMLElement | null, scale: 
 }
 
 /** The preview's width for a view, and how far to shrink it to fit the space. */
-function sizePreview(view: TView, space: number) {
-  const width = view === "phone" ? Math.min(PHONE_WIDTH, space) : Math.max(COMPUTER_MIN_WIDTH, space)
+function sizePreview(view: TView, space: number, computerWidth: number) {
+  const width = view === "phone" ? Math.min(PHONE_WIDTH, space) : view === "tablet" ? TABLET_WIDTH : Math.max(computerWidth, space)
   return { width, scale: Math.min(1, space / width) }
 }
 
@@ -113,9 +130,11 @@ interface IHtmlPlaygroundProps {
   css?: string
   js?: string
   data?: IDataFile
+  tailwind?: boolean
+  react?: boolean
 }
 
-export function HtmlPlayground({ code: initialCode, css: initialCss, js: initialJs, data: initialData }: IHtmlPlaygroundProps) {
+export function HtmlPlayground({ code: initialCode, css: initialCss, js: initialJs, data: initialData, tailwind: isTailwindPage = false, react = false }: IHtmlPlaygroundProps) {
   const t = useTranslations("learn")
   const hintId = useId()
   const hydrated = useHydrated()
@@ -125,12 +144,15 @@ export function HtmlPlayground({ code: initialCode, css: initialCss, js: initial
 
   const hasCss = initialCss !== undefined
   const hasJs = initialJs !== undefined
-  const hasPage = initialCode !== undefined
+  const hasHtml = initialCode !== undefined
+  const hasPage = hasHtml || react
+  const tailwind = isTailwindPage || (react && /@import\s+["']tailwindcss["']/.test(initialCss ?? ""))
+  const hasWidths = hasCss || tailwind
   const dataName = initialData?.name
   const starter: Record<TFile, string> = { html: (initialCode ?? "").replace(/\n$/, ""), css: initialCss ?? "", data: initialData?.text ?? "", js: initialJs ?? "" }
-  const fileNames = (["html", "css", "data", "js"] as const).filter((name) => ({ html: hasPage, css: hasCss, data: dataName, js: hasJs })[name])
+  const fileNames = (["html", "css", "data", "js"] as const).filter((name) => ({ html: hasHtml, css: hasCss, data: dataName, js: hasJs })[name])
   const [files, setFiles] = useState(starter)
-  const [file, setFile] = useState<TFile>(fileNames[fileNames.length - 1] ?? "html")
+  const [file, setFile] = useState<TFile>(isTailwindPage ? "html" : fileNames[fileNames.length - 1] ?? "html")
   const code = files[file]
   const setCode = (next: string) => setFiles((f) => ({ ...f, [file]: next }))
   // `run` counts up so running unchanged code still reloads the page.
@@ -140,26 +162,28 @@ export function HtmlPlayground({ code: initialCode, css: initialCss, js: initial
   const [address, setAddress] = useState<string | null>(null)
   const [copied, setCopied] = useState(false)
   const releaseTab = useRef(false)
+  const [mapNodes, setMapNodes] = useState<IMapNode[]>([])
   const [entries, setEntries] = useState<IConsoleEntry[]>([])
   const toldHeight = useRef<number | undefined>(undefined)
 
+  const sectionRef = useRef<HTMLElement>(null)
   const stageRef = useRef<HTMLDivElement>(null)
   const frameRef = useRef<HTMLIFrameElement>(null)
   // 0 until measured; the frame then simply fills its space.
   const [space, setSpace] = useState(0)
   const [chosenView, setChosenView] = useState<TView | null>(null)
-  const view: TView = chosenView ?? (space > 0 && space < COMPUTER_MIN_WIDTH ? "phone" : "computer")
-  const size = hasCss && space > 0 ? sizePreview(view, space) : null
+  const view: TView = chosenView ?? (tailwind || (space > 0 && space < COMPUTER_MIN_WIDTH) ? "phone" : "computer")
+  const size = hasWidths && space > 0 ? sizePreview(view, space, tailwind ? TAILWIND_COMPUTER_WIDTH : COMPUTER_MIN_WIDTH) : null
   const width = size?.width
   const scale = size?.scale ?? 1
 
   useEffect(() => {
     const stage = stageRef.current
-    if (!hasCss || !stage) return
+    if (!hasWidths || !stage) return
     const observer = new ResizeObserver(() => setSpace(stage.clientWidth))
     observer.observe(stage)
     return () => observer.disconnect()
-  }, [hasCss])
+  }, [hasWidths])
 
   // A new width wraps the page differently, which changes its height.
   useEffect(() => {
@@ -174,8 +198,13 @@ export function HtmlPlayground({ code: initialCode, css: initialCss, js: initial
       const frame = frameRef.current
       // Every editor on the page hears every frame; the source tells them apart.
       if (!frame || event.source !== frame.contentWindow) return
+      const nodes = readMap(event.data)
+      if (nodes) return setMapNodes(nodes)
       const message = readPreviewMessage(event.data)
-      if (message?.type === "start") setEntries([])
+      if (message?.type === "start") {
+        setEntries([])
+        setMapNodes([])
+      }
       // The preview stops itself after MAX_ENTRIES, plus a note and any errors.
       if (message?.type === "console") setEntries((all) => [...all, ...message.entries].slice(0, MAX_ENTRIES + 50))
       if (message?.type === "storage") setSaved(message.items)
@@ -193,23 +222,42 @@ export function HtmlPlayground({ code: initialCode, css: initialCss, js: initial
   const isDark = theme === "dark"
   const colors = TOKEN_COLORS[theme]
 
-  const lines = useMemo(() => TOKENIZERS[file](code), [file, code])
+  const lines = useMemo(() => (react && file === "js" ? tokenizeJsxLines : TOKENIZERS[file])(code), [react, file, code])
   const origin = hydrated ? window.location.origin : ""
+  const tailwindPage = useTailwind(isTailwindPage && hydrated, preview.files.html, preview.files.css, theme, preview.run)
+  const app = useReactApp(sectionRef, { enabled: react && hydrated, source: preview, usesTailwind: tailwind, theme })
+  // A change of theme alone keeps the run, and can be shown at once.
+  const ran = !app || app.source.run === preview.run ? preview : app.source
   const previewDocument = useMemo(
     () => {
+      const texts = { loop: t("playgroundLoopStopped"), tooMany: t("playgroundTooManyLogs"), fetchBlocked: t("playgroundFetchBlocked") }
+      const data = dataName ? { name: dataName, text: ran.files.data } : undefined
+      if (react) {
+        // Nothing runs while the code has a mistake, as in a real project.
+        if (!app?.react || !app.code) return ""
+        return buildReactPreviewDocument(
+          { code: app.code, react: app.react, css: app.tailwind?.css ?? ran.files.css, data },
+          theme,
+          origin,
+          { ...texts, noApp: t("playgroundReactNoApp") },
+          ran.saved,
+          tailwind
+        )
+      }
+      if (tailwind) return tailwindPage ? buildPreviewDocument(tailwindPage.html, theme, origin, tailwindPage.result?.css ?? "", { hasOwnFont: true }) : ""
       const css = hasCss ? preview.files.css : undefined
       if (!hasJs) return buildPreviewDocument(preview.files.html, theme, origin, css)
       // Before hydration nobody would hear what the script logs.
       if (!hydrated) return ""
       return buildJsPreviewDocument(
-        { ...preview.files, css, data: dataName ? { name: dataName, text: preview.files.data } : undefined },
+        { ...preview.files, css, data },
         theme,
         origin,
-        { loop: t("playgroundLoopStopped"), tooMany: t("playgroundTooManyLogs"), fetchBlocked: t("playgroundFetchBlocked") },
+        texts,
         preview.saved
       )
     },
-    [preview.files, preview.saved, theme, origin, hasCss, hasJs, dataName, hydrated, t]
+    [preview.files, preview.saved, ran, theme, origin, react, app, tailwind, tailwindPage, hasCss, hasJs, dataName, hydrated, t]
   )
 
   const show = (next: Record<TFile, string>, nextSaved = saved) => {
@@ -264,17 +312,29 @@ export function HtmlPlayground({ code: initialCode, css: initialCss, js: initial
   )
   const bar = isDark ? "border-slate-700 bg-slate-900" : "border-slate-200 bg-slate-100"
   const changed = Object.keys(saved).length > 0 || [files, preview.files].some((f) => fileNames.some((name) => f[name] !== starter[name]))
-  const pageTitle = address ?? readPageTitle(preview.files.html) ?? (hasCss || hasJs ? null : t("playgroundNoTitle"))
+  const pageTitle = address ?? readPageTitle(preview.files.html) ?? (hasWidths || hasJs ? null : t("playgroundNoTitle"))
   const choice = (pressed: boolean) =>
     cn(
       toolButton,
       pressed && (isDark ? "bg-slate-700 text-white hover:bg-slate-700" : "bg-white text-slate-900 shadow-sm hover:bg-white")
     )
+  // The preview is empty then, so what it said before is out of date.
+  const problem: IConsoleEntry | null =
+    app?.react === null
+      ? { level: "error", parts: [{ kind: "text", text: t("playgroundReactOffline") }] }
+      : app?.problem
+        ? { level: "error", parts: [{ kind: "text", text: t(`playgroundJsx_${app.problem.kind}`, { name: app.problem.name ?? "" }) }], place: `App.jsx:${app.problem.line}` }
+        : null
+  const explain = (message: string) => {
+    const hint = findHint(message)
+    return hint && t(hint.key, hint.values)
+  }
   const themeLabel = isDark ? t("playgroundLight") : t("playgroundDark")
 
   return (
     <section
-      aria-label={t(hasJs ? "playgroundJsTitle" : "playgroundTitle")}
+      ref={sectionRef}
+      aria-label={t(react ? "playgroundReactTitle" : hasJs ? "playgroundJsTitle" : tailwind ? "playgroundTwTitle" : "playgroundTitle")}
       data-playground-theme={theme}
       className={cn("my-5 overflow-hidden rounded-2xl border shadow-sm", isDark ? "border-slate-700" : "border-slate-300")}
     >
@@ -284,13 +344,13 @@ export function HtmlPlayground({ code: initialCode, css: initialCss, js: initial
           <div role="group" aria-label={t("playgroundFiles")} className="flex w-full flex-wrap gap-1 sm:mr-auto sm:w-auto">
             {fileNames.map((name) => (
               <button key={name} type="button" aria-pressed={file === name} onClick={() => setFile(name)} className={cn(choice(file === name), "font-mono")}>
-                {name === "data" ? dataName : FILE_NAMES[name]}
+                {name === "data" ? dataName : react && name === "js" ? "App.jsx" : FILE_NAMES[name]}
               </button>
             ))}
           </div>
         ) : (
           <span className={cn("mr-auto hidden pl-2 font-mono text-xs font-semibold sm:inline", isDark ? "text-slate-300" : "text-slate-600")}>
-            {hasJs ? FILE_NAMES.js : "HTML"}
+            {react ? "App.jsx" : hasJs ? FILE_NAMES.js : "HTML"}
           </span>
         )}
         <button
@@ -354,7 +414,7 @@ export function HtmlPlayground({ code: initialCode, css: initialCss, js: initial
             onChange={(e) => setCode(e.target.value)}
             onKeyDown={onKeyDown}
             onBlur={() => { releaseTab.current = false }}
-            aria-label={t(EDITOR_LABELS[file])}
+            aria-label={t(react && file === "js" ? "playgroundJsxEditor" : EDITOR_LABELS[file])}
             aria-describedby={hintId}
             spellCheck={false}
             autoCapitalize="off"
@@ -383,20 +443,20 @@ export function HtmlPlayground({ code: initialCode, css: initialCss, js: initial
             {pageTitle}
           </span>
         )}
-        {hasCss && (
+        {hasWidths && (
           <div role="group" aria-label={t("playgroundWidth")} className="ml-auto flex shrink-0 items-center gap-1">
             {width && <span data-testid="playground-width" className={cn("mr-1 font-mono", isDark ? "text-slate-300" : "text-slate-600")}>{width}px</span>}
-            {([["phone", Smartphone, "playgroundPhone"], ["computer", Monitor, "playgroundComputer"]] as const).map(([name, Icon, label]) => (
+            {([["phone", Smartphone, "playgroundPhone"], ...(tailwind ? ([["tablet", Tablet, "playgroundTablet"]] as const) : []), ["computer", Monitor, "playgroundComputer"]] as const).map(([name, Icon, label]) => (
               <button key={name} type="button" aria-pressed={view === name} aria-label={t(label)} title={t(label)} onClick={() => setChosenView(name)} className={choice(view === name)}>
-                <Icon className="size-4" />
+                <Icon className={cn("size-4", name === "tablet" && "size-5 -rotate-90")} />
               </button>
             ))}
           </div>
         )}
       </div>
-      <div ref={stageRef} aria-hidden={!hasPage} className={cn("overflow-hidden", !hasPage && "h-0", hasCss && (isDark ? "bg-slate-800" : "bg-slate-200"))}>
+      <div ref={stageRef} aria-hidden={!hasPage} className={cn("overflow-hidden", !hasPage && "h-0", hasWidths && (isDark ? "bg-slate-800" : "bg-slate-200"))}>
         <iframe
-          key={preview.run}
+          key={ran.run}
           ref={frameRef}
           title={t("playgroundResult")}
           tabIndex={hasPage ? undefined : -1}
@@ -411,7 +471,10 @@ export function HtmlPlayground({ code: initialCode, css: initialCss, js: initial
           className={cn("mx-auto block h-56 w-full origin-top-left border-0", isDark ? "bg-[#121212]" : "bg-white")}
         />
       </div>
-      {hasJs && <PlaygroundConsole entries={entries} isDark={isDark} isLive={preview.run > 0} className={bar} />}
+      {react && !problem && mapNodes.length > 0 && <ComponentMap nodes={mapNodes} isDark={isDark} className={bar} />}
+      {app?.tailwind?.problem && <TailwindClasses result={{ ...app.tailwind, classes: [] }} isDark={isDark} colors={colors} className={bar} />}
+      {tailwind && tailwindPage && <TailwindClasses result={tailwindPage.result} isDark={isDark} colors={colors} className={bar} />}
+      {hasJs && <PlaygroundConsole entries={problem ? [problem] : entries} isDark={isDark} isLive={preview.run > 0} className={bar} explain={react ? explain : undefined} />}
     </section>
   )
 }
