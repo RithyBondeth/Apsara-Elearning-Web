@@ -7,8 +7,11 @@ import remarkMath from "remark-math"
 import rehypeKatex from "rehype-katex"
 import { AlertTriangle, BookMarked, FunctionSquare, Lightbulb, ListChecks } from "lucide-react"
 import { GraphPlot } from "@/components/learn/graph-plot"
+import { GitPlayground } from "@/components/learn/git-playground"
+import { readGitLesson } from "@/components/learn/git-playground/git-lesson"
 import { HtmlPlayground } from "@/components/learn/html-playground"
 import { splitLiveFiles } from "@/components/learn/html-playground/html-tokens"
+import { splitJsFiles } from "@/components/learn/html-playground/js-preview"
 import "katex/dist/katex.min.css"
 
 /**
@@ -126,8 +129,9 @@ function splitSections(md: string): Section[] {
 
 /**
  * Pulls the raw text and language class out of a `<pre>`'s child `<code>` hast
- * node, so a ```graph fence can be routed to <GraphPlot>, and ```html-live or
- * ```css-live to the practice editor, instead of a code box.
+ * node, so a ```graph fence can be routed to <GraphPlot>, and ```html-live,
+ * ```css-live or ```js-live to the practice editor, and ```git-live to the Git
+ * simulator, instead of a code box.
  */
 function readCodeBlock(node: unknown): { lang: string | null; value: string } {
   const el = node as
@@ -155,6 +159,12 @@ const MARKDOWN_COMPONENTS: Components = {
       const { html, css } = splitLiveFiles(value)
       return <HtmlPlayground key={value} code={html} css={css} />
     }
+    if (lang === "js-live") {
+      const { html, css, data, js } = splitJsFiles(value)
+      return <HtmlPlayground key={value} code={html} css={css} data={data} js={js} />
+    }
+    const gitLesson = lang === "git-live" ? readGitLesson(value) : null
+    if (gitLesson) return <GitPlayground key={value} lesson={gitLesson} />
     return <pre>{children}</pre>
   },
   img: ({ src, alt }) => (

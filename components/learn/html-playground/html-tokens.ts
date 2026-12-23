@@ -105,12 +105,16 @@ const PREVIEW_FONT_FACES =
 const PREVIEW_FONTS =
   '"Times New Roman","Khmer Preview","Khmer Sangam MN","Khmer UI","Leelawadee UI","Noto Sans Khmer",serif'
 
+/** The colour scheme and fonts of a preview. `:where()` has no specificity, so any CSS in the page wins. */
+export const previewStyle = (theme: "light" | "dark") =>
+  `<style>${PREVIEW_FONT_FACES}:where(html){color-scheme:${theme};font-family:${PREVIEW_FONTS}}</style>`
+
 /**
  * Where the student's page pretends to live. It holds sample pages, pictures
  * and media, so `href="about.html"` and `src="images/school.jpg"` work in the
  * preview exactly as they would in the student's own website folder.
  */
-const PREVIEW_FOLDER = "/content/html-course/"
+export const PREVIEW_FOLDER = "/content/html-course/"
 
 /**
  * What an address bar would show once a link or form has moved the preview to
@@ -130,9 +134,8 @@ export function readPreviewAddress(url: string | undefined): string | null {
 
 /**
  * The document for the preview frame: the student's page plus a colour scheme
- * and fonts, so an unstyled page follows the editor's light/dark switch.
- * `:where()` has no specificity, so any CSS in the page wins. The style goes
- * after the doctype, which has to stay first.
+ * and fonts, so an unstyled page follows the editor's light/dark switch. The
+ * style goes after the doctype, which has to stay first.
  *
  * A <base> would send `#section` links to the folder instead of down the page,
  * so those are pointed back at the preview document itself. The <base> needs
@@ -143,10 +146,17 @@ export function readPreviewAddress(url: string | undefined): string | null {
  * their sign-in. It comes first, and a page can only ever tighten it.
  *
  * `css` is the style.css of an editor that has one; see attachStylesheet.
+ * An editor with a script.js adds a stricter policy, and a script that runs first.
  */
-export function buildPreviewDocument(source: string, theme: "light" | "dark", origin: string, css?: string): string {
+export function buildPreviewDocument(
+  source: string,
+  theme: "light" | "dark",
+  origin: string,
+  css?: string,
+  { policy, start = "" }: { policy?: string; start?: string } = {}
+): string {
   const folder = `${origin}${PREVIEW_FOLDER}`
-  const base = `<meta http-equiv="Content-Security-Policy" content="form-action ${folder}"><base href="${folder}"><style>${PREVIEW_FONT_FACES}:where(html){color-scheme:${theme};font-family:${PREVIEW_FONTS}}</style>`
+  const base = `<meta http-equiv="Content-Security-Policy" content="${policy ?? `form-action ${folder}`}"><base href="${folder}">${previewStyle(theme)}${start}`
   const doctype = source.match(/^\s*<!doctype[^>]*>/i)?.[0] ?? ""
   const page = source.slice(doctype.length).replace(/(<a\b[^>]*?\shref\s*=\s*["']?)#/gi, "$1about:srcdoc#")
   return doctype + base + (css === undefined ? page : attachStylesheet(page, css))

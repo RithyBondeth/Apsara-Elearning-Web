@@ -6,6 +6,8 @@ import { beforeEach, describe, expect, it, vi } from "vitest"
 import { HtmlPlayground } from "@/components/learn/html-playground"
 import { tokenizeCss, tokenizeCssLines } from "@/components/learn/html-playground/css-tokens"
 import { buildPreviewDocument, readPageTitle, readPreviewAddress, splitLiveFiles, tokenizeHtml, tokenizeHtmlLines } from "@/components/learn/html-playground/html-tokens"
+import { buildJsPreviewDocument, readPreviewMessage, splitJsFiles } from "@/components/learn/html-playground/js-preview"
+import { guardLoops, tokenizeJs, tokenizeJsLines } from "@/components/learn/html-playground/js-tokens"
 import { LessonContent } from "@/components/learn/lesson-content"
 import messages from "@/language/en.json"
 import { usePlaygroundStore } from "@/stores/playground/playground-store"
@@ -196,6 +198,181 @@ describe("style.css in the preview", () => {
   it("splits a css-live block, with or without a stylesheet", () => {
     expect(splitLiveFiles("<p>a</p>\n=== style.css ===\np {}\n")).toEqual({ html: "<p>a</p>", css: "p {}" })
     expect(splitLiveFiles("<p>a</p>")).toEqual({ html: "<p>a</p>", css: "" })
+  })
+})
+
+describe("HtmlPlayground with script.js", () => {
+  const jsEditor = () => screen.getByLabelText<HTMLTextAreaElement>("JavaScript code")
+  const log = () => screen.getByRole("log")
+  const say = (data: unknown, source: Window | null = frame().contentWindow) =>
+    act(() => { window.dispatchEvent(new MessageEvent("message", { data, source })) })
+  const line = (text: string) => ({ type: "console", entries: [{ level: "log", parts: [{ kind: "text", text }] }] })
+
+  it("never gives a frame that runs scripts this site's origin", () => {
+    wrap(<HtmlPlayground code="<p>a</p>" css="" js="" />)
+    expect(frame().getAttribute("sandbox")).toBe("allow-scripts allow-forms")
+    const policy = frame().getAttribute("srcdoc")!.match(/^<meta http-equiv="Content-Security-Policy" content="([^"]*)">/)?.[1]
+    expect(policy).toContain("default-src 'none'")
+    expect(policy).not.toMatch(/connect-src|frame-src|unsafe-eval|\*/)
+  })
+
+  it("opens a js-live fence on script.js, with only the files it has", async () => {
+    wrap(<LessonContent content={"## A\n\n```js-live\n<h1>Hi</h1>\n=== script.js ===\nconsole.log(1)\n```"} />)
+    expect(jsEditor()).toHaveValue("console.log(1)")
+    expect(screen.queryByRole("button", { name: "style.css" })).toBeNull()
+    fireEvent.change(jsEditor(), { target: { value: "console.log(2)" } })
+    await userEvent.click(screen.getByRole("button", { name: "Run" }))
+    expect(frame().getAttribute("srcdoc")).toContain("console.log(2)")
+    await userEvent.click(screen.getByRole("button", { name: "Reset" }))
+    expect(jsEditor()).toHaveValue("console.log(1)")
+  })
+
+  it("shows what its own frame logs, and starts again on every run", () => {
+    wrap(<HtmlPlayground js="console.log(1)" />)
+    expect(log()).toHaveTextContent("Nothing here yet")
+    say(line("one"))
+    say({ type: "console", entries: [{ level: "error", parts: [{ kind: "text", text: "bad" }], place: "script.js:3" }] })
+    say(line("from elsewhere"), window)
+    expect(log()).toHaveTextContent("onebadscript.js:3")
+    expect(log().querySelectorAll("[data-level]")).toHaveLength(2)
+    say({ type: "start" })
+    expect(log()).toHaveTextContent("Nothing here yet")
+  })
+
+  it("scrolls down to an error, but keeps long output at its start", () => {
+    wrap(<HtmlPlayground js="" />)
+    Object.defineProperty(log(), "scrollHeight", { value: 900 })
+    say(line("one"))
+    expect(log().scrollTop).toBe(0)
+    say({ type: "console", entries: [{ level: "error", parts: [{ kind: "text", text: "stopped" }] }] })
+    expect(log().scrollTop).toBe(900)
+  })
+
+  it("fits the page to the height it is told, up to the limit", () => {
+    wrap(<HtmlPlayground code="<p>a</p>" js="" />)
+    say({ type: "height", height: 300 })
+    expect(frame().style.height).toBe("300px")
+    say({ type: "height", height: 99999 })
+    expect(frame().style.height).toBe("480px")
+  })
+
+  it("keeps what the script saves for the next run, until Reset", async () => {
+    wrap(<HtmlPlayground js="go()" />)
+    const reset = () => screen.getByRole("button", { name: "Reset" })
+    expect(reset()).toBeDisabled()
+    const before = frame().getAttribute("srcdoc")
+    say({ type: "storage", items: { name: "Dara </script>" } })
+    // Saving must not start the script again.
+    expect(frame().getAttribute("srcdoc")).toBe(before)
+    await userEvent.click(screen.getByRole("button", { name: "Run" }))
+    expect(frame().getAttribute("srcdoc")).toContain('{"name":"Dara \\u003c/script>"}')
+    await userEvent.click(reset())
+    expect(frame().getAttribute("srcdoc")).not.toContain("Dara")
+  })
+
+  it("shows the data file that a script can fetch, and runs with its changes", async () => {
+    wrap(<LessonContent content={"## A\n\n```js-live\n=== data/books.json ===\n[1]\n=== script.js ===\nfetch(\"data/books.json\")\n```"} />)
+    expect(screen.queryByRole("button", { name: "index.html" })).toBeNull()
+    await userEvent.click(screen.getByRole("button", { name: "data/books.json" }))
+    fireEvent.change(screen.getByLabelText("Data file (JSON)"), { target: { value: "[1, 2]" } })
+    await userEvent.click(screen.getByRole("button", { name: "Run" }))
+    expect(frame().getAttribute("srcdoc")).toContain('{"name":"data/books.json","text":"[1, 2]"}')
+    expect(frame().getAttribute("srcdoc")).not.toContain("connect-src")
+  })
+
+  it("trusts nothing about a message, which the student's code can send too", () => {
+    expect(readPreviewMessage("start")).toBeNull()
+    expect(readPreviewMessage({ type: "height", height: "9" })).toBeNull()
+    expect(readPreviewMessage({ type: "console", entries: 5 })).toBeNull()
+    expect(readPreviewMessage({ type: "storage", items: "a" })).toBeNull()
+    expect(readPreviewMessage({ type: "storage", items: { a: "x".repeat(200_000) } })).toBeNull()
+    expect(readPreviewMessage({ type: "storage", items: { a: "1", b: 2, c: null } })).toEqual({ type: "storage", items: { a: "1" } })
+    expect(readPreviewMessage({ type: "console", entries: [null, { level: "x", parts: [3, { kind: "z", text: { a: 1 } }], place: 4 }] })).toEqual({
+      type: "console",
+      entries: [{ level: "log", parts: [{ kind: "text", text: "[object Object]" }] }],
+    })
+  })
+})
+
+describe("script.js in the preview", () => {
+  const page = (html: string, js: string) => buildJsPreviewDocument({ html, js }, "light", "", { loop: "loop", tooMany: "many", fetchBlocked: "blocked" })
+  const full = (head: string) => `<!DOCTYPE html><html><head>${head}</head><body></body></html>`
+
+  it("needs a correct script tag in a full page, but not in a short example", () => {
+    expect(page("<p>a</p>", "go()")).toMatch(/<p>a<\/p><script>__run\(0,false\)<\/script>$/)
+    expect(page(full('<script src="script.js"></script>'), "go()")).toContain("<head><script>__run(0,false)</script></head>")
+    expect(page(full('<script defer src="./script.js"></script>'), "go()")).toContain("<head><script>__run(0,true)</script></head>")
+    for (const tag of ["", '<script src="scripts.js"></script>', '<!-- <script src="script.js"></script> -->']) {
+      expect(page(full(tag), "go()")).not.toContain("go()")
+    }
+  })
+
+  it("runs scripts written in the page, and knows their lines", () => {
+    const document = page("<p>a</p>\n<script>\n  one()\n</script>", "two()")
+    expect(document).toContain('{"file":"index.html","start":1,"code":"\\n  one()\\n"}')
+    expect(document).toContain("<script>__run(0,false)</script><script>__run(1,false)</script>")
+  })
+
+  it("keeps the code inside its script tag, and stays valid JavaScript", () => {
+    const document = page("", 'const a = "</script><h1>out"; const b = "$& $1"')
+    expect(document).not.toContain("</script><h1>out")
+    expect(document).toContain("$& $1")
+    const runtime = document.match(/<script>(\s*\(function[\s\S]*?)<\/script>/)![1]
+    expect(() => new Function(runtime)).not.toThrow()
+  })
+
+  it("splits a js-live block, with or without a page", () => {
+    expect(splitJsFiles("let a = 1\n")).toEqual({ js: "let a = 1" })
+    expect(splitJsFiles("<p>a</p>\n=== script.js ===\nlet a\n")).toEqual({ html: "<p>a</p>", css: undefined, js: "let a" })
+    expect(splitJsFiles("<p>a</p>\n=== style.css ===\np {}\n=== script.js ===\nlet a")).toEqual({ html: "<p>a</p>", css: "p {}", js: "let a" })
+    expect(splitJsFiles("<p>a</p>\n=== data/a-b.json ===\n{}\n=== script.js ===\nlet a")).toEqual({ html: "<p>a</p>", data: { name: "data/a-b.json", text: "{}" }, js: "let a" })
+    expect(splitJsFiles("=== data/a.json ===\n{}\n=== script.js ===\nlet a")).toEqual({ data: { name: "data/a.json", text: "{}" }, js: "let a" })
+  })
+})
+
+describe("js tokens", () => {
+  const kinds = (source: string) =>
+    tokenizeJs(source).filter((t) => t.text.trim() && t.kind !== "punct").map((t) => `${t.kind}:${t.text}`)
+
+  it("never changes the text, even when the code is broken", () => {
+    for (const source of [
+      '// សួស្ដី\nconst ឈ្មោះ = "ដារា";\n\nconsole.log(`${ឈ្មោះ} ${`in ${1 + 1}`} $5`)',
+      'let x = "abc\nlet y = `never closed ${ x + { a: 1 }',
+      "a / b / c; if (/[/]\\/x/g.test(s)) {}",
+      "/* never closed\n",
+      "} } ) ] \\ @ # ~ 1.5.5 0xff 10n .5 5.toFixed",
+      "`}` + '\\'' + \"\\\\\"",
+      "",
+    ]) {
+      expect(tokenizeJs(source).map((t) => t.text).join("")).toBe(source)
+      expect(tokenizeJsLines(source).map((l) => l.map((t) => t.text).join("")).join("\n")).toBe(source)
+    }
+  })
+
+  it("labels words, values and calls, and tells a regex from a division", () => {
+    expect(kinds('const age = 15; say("hi", true)')).toEqual(["tag:const", "text:age", "entity:15", "attr:say", 'string:"hi"', "entity:true"])
+    expect(kinds("a / 2 / b")).toEqual(["text:a", "entity:2", "text:b"])
+    expect(kinds("x = /a b/g")).toEqual(["text:x", "string:/a b/g"])
+    expect(kinds("list.delete(1)")).toEqual(["text:list", "attr:delete", "entity:1"])
+  })
+})
+
+describe("guardLoops", () => {
+  const guard = (source: string) => guardLoops(source, (line) => `G${line}`)
+
+  it("adds the call to every kind of loop, without adding lines", () => {
+    expect(guard("while (a) b()")).toBe("while (G1,a) b()")
+    expect(guard("do {\n} while (a)")).toBe("do {\n} while (G2,a)")
+    expect(guard("for (let i = 0; i < 3; i++) {}")).toBe("for (let i = 0;G1, i < 3; i++) {}")
+    expect(guard("for (;;) {}")).toBe("for (;G1;) {}")
+    expect(guard("\nfor (const a of b) { c }")).toBe("\nfor (const a of b) {G2; c }")
+    expect(guard("for (const f = () => { x; y }; a; b) {}")).toBe("for (const f = () => { x; y };G1, a; b) {}")
+  })
+
+  it("leaves everything else, and broken loops, as typed", () => {
+    for (const source of ['"while (true)"', "// while (a)", "`for (;;) {}`", "list.for (a; b; c)", "while (", "while () {}", "for (a; b) {}", "{ while: 1 }"]) {
+      expect(guard(source)).toBe(source)
+    }
   })
 })
 
