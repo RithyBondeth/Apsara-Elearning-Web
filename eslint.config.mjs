@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // React itself, bundled for the practice editor.
+    "public/playground/**",
   ]),
 ]);
 
