@@ -11,8 +11,12 @@ import { PlaygroundConsole } from "./console"
 import { tokenizeCssLines } from "./css-tokens"
 import { buildPreviewDocument, readPageTitle, readPreviewAddress, tokenizeHtmlLines, type TTokenKind } from "./html-tokens"
 import { buildJsPreviewDocument, JS_SANDBOX, MAX_ENTRIES, readPreviewMessage, type IConsoleEntry, type IDataFile, type TSavedItems } from "./js-preview"
-import { tokenizeJsLines } from "./js-tokens"
+import { tokenizeJsLines, tokenizeJsxLines } from "./js-tokens"
+import { ComponentMap } from "./component-map"
+import { findHint } from "./react-hints"
+import { buildReactPreviewDocument, readMap, type IMapNode } from "./react-preview"
 import { TailwindClasses } from "./tailwind-classes"
+import { useReactApp } from "./use-react-app"
 import { useTailwind } from "./use-tailwind"
 
 /**
@@ -29,6 +33,10 @@ import { useTailwind } from "./use-tailwind"
  * A ```tailwind-live fence sets `tailwind`: the page's classes become CSS, and a
  * panel shows what each class stands for. It opens at phone width, as Tailwind
  * styles start from the phone, and a computer page is shown scaled down.
+ *
+ * A ```react-live fence sets `react`, and `js` is its App.jsx. Below the result
+ * it shows a map of the components on the page. When its style.css imports
+ * "tailwindcss", as in a real project, it can use Tailwind's classes.
  *
  * The preview is a sandboxed iframe whose forms can only reach our sample pages, so
  * whatever is typed or pasted stays harmless. It runs scripts only for `js`, and
@@ -123,9 +131,10 @@ interface IHtmlPlaygroundProps {
   js?: string
   data?: IDataFile
   tailwind?: boolean
+  react?: boolean
 }
 
-export function HtmlPlayground({ code: initialCode, css: initialCss, js: initialJs, data: initialData, tailwind = false }: IHtmlPlaygroundProps) {
+export function HtmlPlayground({ code: initialCode, css: initialCss, js: initialJs, data: initialData, tailwind: isTailwindPage = false, react = false }: IHtmlPlaygroundProps) {
   const t = useTranslations("learn")
   const hintId = useId()
   const hydrated = useHydrated()
@@ -135,13 +144,15 @@ export function HtmlPlayground({ code: initialCode, css: initialCss, js: initial
 
   const hasCss = initialCss !== undefined
   const hasJs = initialJs !== undefined
-  const hasPage = initialCode !== undefined
+  const hasHtml = initialCode !== undefined
+  const hasPage = hasHtml || react
+  const tailwind = isTailwindPage || (react && /@import\s+["']tailwindcss["']/.test(initialCss ?? ""))
   const hasWidths = hasCss || tailwind
   const dataName = initialData?.name
   const starter: Record<TFile, string> = { html: (initialCode ?? "").replace(/\n$/, ""), css: initialCss ?? "", data: initialData?.text ?? "", js: initialJs ?? "" }
-  const fileNames = (["html", "css", "data", "js"] as const).filter((name) => ({ html: hasPage, css: hasCss, data: dataName, js: hasJs })[name])
+  const fileNames = (["html", "css", "data", "js"] as const).filter((name) => ({ html: hasHtml, css: hasCss, data: dataName, js: hasJs })[name])
   const [files, setFiles] = useState(starter)
-  const [file, setFile] = useState<TFile>(tailwind ? "html" : fileNames[fileNames.length - 1] ?? "html")
+  const [file, setFile] = useState<TFile>(isTailwindPage ? "html" : fileNames[fileNames.length - 1] ?? "html")
   const code = files[file]
   const setCode = (next: string) => setFiles((f) => ({ ...f, [file]: next }))
   // `run` counts up so running unchanged code still reloads the page.
@@ -151,9 +162,11 @@ export function HtmlPlayground({ code: initialCode, css: initialCss, js: initial
   const [address, setAddress] = useState<string | null>(null)
   const [copied, setCopied] = useState(false)
   const releaseTab = useRef(false)
+  const [mapNodes, setMapNodes] = useState<IMapNode[]>([])
   const [entries, setEntries] = useState<IConsoleEntry[]>([])
   const toldHeight = useRef<number | undefined>(undefined)
 
+  const sectionRef = useRef<HTMLElement>(null)
   const stageRef = useRef<HTMLDivElement>(null)
   const frameRef = useRef<HTMLIFrameElement>(null)
   // 0 until measured; the frame then simply fills its space.
@@ -185,8 +198,13 @@ export function HtmlPlayground({ code: initialCode, css: initialCss, js: initial
       const frame = frameRef.current
       // Every editor on the page hears every frame; the source tells them apart.
       if (!frame || event.source !== frame.contentWindow) return
+      const nodes = readMap(event.data)
+      if (nodes) return setMapNodes(nodes)
       const message = readPreviewMessage(event.data)
-      if (message?.type === "start") setEntries([])
+      if (message?.type === "start") {
+        setEntries([])
+        setMapNodes([])
+      }
       // The preview stops itself after MAX_ENTRIES, plus a note and any errors.
       if (message?.type === "console") setEntries((all) => [...all, ...message.entries].slice(0, MAX_ENTRIES + 50))
       if (message?.type === "storage") setSaved(message.items)
@@ -204,25 +222,42 @@ export function HtmlPlayground({ code: initialCode, css: initialCss, js: initial
   const isDark = theme === "dark"
   const colors = TOKEN_COLORS[theme]
 
-  const lines = useMemo(() => TOKENIZERS[file](code), [file, code])
+  const lines = useMemo(() => (react && file === "js" ? tokenizeJsxLines : TOKENIZERS[file])(code), [react, file, code])
   const origin = hydrated ? window.location.origin : ""
-  const tailwindPage = useTailwind(tailwind && hydrated, preview.files.html, preview.files.css, theme, preview.run)
+  const tailwindPage = useTailwind(isTailwindPage && hydrated, preview.files.html, preview.files.css, theme, preview.run)
+  const app = useReactApp(sectionRef, { enabled: react && hydrated, source: preview, usesTailwind: tailwind, theme })
+  // A change of theme alone keeps the run, and can be shown at once.
+  const ran = !app || app.source.run === preview.run ? preview : app.source
   const previewDocument = useMemo(
     () => {
+      const texts = { loop: t("playgroundLoopStopped"), tooMany: t("playgroundTooManyLogs"), fetchBlocked: t("playgroundFetchBlocked") }
+      const data = dataName ? { name: dataName, text: ran.files.data } : undefined
+      if (react) {
+        // Nothing runs while the code has a mistake, as in a real project.
+        if (!app?.react || !app.code) return ""
+        return buildReactPreviewDocument(
+          { code: app.code, react: app.react, css: app.tailwind?.css ?? ran.files.css, data },
+          theme,
+          origin,
+          { ...texts, noApp: t("playgroundReactNoApp") },
+          ran.saved,
+          tailwind
+        )
+      }
       if (tailwind) return tailwindPage ? buildPreviewDocument(tailwindPage.html, theme, origin, tailwindPage.result?.css ?? "", { hasOwnFont: true }) : ""
       const css = hasCss ? preview.files.css : undefined
       if (!hasJs) return buildPreviewDocument(preview.files.html, theme, origin, css)
       // Before hydration nobody would hear what the script logs.
       if (!hydrated) return ""
       return buildJsPreviewDocument(
-        { ...preview.files, css, data: dataName ? { name: dataName, text: preview.files.data } : undefined },
+        { ...preview.files, css, data },
         theme,
         origin,
-        { loop: t("playgroundLoopStopped"), tooMany: t("playgroundTooManyLogs"), fetchBlocked: t("playgroundFetchBlocked") },
+        texts,
         preview.saved
       )
     },
-    [preview.files, preview.saved, theme, origin, tailwind, tailwindPage, hasCss, hasJs, dataName, hydrated, t]
+    [preview.files, preview.saved, ran, theme, origin, react, app, tailwind, tailwindPage, hasCss, hasJs, dataName, hydrated, t]
   )
 
   const show = (next: Record<TFile, string>, nextSaved = saved) => {
@@ -283,11 +318,23 @@ export function HtmlPlayground({ code: initialCode, css: initialCss, js: initial
       toolButton,
       pressed && (isDark ? "bg-slate-700 text-white hover:bg-slate-700" : "bg-white text-slate-900 shadow-sm hover:bg-white")
     )
+  // The preview is empty then, so what it said before is out of date.
+  const problem: IConsoleEntry | null =
+    app?.react === null
+      ? { level: "error", parts: [{ kind: "text", text: t("playgroundReactOffline") }] }
+      : app?.problem
+        ? { level: "error", parts: [{ kind: "text", text: t(`playgroundJsx_${app.problem.kind}`, { name: app.problem.name ?? "" }) }], place: `App.jsx:${app.problem.line}` }
+        : null
+  const explain = (message: string) => {
+    const hint = findHint(message)
+    return hint && t(hint.key, hint.values)
+  }
   const themeLabel = isDark ? t("playgroundLight") : t("playgroundDark")
 
   return (
     <section
-      aria-label={t(hasJs ? "playgroundJsTitle" : tailwind ? "playgroundTwTitle" : "playgroundTitle")}
+      ref={sectionRef}
+      aria-label={t(react ? "playgroundReactTitle" : hasJs ? "playgroundJsTitle" : tailwind ? "playgroundTwTitle" : "playgroundTitle")}
       data-playground-theme={theme}
       className={cn("my-5 overflow-hidden rounded-2xl border shadow-sm", isDark ? "border-slate-700" : "border-slate-300")}
     >
@@ -297,13 +344,13 @@ export function HtmlPlayground({ code: initialCode, css: initialCss, js: initial
           <div role="group" aria-label={t("playgroundFiles")} className="flex w-full flex-wrap gap-1 sm:mr-auto sm:w-auto">
             {fileNames.map((name) => (
               <button key={name} type="button" aria-pressed={file === name} onClick={() => setFile(name)} className={cn(choice(file === name), "font-mono")}>
-                {name === "data" ? dataName : FILE_NAMES[name]}
+                {name === "data" ? dataName : react && name === "js" ? "App.jsx" : FILE_NAMES[name]}
               </button>
             ))}
           </div>
         ) : (
           <span className={cn("mr-auto hidden pl-2 font-mono text-xs font-semibold sm:inline", isDark ? "text-slate-300" : "text-slate-600")}>
-            {hasJs ? FILE_NAMES.js : "HTML"}
+            {react ? "App.jsx" : hasJs ? FILE_NAMES.js : "HTML"}
           </span>
         )}
         <button
@@ -367,7 +414,7 @@ export function HtmlPlayground({ code: initialCode, css: initialCss, js: initial
             onChange={(e) => setCode(e.target.value)}
             onKeyDown={onKeyDown}
             onBlur={() => { releaseTab.current = false }}
-            aria-label={t(EDITOR_LABELS[file])}
+            aria-label={t(react && file === "js" ? "playgroundJsxEditor" : EDITOR_LABELS[file])}
             aria-describedby={hintId}
             spellCheck={false}
             autoCapitalize="off"
@@ -409,7 +456,7 @@ export function HtmlPlayground({ code: initialCode, css: initialCss, js: initial
       </div>
       <div ref={stageRef} aria-hidden={!hasPage} className={cn("overflow-hidden", !hasPage && "h-0", hasWidths && (isDark ? "bg-slate-800" : "bg-slate-200"))}>
         <iframe
-          key={preview.run}
+          key={ran.run}
           ref={frameRef}
           title={t("playgroundResult")}
           tabIndex={hasPage ? undefined : -1}
@@ -424,8 +471,10 @@ export function HtmlPlayground({ code: initialCode, css: initialCss, js: initial
           className={cn("mx-auto block h-56 w-full origin-top-left border-0", isDark ? "bg-[#121212]" : "bg-white")}
         />
       </div>
+      {react && !problem && mapNodes.length > 0 && <ComponentMap nodes={mapNodes} isDark={isDark} className={bar} />}
+      {app?.tailwind?.problem && <TailwindClasses result={{ ...app.tailwind, classes: [] }} isDark={isDark} colors={colors} className={bar} />}
       {tailwind && tailwindPage && <TailwindClasses result={tailwindPage.result} isDark={isDark} colors={colors} className={bar} />}
-      {hasJs && <PlaygroundConsole entries={entries} isDark={isDark} isLive={preview.run > 0} className={bar} />}
+      {hasJs && <PlaygroundConsole entries={problem ? [problem] : entries} isDark={isDark} isLive={preview.run > 0} className={bar} explain={react ? explain : undefined} />}
     </section>
   )
 }

@@ -20,9 +20,17 @@ const REGEX = /\/(?![*/])(?:\\[^\n]|\[(?:\\[^\n]|[^\]\\\n])*\]|[^/\\[\n])+\/[a-z
 const NUMBER = /(?:0[xXbBoO][\da-fA-F_]+|(?:\d[\d_]*\.?[\d_]*|\.\d[\d_]*)(?:[eE][-+]?\d+)?)n?/y
 const WORD = /[\p{ID_Start}$_#@][\p{ID_Continue}$\u200c\u200d]*/uy
 
-export function tokenizeJs(source: string): IToken[] {
+const JSX_TEXT = /[^{<]+/y
+const JSX_NAME = /[\w$.:-]+/y
+const JSX_STRING = /"[^"]*"?|'[^']*'?/y
+const JSX_START = /<(?=[A-Za-z_$>])/y
+const JSX_CLOSE = /<\/\s*/y
+
+/** With `jsx`, tags are allowed where a value may stand, as in App.jsx. */
+export function tokenizeJs(source: string, jsx = false): IToken[] {
   const tokens: IToken[] = []
-  const braces: ("block" | "template")[] = []
+  // What we are inside of: JavaScript brackets, or a JSX tag, its content, or a {…} in it.
+  const braces: ("block" | "template" | "tag" | "content")[] = []
   let at = 0
   // The last token that is not a space or comment: it tells a regex from a division.
   let previous: IToken | undefined
@@ -50,10 +58,53 @@ export function tokenizeJs(source: string): IToken[] {
     }
   }
 
+  const openTag = () => {
+    push("punct", "<")
+    const name = read(JSX_NAME)
+    if (name) push("tag", name)
+    braces.push("tag")
+  }
+  /** After an element, `/` divides and `<` compares, as after any other value. */
+  const endElement = () => {
+    braces.pop()
+    previous = { kind: "text", text: "" }
+  }
+
   while (at < source.length) {
     const char = source[at]
     let text: string | null
-    if ((text = read(SPACE))) push("text", text)
+    const inside = braces.at(-1)
+    if (inside === "content") {
+      if ((text = read(JSX_TEXT))) push("text", text)
+      else if ((text = read(JSX_CLOSE))) {
+        push("punct", text)
+        const name = read(JSX_NAME)
+        if (name) push("tag", name)
+        if ((text = read(SPACE))) push("text", text)
+        if (source[at] === ">") push("punct", ">")
+        endElement()
+      } else if (char === "{") {
+        push("punct", "{")
+        braces.push("block")
+      } else openTag()
+    } else if (inside === "tag") {
+      if ((text = read(SPACE))) push("text", text)
+      else if ((text = read(COMMENT))) push("comment", text)
+      else if ((text = read(JSX_NAME))) push("attr", text)
+      else if ((text = read(JSX_STRING))) push("string", text)
+      else if (char === "{") {
+        push("punct", "{")
+        braces.push("block")
+      } else if (source.startsWith("/>", at)) {
+        push("punct", "/>")
+        endElement()
+      } else if (char === "<") openTag()
+      else {
+        push("punct", char)
+        if (char === ">") braces[braces.length - 1] = "content"
+      }
+    } else if (jsx && char === "<" && startsValue(previous) && read(JSX_START)) openTag()
+    else if ((text = read(SPACE))) push("text", text)
     else if ((text = read(COMMENT))) push("comment", text)
     else if (char === '"' || char === "'") push("string", read(QUOTED)!)
     else if (char === "`") readTemplate("`")
@@ -83,6 +134,7 @@ function startsValue(previous: IToken | undefined): boolean {
 }
 
 export const tokenizeJsLines = (source: string): IToken[][] => groupTokensByLine(tokenizeJs(source))
+export const tokenizeJsxLines = (source: string): IToken[][] => groupTokensByLine(tokenizeJs(source, true))
 
 /**
  * Adds a call to every loop, so the preview can stop one that never ends

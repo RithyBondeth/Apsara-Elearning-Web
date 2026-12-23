@@ -16,9 +16,11 @@ interface IPlaygroundConsoleProps {
   /** Reads new lines aloud. Off until the student presses Run, or every example would speak on opening the lesson. */
   isLive: boolean
   className?: string
+  /** A sentence that explains a warning or an error, if there is one. */
+  explain?: (message: string) => string | null
 }
 
-export function PlaygroundConsole({ entries, isDark, isLive, className }: IPlaygroundConsoleProps) {
+export function PlaygroundConsole({ entries, isDark, isLive, className, explain }: IPlaygroundConsoleProps) {
   const t = useTranslations("learn")
   const colors = PART_COLORS[isDark ? "dark" : "light"]
   const logRef = useRef<HTMLDivElement>(null)
@@ -49,7 +51,9 @@ export function PlaygroundConsole({ entries, isDark, isLive, className }: IPlayg
         {entries.length === 0 && (
           <p className={cn("px-4 py-2.5", isDark ? "text-slate-400" : "text-slate-500")}>{t("playgroundConsoleEmpty")}</p>
         )}
-        {entries.map((entry, i) => (
+        {entries.map((entry, i) => {
+          const hint = entry.level === "log" ? null : explain?.(entry.parts.map((part) => part.text).join(" "))
+          return (
           <div
             key={i}
             data-level={entry.level}
@@ -67,10 +71,12 @@ export function PlaygroundConsole({ entries, isDark, isLive, className }: IPlayg
                   <span className={entry.level === "log" ? colors[part.kind] : undefined}>{part.text}</span>
                 </span>
               ))}
+              {hint && <span className="mt-0.5 block font-sans leading-relaxed">💡 {hint}</span>}
             </span>
             {entry.place && <span className="shrink-0 text-xs leading-[1.95] underline decoration-dotted underline-offset-4">{entry.place}</span>}
           </div>
-        ))}
+          )
+        })}
       </div>
     </>
   )
