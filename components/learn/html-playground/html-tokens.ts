@@ -74,12 +74,13 @@ export function splitLiveFiles(source: string): { html: string; css: string } {
  * Puts style.css into the page. A full page (one with a <head>) gets it only
  * where it links to it, so a missing or misspelt <link> fails here as it would
  * in the student's own folder. A short example has no <head>, and always gets it.
+ * Tailwind's script tag counts as a link too: `css` is then what it would make.
  */
 function attachStylesheet(html: string, css: string): string {
   const style = `<style>${css.replace(/<\/(?=style)/gi, "<\\/")}</style>`
   if (!/<head[\s>]/i.test(html)) return style + html
-  return html.replace(/<!--[\s\S]*?-->|<link\b[^>]*>/gi, (tag) =>
-    /\srel\s*=\s*["']?stylesheet\b/i.test(tag) && /\shref\s*=\s*["']?(?:\.\/)?style\.css["'\s>/]/i.test(tag) && !tag.startsWith("<!--")
+  return html.replace(/<!--[\s\S]*?-->|<link\b[^>]*>|<script\b[^>]*@tailwindcss\/browser[^>]*>\s*<\/script>/gi, (tag) =>
+    /^<script/i.test(tag) || /\srel\s*=\s*["']?stylesheet\b/i.test(tag) && /\shref\s*=\s*["']?(?:\.\/)?style\.css["'\s>/]/i.test(tag) && !tag.startsWith("<!--")
       ? style
       : tag
   )
@@ -106,8 +107,8 @@ const PREVIEW_FONTS =
   '"Times New Roman","Khmer Preview","Khmer Sangam MN","Khmer UI","Leelawadee UI","Noto Sans Khmer",serif'
 
 /** The colour scheme and fonts of a preview. `:where()` has no specificity, so any CSS in the page wins. */
-export const previewStyle = (theme: "light" | "dark") =>
-  `<style>${PREVIEW_FONT_FACES}:where(html){color-scheme:${theme};font-family:${PREVIEW_FONTS}}</style>`
+export const previewStyle = (theme: "light" | "dark", hasOwnFont = false) =>
+  `<style>${PREVIEW_FONT_FACES}:where(html){color-scheme:${theme}${hasOwnFont ? "" : `;font-family:${PREVIEW_FONTS}`}}</style>`
 
 /**
  * Where the student's page pretends to live. It holds sample pages, pictures
@@ -147,16 +148,17 @@ export function readPreviewAddress(url: string | undefined): string | null {
  *
  * `css` is the style.css of an editor that has one; see attachStylesheet.
  * An editor with a script.js adds a stricter policy, and a script that runs first.
+ * Tailwind sets the page's font itself, in a layer that any other font would beat.
  */
 export function buildPreviewDocument(
   source: string,
   theme: "light" | "dark",
   origin: string,
   css?: string,
-  { policy, start = "" }: { policy?: string; start?: string } = {}
+  { policy, start = "", hasOwnFont }: { policy?: string; start?: string; hasOwnFont?: boolean } = {}
 ): string {
   const folder = `${origin}${PREVIEW_FOLDER}`
-  const base = `<meta http-equiv="Content-Security-Policy" content="${policy ?? `form-action ${folder}`}"><base href="${folder}">${previewStyle(theme)}${start}`
+  const base = `<meta http-equiv="Content-Security-Policy" content="${policy ?? `form-action ${folder}`}"><base href="${folder}">${previewStyle(theme, hasOwnFont)}${start}`
   const doctype = source.match(/^\s*<!doctype[^>]*>/i)?.[0] ?? ""
   const page = source.slice(doctype.length).replace(/(<a\b[^>]*?\shref\s*=\s*["']?)#/gi, "$1about:srcdoc#")
   return doctype + base + (css === undefined ? page : attachStylesheet(page, css))

@@ -130,7 +130,7 @@ function splitSections(md: string): Section[] {
 /**
  * Pulls the raw text and language class out of a `<pre>`'s child `<code>` hast
  * node, so a ```graph fence can be routed to <GraphPlot>, and ```html-live,
- * ```css-live or ```js-live to the practice editor, and ```git-live to the Git
+ * ```css-live, ```js-live or ```tailwind-live to the practice editor, and ```git-live to the Git
  * simulator, instead of a code box.
  */
 function readCodeBlock(node: unknown): { lang: string | null; value: string } {
@@ -162,6 +162,10 @@ const MARKDOWN_COMPONENTS: Components = {
     if (lang === "js-live") {
       const { html, css, data, js } = splitJsFiles(value)
       return <HtmlPlayground key={value} code={html} css={css} data={data} js={js} />
+    }
+    if (lang === "tailwind-live") {
+      const { html, css } = splitLiveFiles(value)
+      return <HtmlPlayground key={value} code={html} css={css || undefined} tailwind />
     }
     const gitLesson = lang === "git-live" ? readGitLesson(value) : null
     if (gitLesson) return <GitPlayground key={value} lesson={gitLesson} />

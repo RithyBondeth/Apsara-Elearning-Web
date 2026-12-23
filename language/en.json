@@ -1310,6 +1310,15 @@
     "playgroundDark": "Switch the editor to dark mode",
     "playgroundResult": "Result",
     "playgroundNoTitle": "No title",
+    "playgroundTablet": "Tablet width",
+    "playgroundTwTitle": "Tailwind practice editor",
+    "playgroundTwClasses": "Click a class to see its CSS",
+    "playgroundTwUnknownShort": "(not known)",
+    "playgroundTwUnknown": "Tailwind does not know “{name}”, so it does nothing. Check the spelling, the dash and the number.",
+    "playgroundTwUnknownApply": "@apply cannot use “{name}”: Tailwind does not know this class. Your CSS was left out this time.",
+    "playgroundTwSyntax": "There is a mistake in the CSS. Check each bracket and semicolon. Your CSS was left out this time.",
+    "playgroundTwBlocked": "This editor cannot use @source or @plugin, or @import other files. Your CSS was left out this time.",
+    "playgroundTwOffline": "Tailwind could not be loaded. Check your internet connection, then press Run again.",
     "playgroundHint": "Press Ctrl+Enter or Cmd+Enter to run. Tab adds two spaces; press Escape, then Tab, to leave the editor."
   },
   "quiz": {

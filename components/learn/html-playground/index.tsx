@@ -3,7 +3,7 @@
 import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent } from "react"
 import { useTranslations } from "next-intl"
 import { useTheme } from "next-themes"
-import { Check, Copy, Monitor, Moon, Play, RotateCcw, Smartphone, Sun } from "lucide-react"
+import { Check, Copy, Monitor, Moon, Play, RotateCcw, Smartphone, Sun, Tablet } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { useHydrated } from "@/hooks/utils/use-hydrated"
 import { usePlaygroundStore, type TPlaygroundTheme } from "@/stores/playground/playground-store"
@@ -12,6 +12,8 @@ import { tokenizeCssLines } from "./css-tokens"
 import { buildPreviewDocument, readPageTitle, readPreviewAddress, tokenizeHtmlLines, type TTokenKind } from "./html-tokens"
 import { buildJsPreviewDocument, JS_SANDBOX, MAX_ENTRIES, readPreviewMessage, type IConsoleEntry, type IDataFile, type TSavedItems } from "./js-preview"
 import { tokenizeJsLines } from "./js-tokens"
+import { TailwindClasses } from "./tailwind-classes"
+import { useTailwind } from "./use-tailwind"
 
 /**
  * An HTML practice editor: the student edits the lesson's code and presses Run
@@ -23,6 +25,10 @@ import { tokenizeJsLines } from "./js-tokens"
  * A ```js-live fence passes `js`: it adds script.js and a console. When it has
  * no page (`code` is undefined), only the script and the console are shown.
  * `data` is a JSON file that its script can fetch.
+ *
+ * A ```tailwind-live fence sets `tailwind`: the page's classes become CSS, and a
+ * panel shows what each class stands for. It opens at phone width, as Tailwind
+ * styles start from the phone, and a computer page is shown scaled down.
  *
  * The preview is a sandboxed iframe whose forms can only reach our sample pages, so
  * whatever is typed or pasted stays harmless. It runs scripts only for `js`, and
@@ -72,9 +78,12 @@ const PHONE_WIDTH = 375
    of the lesson column, or computers would open on the phone view. Lessons
    should therefore switch layout at 600px or less. */
 const COMPUTER_MIN_WIDTH = 600
+/* Tailwind's own sizes: `md:` starts at the tablet and `lg:` at the computer. */
+const TABLET_WIDTH = 768
+const TAILWIND_COMPUTER_WIDTH = 1024
 
 type TFile = "html" | "css" | "data" | "js"
-type TView = "phone" | "computer"
+type TView = "phone" | "tablet" | "computer"
 
 const FILE_NAMES = { html: "index.html", css: "style.css", js: "script.js" }
 const EDITOR_LABELS = { html: "playgroundEditor", css: "playgroundCssEditor", data: "playgroundDataEditor", js: "playgroundJsEditor" } as const
@@ -98,8 +107,8 @@ function fitPreview(frame: HTMLIFrameElement, stage: HTMLElement | null, scale: 
 }
 
 /** The preview's width for a view, and how far to shrink it to fit the space. */
-function sizePreview(view: TView, space: number) {
-  const width = view === "phone" ? Math.min(PHONE_WIDTH, space) : Math.max(COMPUTER_MIN_WIDTH, space)
+function sizePreview(view: TView, space: number, computerWidth: number) {
+  const width = view === "phone" ? Math.min(PHONE_WIDTH, space) : view === "tablet" ? TABLET_WIDTH : Math.max(computerWidth, space)
   return { width, scale: Math.min(1, space / width) }
 }
 
@@ -113,9 +122,10 @@ interface IHtmlPlaygroundProps {
   css?: string
   js?: string
   data?: IDataFile
+  tailwind?: boolean
 }
 
-export function HtmlPlayground({ code: initialCode, css: initialCss, js: initialJs, data: initialData }: IHtmlPlaygroundProps) {
+export function HtmlPlayground({ code: initialCode, css: initialCss, js: initialJs, data: initialData, tailwind = false }: IHtmlPlaygroundProps) {
   const t = useTranslations("learn")
   const hintId = useId()
   const hydrated = useHydrated()
@@ -126,11 +136,12 @@ export function HtmlPlayground({ code: initialCode, css: initialCss, js: initial
   const hasCss = initialCss !== undefined
   const hasJs = initialJs !== undefined
   const hasPage = initialCode !== undefined
+  const hasWidths = hasCss || tailwind
   const dataName = initialData?.name
   const starter: Record<TFile, string> = { html: (initialCode ?? "").replace(/\n$/, ""), css: initialCss ?? "", data: initialData?.text ?? "", js: initialJs ?? "" }
   const fileNames = (["html", "css", "data", "js"] as const).filter((name) => ({ html: hasPage, css: hasCss, data: dataName, js: hasJs })[name])
   const [files, setFiles] = useState(starter)
-  const [file, setFile] = useState<TFile>(fileNames[fileNames.length - 1] ?? "html")
+  const [file, setFile] = useState<TFile>(tailwind ? "html" : fileNames[fileNames.length - 1] ?? "html")
   const code = files[file]
   const setCode = (next: string) => setFiles((f) => ({ ...f, [file]: next }))
   // `run` counts up so running unchanged code still reloads the page.
@@ -148,18 +159,18 @@ export function HtmlPlayground({ code: initialCode, css: initialCss, js: initial
   // 0 until measured; the frame then simply fills its space.
   const [space, setSpace] = useState(0)
   const [chosenView, setChosenView] = useState<TView | null>(null)
-  const view: TView = chosenView ?? (space > 0 && space < COMPUTER_MIN_WIDTH ? "phone" : "computer")
-  const size = hasCss && space > 0 ? sizePreview(view, space) : null
+  const view: TView = chosenView ?? (tailwind || (space > 0 && space < COMPUTER_MIN_WIDTH) ? "phone" : "computer")
+  const size = hasWidths && space > 0 ? sizePreview(view, space, tailwind ? TAILWIND_COMPUTER_WIDTH : COMPUTER_MIN_WIDTH) : null
   const width = size?.width
   const scale = size?.scale ?? 1
 
   useEffect(() => {
     const stage = stageRef.current
-    if (!hasCss || !stage) return
+    if (!hasWidths || !stage) return
     const observer = new ResizeObserver(() => setSpace(stage.clientWidth))
     observer.observe(stage)
     return () => observer.disconnect()
-  }, [hasCss])
+  }, [hasWidths])
 
   // A new width wraps the page differently, which changes its height.
   useEffect(() => {
@@ -195,8 +206,10 @@ export function HtmlPlayground({ code: initialCode, css: initialCss, js: initial
 
   const lines = useMemo(() => TOKENIZERS[file](code), [file, code])
   const origin = hydrated ? window.location.origin : ""
+  const tailwindPage = useTailwind(tailwind && hydrated, preview.files.html, preview.files.css, theme, preview.run)
   const previewDocument = useMemo(
     () => {
+      if (tailwind) return tailwindPage ? buildPreviewDocument(tailwindPage.html, theme, origin, tailwindPage.result?.css ?? "", { hasOwnFont: true }) : ""
       const css = hasCss ? preview.files.css : undefined
       if (!hasJs) return buildPreviewDocument(preview.files.html, theme, origin, css)
       // Before hydration nobody would hear what the script logs.
@@ -209,7 +222,7 @@ export function HtmlPlayground({ code: initialCode, css: initialCss, js: initial
         preview.saved
       )
     },
-    [preview.files, preview.saved, theme, origin, hasCss, hasJs, dataName, hydrated, t]
+    [preview.files, preview.saved, theme, origin, tailwind, tailwindPage, hasCss, hasJs, dataName, hydrated, t]
   )
 
   const show = (next: Record<TFile, string>, nextSaved = saved) => {
@@ -264,7 +277,7 @@ export function HtmlPlayground({ code: initialCode, css: initialCss, js: initial
   )
   const bar = isDark ? "border-slate-700 bg-slate-900" : "border-slate-200 bg-slate-100"
   const changed = Object.keys(saved).length > 0 || [files, preview.files].some((f) => fileNames.some((name) => f[name] !== starter[name]))
-  const pageTitle = address ?? readPageTitle(preview.files.html) ?? (hasCss || hasJs ? null : t("playgroundNoTitle"))
+  const pageTitle = address ?? readPageTitle(preview.files.html) ?? (hasWidths || hasJs ? null : t("playgroundNoTitle"))
   const choice = (pressed: boolean) =>
     cn(
       toolButton,
@@ -274,7 +287,7 @@ export function HtmlPlayground({ code: initialCode, css: initialCss, js: initial
 
   return (
     <section
-      aria-label={t(hasJs ? "playgroundJsTitle" : "playgroundTitle")}
+      aria-label={t(hasJs ? "playgroundJsTitle" : tailwind ? "playgroundTwTitle" : "playgroundTitle")}
       data-playground-theme={theme}
       className={cn("my-5 overflow-hidden rounded-2xl border shadow-sm", isDark ? "border-slate-700" : "border-slate-300")}
     >
@@ -383,18 +396,18 @@ export function HtmlPlayground({ code: initialCode, css: initialCss, js: initial
             {pageTitle}
           </span>
         )}
-        {hasCss && (
+        {hasWidths && (
           <div role="group" aria-label={t("playgroundWidth")} className="ml-auto flex shrink-0 items-center gap-1">
             {width && <span data-testid="playground-width" className={cn("mr-1 font-mono", isDark ? "text-slate-300" : "text-slate-600")}>{width}px</span>}
-            {([["phone", Smartphone, "playgroundPhone"], ["computer", Monitor, "playgroundComputer"]] as const).map(([name, Icon, label]) => (
+            {([["phone", Smartphone, "playgroundPhone"], ...(tailwind ? ([["tablet", Tablet, "playgroundTablet"]] as const) : []), ["computer", Monitor, "playgroundComputer"]] as const).map(([name, Icon, label]) => (
               <button key={name} type="button" aria-pressed={view === name} aria-label={t(label)} title={t(label)} onClick={() => setChosenView(name)} className={choice(view === name)}>
-                <Icon className="size-4" />
+                <Icon className={cn("size-4", name === "tablet" && "size-5 -rotate-90")} />
               </button>
             ))}
           </div>
         )}
       </div>
-      <div ref={stageRef} aria-hidden={!hasPage} className={cn("overflow-hidden", !hasPage && "h-0", hasCss && (isDark ? "bg-slate-800" : "bg-slate-200"))}>
+      <div ref={stageRef} aria-hidden={!hasPage} className={cn("overflow-hidden", !hasPage && "h-0", hasWidths && (isDark ? "bg-slate-800" : "bg-slate-200"))}>
         <iframe
           key={preview.run}
           ref={frameRef}
@@ -411,6 +424,7 @@ export function HtmlPlayground({ code: initialCode, css: initialCss, js: initial
           className={cn("mx-auto block h-56 w-full origin-top-left border-0", isDark ? "bg-[#121212]" : "bg-white")}
         />
       </div>
+      {tailwind && tailwindPage && <TailwindClasses result={tailwindPage.result} isDark={isDark} colors={colors} className={bar} />}
       {hasJs && <PlaygroundConsole entries={entries} isDark={isDark} isLive={preview.run > 0} className={bar} />}
     </section>
   )

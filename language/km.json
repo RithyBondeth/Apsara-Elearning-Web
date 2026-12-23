@@ -1310,6 +1310,15 @@
     "playgroundDark": "ប្ដូរកន្លែងសរសេរកូដទៅផ្ទៃងងឹត",
     "playgroundResult": "លទ្ធផល",
     "playgroundNoTitle": "គ្មានឈ្មោះទំព័រ",
+    "playgroundTablet": "ទំហំថេប្លេត",
+    "playgroundTwTitle": "កន្លែងសរសេរកូដ Tailwind",
+    "playgroundTwClasses": "ចុច class ដើម្បីមើល CSS របស់វា",
+    "playgroundTwUnknownShort": "(មិនស្គាល់)",
+    "playgroundTwUnknown": "Tailwind មិនស្គាល់ “{name}” ទេ ដូច្នេះវាមិនធ្វើអ្វីឡើយ។ ពិនិត្យអក្ខរាវិរុទ្ធ សញ្ញា - និងលេខ។",
+    "playgroundTwUnknownApply": "@apply មិនអាចប្រើ “{name}” ទេ ព្រោះ Tailwind មិនស្គាល់ class នេះ។ លើកនេះ CSS របស់អ្នកមិនត្រូវបានប្រើទេ។",
+    "playgroundTwSyntax": "CSS មានកំហុស។ ពិនិត្យសញ្ញា '{ }' និង ; នីមួយៗ។ លើកនេះ CSS របស់អ្នកមិនត្រូវបានប្រើទេ។",
+    "playgroundTwBlocked": "កន្លែងសរសេរកូដនេះមិនអាចប្រើ @source, @plugin ឬ @import ឯកសារផ្សេងទេ។ លើកនេះ CSS របស់អ្នកមិនត្រូវបានប្រើទេ។",
+    "playgroundTwOffline": "មិនអាចបើក Tailwind បានទេ។ ពិនិត្យអ៊ីនធឺណិតរបស់អ្នក រួចចុច ដំណើរការ ម្ដងទៀត។",
     "playgroundHint": "ចុច Ctrl+Enter ឬ Cmd+Enter ដើម្បីដំណើរការ។ Tab បន្ថែមដកឃ្លាពីរ។ ចុច Escape រួច Tab ដើម្បីចេញពីកន្លែងសរសេរកូដ។"
   },
   "quiz": {
